@@ -1,5 +1,6 @@
 import { Top, Foot, PageHead } from '../_chrome';
 import ManuscriptForm from './ManuscriptForm';
+import Packages from './Packages';
 
 export const metadata = { title: 'Gửi bản thảo' };
 const steps = [
@@ -10,28 +11,27 @@ const steps = [
   ['In & ra mắt', 'Đủ ngưỡng thì in, giao sách và ra mắt tại Trạm BookStory.'],
 ];
 
+const ICONS = ['✉️', '📖', '🎨', '🎙️', '🚀'];
+
 export default function Submit() {
   return (
     <>
       <Top />
-      <PageHead eyebrow="Dành cho tác giả cá nhân & tổ chức" title="Ai cũng có thể làm tác giả." aside={<ol className="miniroad">{steps.map(([t], i) => <li key={t}><i>{i + 1}</i>{t}</li>)}</ol>} lead="Alpha Books đồng hành từ bản thảo đến tay độc giả: biên tập, lên sóng Book Story Podcast, chiến dịch đặt trước và phân phối qua 4 Trạm BookStory." />
+      <PageHead eyebrow="Dành cho tác giả cá nhân & tổ chức" title="Ai cũng có thể làm tác giả." aside={<div className="authors-wall">{[['g-le-quoc-vinh-podcast', 'Lê Quốc Vinh'], ['g-tap3-nguyen-xuan-bach', 'Nguyễn Xuân Bách'], ['g-tap2-diem-hang', 'Diễm Hằng'], ['g-tap1-phan-ngoc-minh', 'Phan Ngọc Minh']].map(([f, n]) => <figure key={f}><img src={`/img/${f}.jpg`} alt={n} width="640" height="800" /><figcaption>{n}</figcaption></figure>)}<span className="aw-badge">4 tác giả đã lên sóng Book Story Podcast</span></div>} lead="Alpha Books đồng hành từ bản thảo đến tay độc giả: biên tập, lên sóng Book Story Podcast, chiến dịch đặt trước và phân phối qua 4 Trạm BookStory." />
       <section className="block"><div className="wrap">
-        <h2>Lộ trình xuất bản</h2>
-        <div className="steps">{steps.map(([t, d], i) => (
-          <div className="step" key={t}><span className="n">{String(i + 1).padStart(2, '0')}</span><h3 style={{ fontSize: 17, margin: '4px 0' }}>{t}</h3><p className="muted" style={{ margin: 0, fontSize: 15 }}>{d}</p></div>
-        ))}</div>
+        <p className="eyebrow">Lộ trình xuất bản</p>
+        <h2>5 bước từ bản thảo đến tay độc giả</h2>
+        <ol className="flow five">{steps.map(([t, d], i) => (
+          <li key={t} className={i === 3 ? 'hot' : ''}><i aria-hidden="true">{ICONS[i]}</i><span className="fn">{String(i + 1).padStart(2, '0')}</span><h3>{t}</h3><p>{d}</p></li>
+        ))}</ol>
       </div></section>
-      <section className="block tint"><div className="wrap">
-        <h2>3 gói dịch vụ</h2>
-        <p className="muted" style={{ marginTop: 0 }}>Tên, phạm vi và giá từng gói đang được Alpha Books hoàn thiện.</p>
-        <div className="grid">
-          <div className="card"><h3>Gói 1</h3><p className="muted">Biên tập, thiết kế, xuất bản.</p></div>
-          <div className="card" style={{ borderColor: 'var(--red)', borderWidth: 2 }}><h3>Gói 2</h3><p className="muted">Gói 1 + lên sóng Book Story Podcast + trang đặt trước riêng và báo cáo đặt hàng riêng.</p></div>
-          <div className="card"><h3>Gói 3</h3><p className="muted">Gói 2 + sự kiện ra mắt + phân phối tại 4 Trạm BookStory.</p></div>
-        </div>
-        <div className="card" style={{ marginTop: 20 }}>
-          <h3 style={{ fontSize: 18, marginBottom: 6 }}>Minh bạch từ đầu</h3>
-          <p className="muted" style={{ margin: 0 }}>Nền tảng cung cấp hạ tầng, truyền thông nền và uy tín thương hiệu; tác giả là người bán hàng đầu tiên cho mạng lưới của chính mình. Nếu chiến dịch không đạt ngưỡng tối thiểu, hai bên chuyển sang phương án tác giả tự chi trả chi phí in.</p>
+      <section className="block tint" id="goi"><div className="wrap">
+        <p className="eyebrow">3 gói dịch vụ</p>
+        <h2>Chọn gói phù hợp với cuốn sách của bạn</h2>
+        <Packages />
+        <div className="fair">
+          <i aria-hidden="true">🤝</i>
+          <div><h3>Minh bạch từ đầu</h3><p className="muted" style={{ margin: 0 }}>Nền tảng cung cấp hạ tầng, truyền thông nền và uy tín thương hiệu; tác giả là người bán hàng đầu tiên cho mạng lưới của chính mình. Nếu chiến dịch không đạt ngưỡng tối thiểu, hai bên chuyển sang phương án tác giả tự chi trả chi phí in.</p></div>
         </div>
       </div></section>
       <section className="block" id="form"><div className="wrap" style={{ maxWidth: 860 }}>
