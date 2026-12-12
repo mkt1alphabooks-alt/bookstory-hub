@@ -192,17 +192,20 @@ export default async function AuthorPage({ params }) {
           <p className="eyebrow">Tin tức & báo chí</p>
           <h2>{a.honorific} {a.name} trên báo chí</h2>
           <p className="muted" style={{ maxWidth: 760 }}>Các bài phỏng vấn, bài viết và trích dẫn quan điểm của tác giả. Bấm để đọc bài gốc trên trang báo.</p>
-          <ul className="press">
-            {a.press.map((n) => (
-              <li key={n.url}>
-                <a href={n.url} target="_blank" rel="noopener noreferrer">
-                  <span className="pr-meta"><b>{n.outlet}</b> · {n.date} · {n.type}</span>
-                  <span className="pr-title">{n.title}</span>
-                  <span className="pr-go" aria-hidden="true">↗</span>
-                </a>
-              </li>
+          <div className="pr-stats">
+            <div><b>{a.press.length}</b><span>bài báo</span></div>
+            <div><b>{new Set(a.press.map((n) => n.outlet)).size}</b><span>đầu báo</span></div>
+            <div><b>{Math.min(...a.press.map((n) => +n.date.slice(-4)))}–{Math.max(...a.press.map((n) => +n.date.slice(-4)))}</b><span>khoảng thời gian</span></div>
+          </div>
+          <div className="pr-grid">
+            {a.press.map((n, i) => (
+              <a key={n.url} className={'pr-card' + (i === 0 ? ' feat' : '')} href={n.url} target="_blank" rel="noopener noreferrer" style={i === 0 ? { backgroundImage: `linear-gradient(180deg,rgba(18,13,12,.15),rgba(18,13,12,.92) 70%),url(${a.photo})` } : undefined}>
+                <div className="pr-top"><span className="pr-outlet">{n.outlet}</span><span className="pr-type">{n.type}</span></div>
+                <h3>{n.title}</h3>
+                <div className="pr-foot"><span>{n.date}</span><span className="pr-read">Đọc bài gốc ↗</span></div>
+              </a>
             ))}
-          </ul>
+          </div>
         </div></section>
       )}
 
