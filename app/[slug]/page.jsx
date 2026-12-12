@@ -1,4 +1,5 @@
 import { notFound } from 'next/navigation';
+import { nb } from '@/lib/nb';
 import { authors, getAuthor } from '@/data/authors';
 import { getOrderedCopies } from '@/lib/orders';
 import { Top, Foot } from '../_chrome';
@@ -39,7 +40,7 @@ export default async function AuthorPage({ params }) {
       <section className="hero"><div className="wrap">
         <div className="copy">
           <p className="eyebrow">{a.book.imprint} · {buy ? 'Đã phát hành' : `Đặt trước · Ra mắt ${a.book.launch}`}</p>
-          <h1>{a.book.title}</h1>
+          <h1>{nb(a.book.title)}</h1>
           <p className="lead">Tác giả {a.name}. {a.book.publisher}.</p>
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: 12 }}>
             <a className="btn" href="#dat-truoc">{buy ? 'Mua ngay' : 'Đặt trước cuốn sách'}</a>

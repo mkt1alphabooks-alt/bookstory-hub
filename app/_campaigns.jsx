@@ -1,3 +1,4 @@
+import { nb } from '@/lib/nb';
 import { authors } from '@/data/authors';
 import { podcasts } from '@/data/podcasts';
 import { getOrderedCopies } from '@/lib/orders';
@@ -8,7 +9,7 @@ function Card({ href, cover, mock, alt, status, statusColor, title, author, meta
       <div className="coverbox">{mock && <span className="mock">Bìa minh hoạ</span>}<img className="cover" src={cover} alt={alt} /></div>
       <div className="bookbody">
         <p className="bc-status" style={{ color: statusColor }}>{status}</p>
-        <h3 className="bc-title">{title}</h3>
+        <h3 className="bc-title">{nb(title)}</h3>
         <p className="bc-author">{author}</p>
         <p className="bc-meta">{meta}</p>
         <div className="bc-bottom">{bottom}</div>
