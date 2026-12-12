@@ -714,3 +714,11 @@ section[id]{scroll-margin-top:70px}
 .aw2-grid figcaption b{display:block;font-size:16px}
 .aw2-note{margin:18px 0 0;font-size:14px;color:rgba(255,255,255,.75);text-align:center}
 .aw2-note b{color:#fff}
+.aw2{max-width:380px}
+.aw2-grid{gap:10px}
+.aw2-grid figure,.aw2-grid figure:nth-child(n){transform:none;border-radius:14px}
+.aw2-grid figure:hover{transform:translateY(-4px) scale(1.03)}
+.aw2-grid figcaption{padding:24px 10px 9px}
+.aw2-grid figcaption b{font-size:14px}
+.aw2-grid figcaption span{font-size:10px}
+.aw2-note{font-size:13px;margin-top:14px}
