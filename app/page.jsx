@@ -34,12 +34,12 @@ export default function Home() {
       <section className="block"><div className="wrap">
         <h2>Bán trước – In sau: hoạt động thế nào?</h2>
         <p className="muted" style={{ marginTop: 0 }}>Mỗi chiến dịch mở trong thời hạn nhất định. Sách chỉ vào in khi đạt ngưỡng đặt trước.</p>
-        <div className="steps">
-          <div className="step"><span className="n">01</span><h3 style={{ fontSize: 18, margin: '4px 0' }}>Nghe câu chuyện</h3><p className="muted" style={{ margin: 0 }}>Tác giả kể hành trình viết sách trên Book Story Podcast.</p></div>
-          <div className="step"><span className="n">02</span><h3 style={{ fontSize: 18, margin: '4px 0' }}>Chọn gói đặt trước</h3><p className="muted" style={{ margin: 0 }}>Tiêu chuẩn, Tri kỷ hoặc Đồng hành.</p></div>
-          <div className="step"><span className="n">03</span><h3 style={{ fontSize: 18, margin: '4px 0' }}>Đủ ngưỡng, sách vào in</h3><p className="muted" style={{ margin: 0 }}>Thanh tiến độ cập nhật theo từng đơn.</p></div>
-          <div className="step"><span className="n">04</span><h3 style={{ fontSize: 18, margin: '4px 0' }}>Nhận sách</h3><p className="muted" style={{ margin: 0 }}>Giao tận nhà hoặc nhận tại Trạm BookStory ở Hà Nội và TP.HCM.</p></div>
-        </div>
+        <ol className="flow">
+          <li><i aria-hidden="true">🎧</i><span className="fn">01</span><h3>Nghe câu chuyện</h3><p>Tác giả kể hành trình viết sách trên Book Story Podcast.</p></li>
+          <li><i aria-hidden="true">🔖</i><span className="fn">02</span><h3>Chọn gói đặt trước</h3><p>Tiêu chuẩn, Tri kỷ hoặc Đồng hành, mỗi gói một quyền lợi.</p></li>
+          <li className="hot"><i aria-hidden="true">🖨️</i><span className="fn">03</span><h3>Đủ ngưỡng, sách vào in</h3><p>Thanh tiến độ cập nhật theo từng đơn đặt.</p><div className="fbar"><div /></div><small>200/200 bản · Vào in</small></li>
+          <li><i aria-hidden="true">📦</i><span className="fn">04</span><h3>Nhận sách</h3><p>Giao tận nhà hoặc nhận tại Trạm BookStory ở Hà Nội và TP.HCM.</p></li>
+        </ol>
       </div></section>
 
       <section className="block tint"><div className="wrap">

@@ -420,3 +420,26 @@ section[id]{scroll-margin-top:70px}
 .logo-tile .wm{text-align:center;line-height:1.15}
 .logo-tile .wm b{display:block;font-size:19px;font-weight:800;letter-spacing:-.01em}
 .logo-tile .wm small{font-size:11px;color:var(--muted);letter-spacing:.04em}
+
+/* Podcast thẻ: ảnh cận, không đè số */
+.pc-cover{aspect-ratio:4/5}
+.pc-ep{margin:0;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--red)}
+/* Quy trình Bán trước – In sau */
+.flow{list-style:none;margin:32px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:18px;position:relative}
+.flow::before{content:"";position:absolute;top:34px;left:6%;right:6%;border-top:2px dashed #E6CFC9;z-index:0}
+.flow li{position:relative;z-index:1;background:#fff;border:1px solid var(--line);border-radius:22px;padding:22px 22px 24px;overflow:hidden;transition:transform .25s,box-shadow .25s}
+.flow li:hover{transform:translateY(-4px);box-shadow:0 20px 40px rgba(23,17,15,.10)}
+.flow i{font-style:normal;display:grid;place-items:center;width:50px;height:50px;border-radius:16px;background:var(--tint2);font-size:24px;margin-bottom:16px}
+.flow .fn{position:absolute;right:14px;top:4px;font-size:64px;font-weight:800;letter-spacing:-.04em;color:#F4EAE5;line-height:1;z-index:-1}
+.flow h3{font-size:18px;margin:0 0 6px}
+.flow p{margin:0;color:var(--muted);font-size:15px}
+.flow li.hot{background:linear-gradient(150deg,#B30F17,#D0121B 60%,#E2363D);border-color:transparent;color:#fff;box-shadow:0 22px 44px rgba(208,18,27,.25)}
+.flow li.hot i{background:rgba(255,255,255,.18)}
+.flow li.hot .fn{color:rgba(255,255,255,.14)}
+.flow li.hot p{color:#FFE3E4}
+.fbar{height:8px;border-radius:99px;background:rgba(255,255,255,.25);margin-top:14px;overflow:hidden}
+.fbar div{height:100%;width:100%;background:#fff;border-radius:99px;animation:fill 2.4s ease-out infinite alternate}
+@keyframes fill{from{width:35%}to{width:100%}}
+.flow small{display:block;margin-top:6px;font-size:12px;font-weight:700;letter-spacing:.06em;color:#fff}
+@media (max-width:900px){.flow{grid-template-columns:1fr 1fr}.flow::before{display:none}}
+@media (max-width:520px){.flow{grid-template-columns:1fr}}
