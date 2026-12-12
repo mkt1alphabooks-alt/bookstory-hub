@@ -37,7 +37,7 @@ export default async function AuthorPage({ params }) {
   return (
     <>
       <Top />
-      <section className="hero"><div className="wrap">
+      <section className="hero book"><div className="wrap">
         <div className="copy">
           <p className="eyebrow">{a.book.imprint} · {buy ? 'Đã phát hành' : `Đặt trước · Ra mắt ${a.book.launch}`}</p>
           <h1>{nb(a.book.title)}</h1>
