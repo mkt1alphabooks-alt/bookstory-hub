@@ -7,7 +7,7 @@ export default function Stations() {
   return (
     <>
       <Top />
-      <PageHead eyebrow="Trạm BookStory" title="Nơi sách gặp người đọc" lead="Góc sách độc bản tại 4 cửa hàng ở Hà Nội và TP.HCM: nhận sách đặt trước, xem các đầu sách độc quyền, gặp tác giả và tham dự Saturday Book Marathon." />
+      <PageHead eyebrow="Trạm BookStory" title="Nơi sách gặp người đọc" aside={<div className="infocards"><div className="infocard"><b>4</b><span>cửa hàng</span></div><div className="infocard"><b>2</b><span>thành phố: Hà Nội, TP.HCM</span></div><div className="infocard wide"><div><b>Nhận sách · Gặp tác giả</b><span>Ra mắt sách và Saturday Book Marathon</span></div></div></div>} lead="Góc sách độc bản tại 4 cửa hàng ở Hà Nội và TP.HCM: nhận sách đặt trước, xem các đầu sách độc quyền, gặp tác giả và tham dự Saturday Book Marathon." />
       <section className="block"><div className="wrap">
         <h2>4 cửa hàng</h2>
         <div className="grid">

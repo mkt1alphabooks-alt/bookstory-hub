@@ -4,7 +4,7 @@ import ManuscriptForm from './ManuscriptForm';
 export const metadata = { title: 'Gửi bản thảo' };
 const steps = [
   ['Gửi bản thảo', 'Điền form, gửi link bản thảo hoặc đề cương.'],
-  ['Thẩm định & phân loại', 'Chuyển về imprint phù hợp: Sống, Omega+, MedInsights, Di sản, Alpha Books…'],
+  ['Đọc & chọn dòng sách', 'Biên tập viên đọc bản thảo, chọn dòng sách phù hợp: Sống, Omega+, MedInsights, Di sản, Alpha Books…'],
   ['Biên tập & thiết kế', 'Hoàn thiện nội dung, bìa, giấy phép xuất bản.'],
   ['Lên sóng & mở đặt trước', 'Book Story Podcast + chiến dịch đặt trước, W100 viết cảm nhận.'],
   ['In & ra mắt', 'Đủ ngưỡng thì in, giao sách và ra mắt tại Trạm BookStory.'],
@@ -14,7 +14,7 @@ export default function Submit() {
   return (
     <>
       <Top />
-      <PageHead eyebrow="Dành cho tác giả cá nhân & tổ chức" title="Ai cũng có thể làm tác giả." lead="Alpha Books đồng hành từ bản thảo đến tay độc giả: biên tập, lên sóng Book Story Podcast, chiến dịch đặt trước và phân phối qua 4 Trạm BookStory." />
+      <PageHead eyebrow="Dành cho tác giả cá nhân & tổ chức" title="Ai cũng có thể làm tác giả." aside={<ol className="miniroad">{steps.map(([t], i) => <li key={t}><i>{i + 1}</i>{t}</li>)}</ol>} lead="Alpha Books đồng hành từ bản thảo đến tay độc giả: biên tập, lên sóng Book Story Podcast, chiến dịch đặt trước và phân phối qua 4 Trạm BookStory." />
       <section className="block"><div className="wrap">
         <h2>Lộ trình xuất bản</h2>
         <div className="steps">{steps.map(([t, d], i) => (

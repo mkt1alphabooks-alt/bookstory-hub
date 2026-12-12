@@ -99,7 +99,7 @@ export default async function Admin({ searchParams }) {
       <section className="block" style={{ paddingTop: 0 }}><div className="wrap">
         <h3 style={{ marginBottom: 12 }}>Bản thảo đã nhận ({manuscripts.length})</h3>
         <div className="tablebox"><table>
-          <thead><tr><th>Mã</th><th>Thời gian</th><th>Người gửi</th><th>Liên hệ</th><th>Thể loại → imprint</th><th>Tình trạng</th><th>Tên sách</th><th>Giới thiệu</th><th>Mạng lưới</th><th>Gói</th><th>Link</th></tr></thead>
+          <thead><tr><th>Mã</th><th>Thời gian</th><th>Người gửi</th><th>Liên hệ</th><th>Thể loại → dòng sách</th><th>Tình trạng</th><th>Tên sách</th><th>Giới thiệu</th><th>Mạng lưới</th><th>Gói</th><th>Link</th></tr></thead>
           <tbody>
             {manuscripts.length === 0 && <tr><td colSpan={11} className="muted">Chưa có bản thảo.</td></tr>}
             {manuscripts.map((m) => (

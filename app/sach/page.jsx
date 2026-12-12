@@ -11,7 +11,7 @@ export default function Books() {
   return (
     <>
       <Top />
-      <PageHead eyebrow="Sách đặt trước" title="Cùng đưa những cuốn sách mới ra đời" lead="Đặt trước sách đang mở, hoặc đăng ký nhận thông báo cho những cuốn sách tác giả đang viết." />
+      <PageHead eyebrow="Sách đặt trước" title="Cùng đưa những cuốn sách mới ra đời" aside={<div className="fan">{["le-quoc-vinh","nguyen-xuan-bach","diem-hang","phan-ngoc-minh"].map((s) => <img key={s} src={`/img/bia-${s}.jpg`} alt="" width="586" height="829" />)}</div>} lead="Đặt trước sách đang mở, hoặc đăng ký nhận thông báo cho những cuốn sách tác giả đang viết." />
       <section className="block"><div className="wrap">
         <h2>Tất cả chiến dịch</h2>
         <Campaigns />

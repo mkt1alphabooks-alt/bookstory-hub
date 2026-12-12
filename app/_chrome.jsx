@@ -39,12 +39,16 @@ export function Foot() {
   );
 }
 
-export function PageHead({ eyebrow, title, lead }) {
+export function PageHead({ eyebrow, title, lead, aside, children }) {
   return (
-    <section className="hero"><div className="wrap"><div className="copy">
-      <p className="eyebrow">{eyebrow}</p>
-      <h1>{title}</h1>
-      {lead && <p className="lead">{lead}</p>}
-    </div></div></section>
+    <section className="hero"><div className="wrap">
+      <div className="copy sub">
+        <p className="eyebrow">{eyebrow}</p>
+        <h1>{title}</h1>
+        {lead && <p className="lead">{lead}</p>}
+        {children}
+      </div>
+      {aside && <div className="side">{aside}</div>}
+    </div></section>
   );
 }

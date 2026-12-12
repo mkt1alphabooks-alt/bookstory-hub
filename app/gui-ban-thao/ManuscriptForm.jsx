@@ -18,7 +18,7 @@ export default function ManuscriptForm() {
   }
   if (st.s === 'done') return (
     <div className="ok"><h3 style={{ marginBottom: 6 }}>Đã nhận bản thảo của bạn</h3>
-      <p style={{ margin: 0 }}>Mã hồ sơ: <b>{st.code}</b>. Gợi ý ban đầu: imprint <b>{st.imprint}</b>. Đội ngũ biên tập Alpha Books sẽ liên hệ với bạn.</p></div>
+      <p style={{ margin: 0 }}>Mã hồ sơ: <b>{st.code}</b>. Gợi ý ban đầu: dòng sách <b>{st.imprint}</b>. Đội ngũ biên tập Alpha Books sẽ liên hệ với bạn.</p></div>
   );
   return (
     <form className="order" onSubmit={submit}>

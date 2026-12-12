@@ -9,7 +9,7 @@ export default function Business() {
   return (
     <>
       <Top />
-      <PageHead eyebrow="Dành cho doanh nghiệp" title="Quà tặng tri thức, talk riêng và đồng hành xuất bản" lead="Chọn những cuốn sách có câu chuyện làm quà cho đối tác, nhân viên; mời tác giả đến trò chuyện tại doanh nghiệp; hoặc đồng hành cùng một cuốn sách ra đời." />
+      <PageHead aside={<div className="infocards"><div className="infocard"><b>Từ 50 bản</b><span>Quà tặng in logo, lời đề tặng</span></div><div className="infocard"><b>Talk riêng</b><span>Mời tác giả trò chuyện cùng đội ngũ</span></div><div className="infocard wide"><img src="/img/bia-le-quoc-vinh.jpg" alt="" width="586" height="829" /><div><b>3 mức tài trợ</b><span>Đồng hành để một cuốn sách ra đời</span></div></div></div>} eyebrow="Dành cho doanh nghiệp" title="Quà tặng tri thức, talk riêng và đồng hành xuất bản" lead="Chọn những cuốn sách có câu chuyện làm quà cho đối tác, nhân viên; mời tác giả đến trò chuyện tại doanh nghiệp; hoặc đồng hành cùng một cuốn sách ra đời." />
       <section className="block"><div className="wrap grid">
         <div className="card">
           <p className="eyebrow">01</p>
