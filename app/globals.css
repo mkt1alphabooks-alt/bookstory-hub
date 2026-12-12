@@ -698,3 +698,5 @@ section[id]{scroll-margin-top:70px}
 /* Tên khách mời ngang hàng */
 .pc-name b{font-size:clamp(19px,1.7vw,24px)}
 .pc-name span{line-height:1.45;min-height:2.9em}
+.eco{display:block!important}
+.eco .logos{margin-top:14px;height:auto}
