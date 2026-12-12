@@ -54,9 +54,9 @@ input,select,textarea{display:block;width:100%;margin-top:6px;padding:11px 12px;
 footer{background:var(--ink);color:#E3D6D6;font-size:14px}
 footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center;padding-top:28px;padding-bottom:28px}
 footer img{height:38px;width:auto}
-.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:16px}
 .kpi{background:#fff;border:1px solid var(--line);border-radius:10px;padding:18px}
-.kpi b{display:block;font-family:var(--font-heading);font-size:30px}
+.kpi b{display:block;font-family:var(--font-heading);font-size:26px}
 .tablebox{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:#fff}
 table{border-collapse:collapse;width:100%;font-size:14px}
 th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
