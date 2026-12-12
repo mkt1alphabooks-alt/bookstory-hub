@@ -1,3 +1,4 @@
+import { nb } from '@/lib/nb';
 import { notFound, redirect } from 'next/navigation';
 import { cookies } from 'next/headers';
 import { getAuthor } from '@/data/authors';
@@ -45,7 +46,7 @@ export default async function Report({ params, searchParams }) {
         <Top />
         <section className="block"><div className="wrap" style={{ maxWidth: 480 }}>
           <p className="eyebrow">Báo cáo riêng của tác giả</p>
-          <h2>{a.book.title}</h2>
+          <h2>{nb(a.book.title)}</h2>
           <p className="muted">Mở bằng đường link riêng Alpha Books đã gửi qua Zalo hoặc email, hoặc nhập mã truy cập. Lỡ mất link? Nhắn Alpha Books để nhận lại.</p>
           <form action={login} style={{ display: 'grid', gap: 12 }}>
             <input type="hidden" name="slug" value={a.slug} />
@@ -77,7 +78,7 @@ export default async function Report({ params, searchParams }) {
         </form>} />
       <section className="block tint"><div className="wrap">
         <p className="eyebrow">Báo cáo đặt hàng · {a.name}</p>
-        <h2>{a.book.title}</h2>
+        <h2>{nb(a.book.title)}</h2>
         <p className="muted">Cập nhật lúc {fmt(new Date().toISOString())} · Ra mắt {a.book.launch}</p>
         <div className="kpis" style={{ marginTop: 20 }}>
           <div className="kpi"><b>{s.copies}</b>bản đã đặt trước</div>
