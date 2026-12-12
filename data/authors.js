@@ -60,10 +60,10 @@ export const authors = [
       ],
       journey: [
         { when: '2008', t: 'Bắt đầu nghiên cứu công nghiệp sáng tạo' },
-        { when: '15–16 năm trước', t: 'Ý tưởng đầu tiên: một cuốn sách 88 câu hỏi cho câu lạc bộ doanh nhân sáng tạo' },
-        { when: 'Hơn một năm qua', t: 'Viết lại từ đầu, mở rộng thành khoảng 132 câu hỏi' },
-        { when: 'Tháng 12/2026', t: 'Biên tập gần xong, đang thiết kế cùng Alpha Books' },
-        { when: 'Tháng 1/2027', t: 'Ra mắt sách' },
+        { when: '2010', t: 'Ý tưởng đầu tiên: cuốn sách 88 câu hỏi cho câu lạc bộ doanh nhân sáng tạo' },
+        { when: '2025', t: 'Viết lại từ đầu, mở rộng thành 132 câu hỏi' },
+        { when: '12/2026', t: 'Biên tập gần xong, đang thiết kế cùng Alpha Books' },
+        { when: '01/2027', t: 'Ra mắt sách' },
       ],
       chapters: [
         { at: '03:40', t: 'Cuốn sách ra đời từ đâu' },

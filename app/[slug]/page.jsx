@@ -106,8 +106,9 @@ export default async function AuthorPage({ params }) {
             {a.story.inside.map((x, i) => <div className="card" key={x.t}><span className="tnum">0{i + 1}</span><h3>{x.t}</h3><p className="muted" style={{ margin: 0 }}>{x.d}</p></div>)}
           </div>
           <div className="myth">
-            <div className="wrong"><span>Hiểu nhầm phổ biến</span><p>{a.story.myth.wrong}</p></div>
-            <div className="right"><span>Cuốn sách giải mã</span><p>{a.story.myth.right}</p></div>
+            <div className="wrong"><i aria-hidden="true">✕</i><span>Hiểu nhầm phổ biến</span><p>{a.story.myth.wrong}</p></div>
+            <b className="vs" aria-hidden="true">VS</b>
+            <div className="right"><i aria-hidden="true">✓</i><span>Cuốn sách giải mã</span><p>{a.story.myth.right}</p></div>
           </div>
         </div></section>
       )}
