@@ -695,3 +695,6 @@ section[id]{scroll-margin-top:70px}
 .pf-stats span{font-size:14px;opacity:.75}
 @media (max-width:820px){.podfan{height:360px}.pf{width:40%}.pf0{left:0}.pf1{left:20%}.pf2{left:40%}.pf3{left:60%}}
 @media (max-width:480px){.podfan{height:300px}.pf-live{font-size:12px}}
+/* Tên khách mời ngang hàng */
+.pc-name b{font-size:clamp(19px,1.7vw,24px)}
+.pc-name span{line-height:1.45;min-height:2.9em}
