@@ -760,3 +760,6 @@ section[id]{scroll-margin-top:70px}
 .pc-book{min-height:78px}
 .pc-links{margin-top:auto}
 .pc-num{display:none}
+.order .tcard{display:flex!important;flex-direction:column!important;align-items:stretch!important}
+.tc-name,.tc-price{display:block;width:100%}
+.tc-name{padding-right:30px}
