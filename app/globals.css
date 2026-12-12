@@ -204,3 +204,4 @@ footer{background:#0E0A09}
 @media (max-width:640px){section.block{padding:60px 0}.hero .wrap{padding-top:48px;padding-bottom:64px;gap:36px}.stage{padding:36px 20% 84px}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
 @media (min-width:1180px){.top{position:sticky;top:0}.subnav{top:65px}}
+@media (max-width:760px){.top .wrap{gap:8px;padding-top:10px;padding-bottom:8px}.nav{flex-wrap:nowrap;overflow-x:auto;width:100%;gap:18px;padding-bottom:4px;scrollbar-width:none;font-size:14px}.nav::-webkit-scrollbar{display:none}.nav a{flex:0 0 auto}.brand img{height:34px}}
