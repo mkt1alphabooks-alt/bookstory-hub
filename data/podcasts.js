@@ -34,7 +34,7 @@ export const podcasts = [
     title: 'Vẽ lại chính mình',
     summary:
       'Từ vai diễn quen thuộc với khán giả đến người kể chuyện bằng sắc màu với dự án Malena’s Dream Canvas, và cuốn sách Hằng đang ấp ủ.',
-    book: 'Cuốn sách đầu tay (đang ấp ủ)',
+    book: 'Cuốn sách Diễm Hằng đang ấp ủ',
     photo: '/img/tap2-diem-hang.jpg',
     authorPage: null,
     notify: 'diem-hang',
