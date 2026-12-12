@@ -27,6 +27,7 @@ export const authors = [
       intro:
         'Công nghiệp văn hóa và kinh tế sáng tạo đang được nhắc đến ở khắp nơi, nhưng không phải ai cũng hiểu rõ chúng là gì và vận hành ra sao. Cuốn sách được viết dưới dạng hỏi – đáp, đi thẳng vào những câu hỏi mà người làm nghề, doanh nghiệp và người trẻ thường đặt ra.',
       threshold: 200,
+      cover: '/img/bia-le-quoc-vinh.jpg',
     },
     // mode: 'preorder' (chưa in, nhận đặt trước) | 'buy' (đã phát hành, mua ngay với giá listPrice)
     mode: 'preorder',

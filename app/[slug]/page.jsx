@@ -46,7 +46,9 @@ export default async function AuthorPage({ params }) {
           </div>
         </div>
         <div className="media">
-          <img src={a.podcastPhoto} alt={`${a.name} trên Book Story Podcast`} width="1600" height="1200" />
+          <div style={{ background: '#2A1E1E', borderRadius: 12, padding: '36px 24% 80px' }}>
+            <img className="cover" src={a.book.cover} alt={`Bìa sách ${a.book.title}`} width="586" height="829" />
+          </div>
           {!buy && <div className="progress">
             <div className="stats" style={{ marginTop: 0, marginBottom: 8 }}>
               <span><b style={{ fontSize: 22, fontFamily: 'var(--font-heading)' }}>{copies ?? '–'}</b> / {t} bản đã đặt trước</span>

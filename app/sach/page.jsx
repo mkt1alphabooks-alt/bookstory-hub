@@ -21,7 +21,7 @@ export default function Books() {
         <div style={{ display: 'grid', gap: 20 }}>
           {up.map((p) => (
             <div key={p.notify} id={p.notify} className="card" style={{ display: 'flex', flexWrap: 'wrap', gap: 20, alignItems: 'center', scrollMarginTop: 20 }}>
-              <img src={p.photo} alt={p.guest} style={{ flex: '0 1 220px', width: 220, aspectRatio: '4/3', objectFit: 'cover', borderRadius: 8 }} />
+              <div style={{ flex: '0 0 150px', position: 'relative' }}><img className="cover" src={p.cover} alt={`Bìa minh hoạ sách của ${p.guest}`} /><span className="note" style={{ display: 'block', textAlign: 'center', marginTop: 8 }}>Bìa minh hoạ</span></div>
               <div style={{ flex: '1 1 340px', minWidth: 0 }}>
                 <p className="eyebrow" style={{ marginBottom: 4 }}>{p.guest} · Book Story Podcast tập {p.ep}</p>
                 <h3 style={{ fontSize: 19, marginBottom: 6 }}>{p.book}</h3>

@@ -12,7 +12,7 @@ export default async function Campaigns({ showUpcoming = true }) {
         const pct = Math.min(100, Math.round((c / a.book.threshold) * 100));
         return (
           <a key={a.slug} href={`/${a.slug}`} className="card" style={{ padding: 0, overflow: 'hidden', textDecoration: 'none', color: 'inherit' }}>
-            <img src={a.podcastPhoto} alt={a.name} style={{ width: '100%', aspectRatio: '4/3', objectFit: 'cover' }} />
+            <div className="coverbox"><img className="cover" src={a.book.cover} alt={`Bìa sách ${a.book.title}`} /></div>
             <div style={{ padding: '16px 18px 18px' }}>
               <p className="eyebrow" style={{ marginBottom: 6 }}>Đang đặt trước · Ra mắt {a.book.launch}</p>
               <h3 style={{ fontSize: 19, marginBottom: 4 }}>{a.book.title}</h3>
@@ -25,7 +25,7 @@ export default async function Campaigns({ showUpcoming = true }) {
       })}
       {showUpcoming && upcoming.map((p) => (
         <a key={p.notify} href={`/sach#${p.notify}`} className="card" style={{ padding: 0, overflow: 'hidden', textDecoration: 'none', color: 'inherit' }}>
-          <img src={p.photo} alt={p.guest} style={{ width: '100%', aspectRatio: '4/3', objectFit: 'cover', filter: 'grayscale(35%)' }} />
+          <div className="coverbox">{p.coverMockup && <span className="mock">Bìa minh hoạ</span>}<img className="cover" src={p.cover} alt={`Bìa minh hoạ sách của ${p.guest}`} /></div>
           <div style={{ padding: '16px 18px 18px' }}>
             <p className="eyebrow" style={{ marginBottom: 6, color: 'var(--muted)' }}>Sắp mở đặt trước</p>
             <h3 style={{ fontSize: 19, marginBottom: 4 }}>{p.book}</h3>

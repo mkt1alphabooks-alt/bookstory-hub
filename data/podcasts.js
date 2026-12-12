@@ -25,6 +25,8 @@ export const podcasts = [
     photo: '/img/tap3-nguyen-xuan-bach.jpg',
     authorPage: null,
     notify: 'nguyen-xuan-bach',
+    cover: '/img/bia-nguyen-xuan-bach.jpg',
+    coverMockup: true,
     videoUrl: null,
   },
   {
@@ -38,6 +40,8 @@ export const podcasts = [
     photo: '/img/tap2-diem-hang.jpg',
     authorPage: null,
     notify: 'diem-hang',
+    cover: '/img/bia-diem-hang.jpg',
+    coverMockup: true,
     videoUrl: null,
   },
   {
@@ -51,6 +55,8 @@ export const podcasts = [
     photo: '/img/tap1-phan-ngoc-minh.jpg',
     authorPage: null,
     notify: 'phan-ngoc-minh',
+    cover: '/img/bia-phan-ngoc-minh.jpg',
+    coverMockup: true,
     videoUrl: null,
   },
 ];
