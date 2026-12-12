@@ -30,7 +30,8 @@ export default async function Admin({ searchParams }) {
     return (
       <>
         <Top />
-        <section className="block"><div className="wrap" style={{ maxWidth: 480 }}>
+        <section className="block authwrap"><div className="wrap authbox" style={{ maxWidth: 520 }}>
+          <div className="auth-form">
           <p className="eyebrow">Quản trị Alpha Books</p>
           <h2>Đăng nhập quản trị</h2>
           <form action={login} style={{ display: 'grid', gap: 12 }}>
@@ -38,6 +39,7 @@ export default async function Admin({ searchParams }) {
             {sp?.sai && <p className="err" style={{ margin: 0 }}>Mã không đúng.</p>}
             <button className="btn">Vào trang quản trị</button>
           </form>
+          </div>
         </div></section>
         <Foot />
       </>
@@ -59,24 +61,30 @@ export default async function Admin({ searchParams }) {
   return (
     <>
       <Top right={<form action={logout}><button className="btn btn-ghost" style={{ padding: '8px 14px' }}>Đăng xuất</button></form>} />
-      <section className="block tint"><div className="wrap">
-        <p className="eyebrow">Quản trị Alpha Books</p>
-        <h2>Tổng quan BookStory Hub</h2>
-        <div className="kpis" style={{ marginTop: 16 }}>
-          <div className="kpi"><b>{authors.length}</b>chiến dịch đang mở</div>
-          <div className="kpi"><b>{totalCopies}</b>bản đã đặt trước</div>
-          <div className="kpi"><b>{manuscripts.length}</b>bản thảo đã nhận</div>
-          <div className="kpi"><b>{totalNotify}</b>đăng ký nhận thông báo</div>
-          <div className="kpi"><b>{b2b.length}</b>yêu cầu doanh nghiệp</div>
+      <section className="dash-hero"><div className="wrap">
+        <div className="dh-main">
+          <div style={{ minWidth: 0 }}>
+            <p className="eyebrow">Quản trị Alpha Books</p>
+            <h1 className="dh-title">Tổng quan BookStory Hub</h1>
+            <p className="dh-sub">Cập nhật lúc {fmt(new Date().toISOString())}</p>
+          </div>
+        </div>
+        <div className="kpis glass">
+          <div className="kpi"><span>Chiến dịch đang mở</span><b>{authors.length}</b><em>trang bán riêng</em></div>
+          <div className="kpi"><span>Bản đã đặt trước</span><b>{totalCopies}</b><em>trên mọi chiến dịch</em></div>
+          <div className="kpi"><span>Bản thảo đã nhận</span><b>{manuscripts.length}</b><em>chờ biên tập viên đọc</em></div>
+          <div className="kpi"><span>Đăng ký thông báo</span><b>{totalNotify}</b><em>sách sắp mở</em></div>
+          <div className="kpi"><span>Yêu cầu doanh nghiệp</span><b>{b2b.length}</b><em>quà tặng · talk · tài trợ</em></div>
         </div>
       </div></section>
+      <div className="dash">
 
       <section className="block"><div className="wrap">
-        <h3 style={{ marginBottom: 12 }}>Chiến dịch đặt trước</h3>
+        <h3 className="panel-h">Chiến dịch đặt trước</h3>
         <div className="tablebox"><table>
           <thead><tr><th>Tác giả</th><th>Sách</th><th>Đơn</th><th>Bản</th><th>% ngưỡng</th><th>Báo cáo</th></tr></thead>
           <tbody>{sums.map(([a, s]) => (
-            <tr key={a.slug}><td>{a.name}</td><td>{a.book.title}</td><td>{s.orders}</td><td>{s.copies}</td><td>{Math.round((s.copies / a.book.threshold) * 100)}%</td>
+            <tr key={a.slug}><td>{a.name}</td><td style={{ fontWeight: 600 }}>{a.book.title}</td><td>{s.orders}</td><td>{s.copies}</td><td><div className="mini"><div style={{ width: `${Math.min(100, Math.round((s.copies / a.book.threshold) * 100))}%` }} /></div>{Math.round((s.copies / a.book.threshold) * 100)}%</td>
               <td><a href={`/${a.slug}`}>Trang bán</a> · <a href={`/${a.slug}/bao-cao`}>Báo cáo</a></td></tr>
           ))}</tbody>
         </table></div>
@@ -84,7 +92,7 @@ export default async function Admin({ searchParams }) {
       </div></section>
 
       <section className="block" style={{ paddingTop: 0 }}><div className="wrap">
-        <h3 style={{ marginBottom: 12 }}>Yêu cầu doanh nghiệp: quà tặng, talk, tài trợ ({b2b.length})</h3>
+        <h3 className="panel-h">Yêu cầu doanh nghiệp: quà tặng, talk, tài trợ ({b2b.length})</h3>
         <div className="tablebox"><table>
           <thead><tr><th>Mã</th><th>Thời gian</th><th>Sách</th><th>Nhu cầu</th><th>Doanh nghiệp</th><th>Liên hệ</th><th>SL</th><th>Thời điểm</th><th>Ghi chú</th></tr></thead>
           <tbody>
@@ -97,7 +105,7 @@ export default async function Admin({ searchParams }) {
       </div></section>
 
       <section className="block" style={{ paddingTop: 0 }}><div className="wrap">
-        <h3 style={{ marginBottom: 12 }}>Bản thảo đã nhận ({manuscripts.length})</h3>
+        <h3 className="panel-h">Bản thảo đã nhận ({manuscripts.length})</h3>
         <div className="tablebox"><table>
           <thead><tr><th>Mã</th><th>Thời gian</th><th>Người gửi</th><th>Liên hệ</th><th>Thể loại → dòng sách</th><th>Tình trạng</th><th>Tên sách</th><th>Giới thiệu</th><th>Mạng lưới</th><th>Gói</th><th>Link</th></tr></thead>
           <tbody>
@@ -112,7 +120,7 @@ export default async function Admin({ searchParams }) {
       </div></section>
 
       <section className="block" style={{ paddingTop: 0 }}><div className="wrap">
-        <h3 style={{ marginBottom: 12 }}>Đăng ký nhận thông báo sách sắp mở</h3>
+        <h3 className="panel-h">Đăng ký nhận thông báo sách sắp mở</h3>
         <div className="grid" style={{ alignItems: 'start' }}>
           {notifyBy.map(([p, l]) => (
             <div key={p.notify}>
@@ -125,6 +133,7 @@ export default async function Admin({ searchParams }) {
           ))}
         </div>
       </div></section>
+      </div>
       <Foot />
     </>
   );

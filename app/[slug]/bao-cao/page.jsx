@@ -44,7 +44,9 @@ export default async function Report({ params, searchParams }) {
     return (
       <>
         <Top />
-        <section className="block"><div className="wrap" style={{ maxWidth: 480 }}>
+        <section className="block authwrap"><div className="wrap authbox">
+          <div className="auth-cover"><img className="cover" src={a.book.cover} alt="" width="586" height="829" /></div>
+          <div className="auth-form">
           <p className="eyebrow">Báo cáo riêng của tác giả</p>
           <h2>{nb(a.book.title)}</h2>
           <p className="muted">Mở bằng đường link riêng Alpha Books đã gửi qua Zalo hoặc email, hoặc nhập mã truy cập. Lỡ mất link? Nhắn Alpha Books để nhận lại.</p>
@@ -54,6 +56,7 @@ export default async function Report({ params, searchParams }) {
             {sp?.sai && <p className="err" style={{ margin: 0 }}>Mã truy cập không đúng.</p>}
             <button className="btn">Xem báo cáo</button>
           </form>
+          </div>
         </div></section>
         <Foot />
       </>
@@ -76,51 +79,55 @@ export default async function Report({ params, searchParams }) {
           <a className="btn btn-ghost" href={`/${a.slug}/bao-cao/csv`}>Tải CSV</a>
           <button className="btn btn-ghost">Đăng xuất</button>
         </form>} />
-      <section className="block tint"><div className="wrap">
-        <p className="eyebrow">Báo cáo đặt hàng · {a.name}</p>
-        <h2>{nb(a.book.title)}</h2>
-        <p className="muted">Cập nhật lúc {fmt(new Date().toISOString())} · Ra mắt {a.book.launch}</p>
-        <div className="kpis" style={{ marginTop: 20 }}>
-          <div className="kpi"><b>{s.copies}</b>bản đã đặt trước</div>
-          <div className="kpi"><b>{s.orders}</b>đơn hàng</div>
-          <div className="kpi"><b>{pct}%</b>ngưỡng in {t} bản</div>
-          <div className="kpi"><b>{s.revenue != null ? vnd(s.revenue) : '—'}</b>doanh thu dự kiến{s.revenue == null ? ' (chưa có giá)' : ''}</div>
+      <section className="dash-hero"><div className="wrap">
+        <div className="dh-main">
+          <img className="cover dh-cover" src={a.book.cover} alt="" width="586" height="829" />
+          <div style={{ minWidth: 0 }}>
+            <p className="eyebrow">Báo cáo đặt hàng · {a.name}</p>
+            <h1 className="dh-title">{nb(a.book.title)}</h1>
+            <p className="dh-sub">Cập nhật lúc {fmt(new Date().toISOString())} · Ra mắt {a.book.launch}</p>
+          </div>
+          <div className="ring" style={{ '--p': pct }}><div><b>{pct}%</b><span>ngưỡng in<br />{t} bản</span></div></div>
         </div>
-        <div className="bar" style={{ marginTop: 18 }}><div style={{ width: `${pct}%` }} /></div>
+        <div className="kpis glass">
+          <div className="kpi"><span>Bản đã đặt trước</span><b>{s.copies}</b><em>còn {Math.max(0, t - s.copies)} bản nữa để vào in</em></div>
+          <div className="kpi"><span>Đơn hàng</span><b>{s.orders}</b><em>{s.orders ? `TB ${(s.copies / s.orders).toFixed(1)} bản/đơn` : 'Chưa có đơn'}</em></div>
+          <div className="kpi"><span>Yêu cầu doanh nghiệp</span><b>{b2b.length}</b><em>quà tặng · talk · tài trợ</em></div>
+          <div className="kpi"><span>Doanh thu dự kiến</span><b>{s.revenue != null ? vnd(s.revenue) : '—'}</b><em>{s.revenue == null ? 'Chưa có giá gói' : 'Theo giá gói'}</em></div>
+        </div>
       </div></section>
+      <div className="dash">
 
       <section className="block" style={{ paddingBottom: 0 }}><div className="wrap">
-        <h3 style={{ marginBottom: 12 }}>Tiến độ làm sách</h3>
-        <ol style={{ listStyle: 'none', padding: 0, margin: 0, display: 'grid', gridTemplateColumns: 'repeat(auto-fit,minmax(150px,1fr))', gap: 10 }}>
+        <h3 className="panel-h">Tiến độ làm sách</h3>
+        <ol className="stepper panel">
           {(a.production || []).map((p, i) => (
-            <li key={p.step} className="kpi" style={{ padding: 14, borderColor: p.status === 'dang-lam' ? 'var(--red)' : undefined }}>
-              <span className="note">Bước {i + 1}</span>
+            <li key={p.step} className={p.status}>
+              <i>{p.status === 'xong' ? '✓' : i + 1}</i>
               <div style={{ fontWeight: 600 }}>{p.step}</div>
-              <span className="note" style={{ color: p.status === 'xong' ? '#1E6B2E' : p.status === 'dang-lam' ? 'var(--red)' : undefined }}>
-                {p.status === 'xong' ? '✓ Hoàn thành' : p.status === 'dang-lam' ? 'Đang thực hiện' : 'Chờ cập nhật'}
-              </span>
+              <span className="note">{p.status === 'xong' ? 'Hoàn thành' : p.status === 'dang-lam' ? 'Đang thực hiện' : 'Chờ cập nhật'}</span>
             </li>
           ))}
         </ol>
       </div></section>
 
-      <section className="block"><div className="wrap grid" style={{ alignItems: 'start' }}>
+      <section className="block"><div className="wrap grid" style={{ alignItems: 'stretch' }}>
         <div>
-          <h3 style={{ marginBottom: 12 }}>Theo gói</h3>
+          <h3 className="panel-h">Theo gói</h3>
           <div className="tablebox"><table><thead><tr><th>Gói</th><th>Đơn</th><th>Bản</th></tr></thead><tbody>
             {s.byTier.map((x) => <tr key={x.id}><td>{x.name}</td><td>{x.orders}</td><td>{x.copies}</td></tr>)}
           </tbody></table></div>
         </div>
         <div>
-          <h3 style={{ marginBottom: 12 }}>Theo nơi nhận</h3>
+          <h3 className="panel-h">Theo nơi nhận</h3>
           <div className="tablebox"><table><thead><tr><th>Nơi nhận</th><th>Bản</th></tr></thead><tbody>
             {s.byPickup.map((x) => <tr key={x.id}><td>{x.name}</td><td>{x.copies}</td></tr>)}
           </tbody></table></div>
         </div>
         <div>
-          <h3 style={{ marginBottom: 12 }}>Theo ngày (số bản)</h3>
-          {s.byDay.length === 0 ? <p className="muted">Chưa có đơn.</p> : (
-            <div style={{ display: 'grid', gap: 6 }}>
+          <h3 className="panel-h">Theo ngày (số bản)</h3>
+          {s.byDay.length === 0 ? <p className="muted panel">Chưa có đơn.</p> : (
+            <div className="panel" style={{ display: 'grid', gap: 8 }}>
               {s.byDay.map(([d, n]) => (
                 <div className="daybar" key={d}><span>{d.split('-').reverse().join('/')}</span><div style={{ width: `${(n / maxDay) * 60}%` }} /><span>{n}</span></div>
               ))}
@@ -130,7 +137,7 @@ export default async function Report({ params, searchParams }) {
       </div></section>
 
       <section className="block" style={{ paddingTop: 0 }}><div className="wrap">
-        <h3 style={{ marginBottom: 12 }}>Danh sách đơn ({s.orders})</h3>
+        <h3 className="panel-h">Danh sách đơn ({s.orders})</h3>
         <div className="tablebox"><table>
           <thead><tr><th>Mã đơn</th><th>Thời gian</th><th>Họ tên</th><th>Điện thoại</th><th>Email</th><th>Gói</th><th>SL</th><th>Nơi nhận</th><th>Địa chỉ</th><th>Ghi chú</th></tr></thead>
           <tbody>
@@ -142,7 +149,7 @@ export default async function Report({ params, searchParams }) {
         </table></div>
       </div></section>
       <section className="block" style={{ paddingTop: 0 }}><div className="wrap">
-        <h3 style={{ marginBottom: 12 }}>Yêu cầu từ doanh nghiệp ({b2b.length})</h3>
+        <h3 className="panel-h">Yêu cầu từ doanh nghiệp ({b2b.length})</h3>
         <div className="tablebox"><table>
           <thead><tr><th>Mã</th><th>Thời gian</th><th>Nhu cầu</th><th>Doanh nghiệp</th><th>Liên hệ</th><th>SL</th><th>Thời điểm</th><th>Ghi chú</th></tr></thead>
           <tbody>
@@ -154,7 +161,7 @@ export default async function Report({ params, searchParams }) {
         </table></div>
       </div></section>
       <section className="block" style={{ paddingTop: 0 }}><div className="wrap">
-        <h3 style={{ marginBottom: 12 }}>Đăng ký nhận lịch talk ({talkSubs.length})</h3>
+        <h3 className="panel-h">Đăng ký nhận lịch talk ({talkSubs.length})</h3>
         <div className="tablebox"><table>
           <thead><tr><th>Họ tên</th><th>Liên hệ</th><th>Thời gian</th></tr></thead>
           <tbody>
@@ -163,6 +170,7 @@ export default async function Report({ params, searchParams }) {
           </tbody>
         </table></div>
       </div></section>
+      </div>
       <Foot />
     </>
   );
