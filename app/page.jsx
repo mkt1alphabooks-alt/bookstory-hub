@@ -13,7 +13,7 @@ export default function Home() {
       <section className="hero"><div className="wrap">
         <div className="copy">
           <p className="eyebrow">Nền tảng Đặt trước &amp; Đồng hành Xuất bản</p>
-          <h1>Nghe câu chuyện.<br />Đặt trước cuốn sách.<br /><em style={{ color: '#FF6B72', fontStyle: 'italic' }}>Cùng đưa sách ra đời.</em></h1>
+          <h1>Nghe câu chuyện.<br />Đặt trước cuốn sách.<br /><em style={{ color: '#FF6B72', fontStyle: 'italic' }}>Cùng đưa sách ra&nbsp;đời.</em></h1>
           <p className="lead">Mỗi cuốn sách trên BookStory Hub bắt đầu bằng một cuộc trò chuyện trên Book Story Podcast. Khi đủ độc giả đặt trước, sách mới được in và trao tận tay bạn.</p>
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: 12 }}>
             <a className="btn" href="/sach">Khám phá sách đang đặt trước</a>
