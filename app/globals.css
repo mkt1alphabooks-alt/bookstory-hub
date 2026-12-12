@@ -404,3 +404,19 @@ section[id]{scroll-margin-top:70px}
 .pc-book{display:flex;gap:10px;align-items:center;font-size:13px;background:var(--tint);border-radius:10px;padding:8px 10px}
 .pc-book img{width:30px;flex:0 0 30px;border-radius:2px 4px 4px 2px;box-shadow:2px 3px 8px rgba(0,0,0,.25)}
 .pc-links{margin-top:auto;padding-top:6px;display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px;font-weight:600}
+
+.demo-cta{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;margin-top:18px;padding-top:18px;border-top:1px dashed var(--line);font-size:14px;color:var(--muted)}
+.btn-light{background:var(--tint2);color:var(--red-dark);box-shadow:none;padding:11px 18px}
+.btn-light:hover{background:#E9DAD0;color:var(--red-dark);box-shadow:none}
+.demo-bar{background:#17110F;color:#EADFDA;text-align:center;font-size:14px;padding:10px 16px}
+.demo-bar a{color:#FF8A8F;font-weight:600;margin-left:6px}
+
+/* Logo hệ sinh thái */
+.eco{flex-direction:column;align-items:stretch}
+.logos{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px}
+.logo-tile{height:84px;background:#fff;border:1px solid var(--line);border-radius:14px;display:grid;place-items:center;padding:14px 18px;transition:transform .2s,box-shadow .2s}
+.logo-tile:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(23,17,15,.08)}
+.logo-tile img{max-height:44px;max-width:100%;width:auto;object-fit:contain}
+.logo-tile .wm{text-align:center;line-height:1.15}
+.logo-tile .wm b{display:block;font-size:19px;font-weight:800;letter-spacing:-.01em}
+.logo-tile .wm small{font-size:11px;color:var(--muted);letter-spacing:.04em}

@@ -4,6 +4,7 @@ import { cookies } from 'next/headers';
 import { getAuthor } from '@/data/authors';
 import { getOrders, summarize } from '@/lib/orders';
 import { listRecords } from '@/lib/store';
+import { demoOrders, demoB2B, demoTalkSubs } from '@/lib/demo';
 import { isAuthorized, keyMatches, cookieName } from '@/lib/auth';
 import { Top, Foot } from '../../_chrome';
 
@@ -40,7 +41,8 @@ export default async function Report({ params, searchParams }) {
   const a = getAuthor(slug);
   if (!a) notFound();
 
-  if (!(await isAuthorized(a))) {
+  const demo = !!sp?.demo;
+  if (!demo && !(await isAuthorized(a))) {
     return (
       <>
         <Top />
@@ -56,6 +58,10 @@ export default async function Report({ params, searchParams }) {
             {sp?.sai && <p className="err" style={{ margin: 0 }}>Mã truy cập không đúng.</p>}
             <button className="btn">Xem báo cáo</button>
           </form>
+          <div className="demo-cta">
+            <span>Chưa có mã? Xem thử báo cáo với dữ liệu mẫu.</span>
+            <a className="btn btn-light" href={`/${a.slug}/bao-cao?demo=1`}>Xem báo cáo demo →</a>
+          </div>
           </div>
         </div></section>
         <Foot />
@@ -63,7 +69,9 @@ export default async function Report({ params, searchParams }) {
     );
   }
 
-  const [orders, b2b, talkSubs] = await Promise.all([getOrders(a.slug), listRecords(`b2b/${a.slug}`), listRecords(`notify/talk-${a.slug}`)]);
+  const [orders, b2b, talkSubs] = demo
+    ? [demoOrders(a), demoB2B(a), demoTalkSubs()]
+    : await Promise.all([getOrders(a.slug), listRecords(`b2b/${a.slug}`), listRecords(`notify/talk-${a.slug}`)]);
   const s = summarize(a, orders);
   const t = a.book.threshold;
   const pct = Math.min(100, Math.round((s.copies / t) * 100));
@@ -73,12 +81,13 @@ export default async function Report({ params, searchParams }) {
 
   return (
     <>
-      <Top right={
+      {demo ? <Top /> : <Top right={
         <form action={logout} style={{ display: 'flex', gap: 10, flexWrap: 'wrap' }}>
           <input type="hidden" name="slug" value={a.slug} />
           <a className="btn btn-ghost" href={`/${a.slug}/bao-cao/csv`}>Tải CSV</a>
           <button className="btn btn-ghost">Đăng xuất</button>
-        </form>} />
+        </form>} />}
+      {demo && <div className="demo-bar">Đang xem <b>báo cáo demo</b> với dữ liệu mẫu. Tác giả mở báo cáo thật bằng link riêng Alpha Books gửi. <a href={`/${a.slug}/bao-cao`}>Nhập mã truy cập</a></div>}
       <section className="dash-hero"><div className="wrap">
         <div className="dh-main">
           <img className="cover dh-cover" src={a.book.cover} alt="" width="586" height="829" />

@@ -4,7 +4,15 @@ import Campaigns from './_campaigns';
 
 export const dynamic = 'force-dynamic';
 
-const eco = ['Alpha Books', 'Omega+', 'Sống', 'MedInsights', 'Gamma', 'Mảng Di sản (Legacy)', 'CLB 100 người viết trẻ (W100)'];
+const eco = [
+  { name: 'Alpha Books', logo: '/img/logo/alpha-books.png' },
+  { name: 'Omega+', logo: '/img/logo/omega-plus.png' },
+  { name: 'Sống', logo: '/img/logo/song.png' },
+  { name: 'MedInsights', logo: '/img/logo/medinsights.png' },
+  { name: 'Gamma', logo: '/img/logo/gamma.png' },
+  { name: 'Di sản', sub: 'Legacy' },
+  { name: 'W100', sub: 'CLB 100 người viết trẻ' },
+];
 
 export default function Home() {
   return (
@@ -76,7 +84,11 @@ export default function Home() {
       </div>
       <div className="wrap eco">
         <p className="eyebrow" style={{ color: 'var(--muted)', margin: 0 }}>Hệ sinh thái đồng hành</p>
-        <div>{eco.map((e) => <span key={e} className="pill">{e}</span>)}</div>
+        <div className="logos">{eco.map((e) => (
+          <div key={e.name} className="logo-tile" title={e.name}>
+            {e.logo ? <img src={e.logo} alt={e.name} loading="lazy" /> : <span className="wm"><b>{e.name}</b><small>{e.sub}</small></span>}
+          </div>
+        ))}</div>
       </div></section>
 
       <section className="block"><div className="wrap" style={{ display: 'flex', flexWrap: 'wrap', gap: 24, alignItems: 'center', justifyContent: 'space-between', borderTop: '1px solid var(--line)', paddingTop: 40 }}>
