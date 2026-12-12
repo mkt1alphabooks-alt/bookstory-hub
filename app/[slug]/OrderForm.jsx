@@ -1,5 +1,6 @@
 'use client';
 import { useState } from 'react';
+import Icon from '../Icon';
 
 const vnd = (n) => n.toLocaleString('vi-VN') + ' đ';
 
@@ -35,11 +36,17 @@ export default function OrderForm({ slug, tiers, pickup }) {
 
   return (
     <form className="order" onSubmit={submit}>
-      <div className="full tiers" role="radiogroup" aria-label="Gói đặt trước">
-        {tiers.map((t) => (
-          <label key={t.id} className={`tier${tier === t.id ? ' on' : ''}`}>
+      <div className="full tiercards" role="radiogroup" aria-label="Gói đặt trước">
+        {tiers.map((t, i) => (
+          <label key={t.id} className={`tcard${tier === t.id ? ' on' : ''}${t.hot ? ' hot' : ''}`}>
             <input type="radio" name="tierChoice" checked={tier === t.id} onChange={() => setTier(t.id)} />
-            <span><b>{t.name}</b> · <span style={{ color: 'var(--red)', fontWeight: 600 }}>{t.price ? vnd(t.price) : 'Giá công bố sau'}</span><br /><span className="muted">{t.desc}</span></span>
+            {t.hot && <span className="tc-badge">Được chọn nhiều</span>}
+            <span className="tc-check" aria-hidden="true"><Icon n="check" size={14} /></span>
+            <i className="tc-ico"><Icon n={['bookmark', 'pen', 'users'][i] || 'books'} /></i>
+            <b className="tc-name">{t.name}</b>
+            <span className="tc-price">{t.price ? vnd(t.price) : 'Giá công bố sau'}</span>
+            <ul>{(t.perks || [t.desc]).map((x) => <li key={x}><Icon n="check" size={15} />{x}</li>)}</ul>
+            <span className="tc-cta">{tier === t.id ? 'Đã chọn' : 'Chọn gói này'}</span>
           </label>
         ))}
       </div>

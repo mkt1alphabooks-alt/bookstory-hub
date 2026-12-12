@@ -118,9 +118,9 @@ export const authors = [
       { id: 'tai-tro-chinh', name: 'Nhà tài trợ chính', amount: null, perks: ['Logo trên bìa sau (theo thoả thuận với NXB)', 'Phát biểu tại buổi ra mắt', 'Talk riêng của tác giả tại doanh nghiệp'] },
     ],
     tiers: [
-      { id: 'tieu-chuan', name: 'Gói Tiêu chuẩn', desc: 'Sách + bookmark.', price: null },
-      { id: 'tri-ky', name: 'Gói Tri kỷ', desc: 'Sách có chữ ký tác giả, đánh số, in tên người đặt trước ở trang cuối.', price: null },
-      { id: 'dong-hanh', name: 'Gói Đồng hành', desc: 'Gói Tri kỷ + vé dự buổi trò chuyện riêng với tác giả dịp ra mắt sách.', price: null },
+      { id: 'tieu-chuan', name: 'Gói Tiêu chuẩn', desc: 'Sách + bookmark.', perks: ['Sách in lần đầu', 'Bookmark Book Story'], price: null },
+      { id: 'tri-ky', name: 'Gói Tri kỷ', desc: 'Sách có chữ ký tác giả, đánh số, in tên người đặt trước ở trang cuối.', perks: ['Chữ ký tác giả, sách được đánh số', 'In tên bạn ở trang cuối sách', 'Bookmark Book Story'], hot: true, price: null },
+      { id: 'dong-hanh', name: 'Gói Đồng hành', desc: 'Gói Tri kỷ + vé dự buổi trò chuyện riêng với tác giả dịp ra mắt sách.', perks: ['Toàn bộ quyền lợi Gói Tri kỷ', 'Vé dự buổi trò chuyện riêng với tác giả dịp ra mắt sách'], price: null },
     ],
     // Tiến độ làm sách: status = 'xong' | 'dang-lam' | 'chua'. Alpha Books cập nhật ở đây.
     // Bản demo chưa có dữ liệu thật nên để 'chua' (hiển thị "Chờ cập nhật").
