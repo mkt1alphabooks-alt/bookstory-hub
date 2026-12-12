@@ -18,7 +18,7 @@ export default function Submit() {
   return (
     <>
       <Top />
-      <PageHead eyebrow="Dành cho tác giả cá nhân & tổ chức" title="Ai cũng có thể làm tác giả." aside={<div className="authors-wall">{[['g-le-quoc-vinh-podcast', 'Lê Quốc Vinh'], ['g-tap3-nguyen-xuan-bach', 'Nguyễn Xuân Bách'], ['g-tap2-diem-hang', 'Diễm Hằng'], ['g-tap1-phan-ngoc-minh', 'Phan Ngọc Minh']].map(([f, n]) => <figure key={f}><img src={`/img/${f}.jpg`} alt={n} width="640" height="800" /><figcaption>{n}</figcaption></figure>)}<span className="aw-badge">4 tác giả đã lên sóng Book Story Podcast</span></div>} lead="Alpha Books đồng hành từ bản thảo đến tay độc giả: biên tập, lên sóng Book Story Podcast, chiến dịch đặt trước và phân phối qua 4 Trạm BookStory." />
+      <PageHead eyebrow="Dành cho tác giả cá nhân & tổ chức" title="Ai cũng có thể làm tác giả." aside={<div className="aw2"><div className="aw2-grid">{[['g-le-quoc-vinh-podcast', 'Lê Quốc Vinh', 4], ['g-tap3-nguyen-xuan-bach', 'Nguyễn Xuân Bách', 3], ['g-tap2-diem-hang', 'Diễm Hằng', 2], ['g-tap1-phan-ngoc-minh', 'Phan Ngọc Minh', 1]].map(([f, n, ep]) => <figure key={f}><img src={`/img/${f}.jpg`} alt={n} width="640" height="800" /><figcaption><span>Tập {ep}</span><b>{n}</b></figcaption></figure>)}</div><p className="aw2-note"><b>4 tác giả</b> đã kể câu chuyện cuốn sách của mình trên Book Story Podcast. Người tiếp theo có thể là bạn.</p></div>} lead="Alpha Books đồng hành từ bản thảo đến tay độc giả: biên tập, lên sóng Book Story Podcast, chiến dịch đặt trước và phân phối qua 4 Trạm BookStory." />
       <section className="block"><div className="wrap">
         <p className="eyebrow">Lộ trình xuất bản</p>
         <h2>5 bước từ bản thảo đến tay độc giả</h2>
