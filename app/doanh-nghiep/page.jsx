@@ -1,3 +1,4 @@
+import { nb } from '@/lib/nb';
 import { Top, Foot, PageHead } from '../_chrome';
 import B2BForm from '../B2BForm';
 import { authors } from '@/data/authors';
@@ -48,7 +49,7 @@ export default function Business() {
           {authors.map((a) => (
             <a key={a.slug} href={`/${a.slug}#doanh-nghiep`} className="card" style={{ textDecoration: 'none', color: 'inherit' }}>
               <p className="eyebrow" style={{ marginBottom: 4 }}>{a.name}</p>
-              <h3 style={{ fontSize: 18, marginBottom: 6 }}>{a.book.title}</h3>
+              <h3 style={{ fontSize: 18, marginBottom: 6 }}>{nb(a.book.title)}</h3>
               <p className="muted" style={{ margin: 0, fontSize: 14 }}>Quà tặng từ {a.b2b.minQty} bản{a.b2b.talk ? ' · Có talk riêng' : ''} · Nhận tài trợ</p>
             </a>
           ))}
