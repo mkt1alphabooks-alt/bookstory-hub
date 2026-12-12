@@ -10,6 +10,7 @@ export const podcasts = [
     summary:
       'Vì sao một người làm truyền thông gần 30 năm viết hẳn một cuốn sách hỏi – đáp về công nghiệp văn hóa và kinh tế sáng tạo, và cuốn sách khác gì giữa lúc ai cũng nói về đề tài này.',
     book: 'Hỏi – đáp về Công nghiệp văn hóa và Kinh tế sáng tạo (ra mắt tháng 1/2027)',
+    bookTitle: 'Hỏi – đáp về Công nghiệp văn hóa và Kinh tế sáng tạo',
     photo: '/img/le-quoc-vinh-podcast.jpg',
     authorPage: '/le-quoc-vinh',
     videoUrl: null,
