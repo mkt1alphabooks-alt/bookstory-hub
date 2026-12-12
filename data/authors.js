@@ -33,7 +33,7 @@ export const authors = [
     story: {
       numbers: [
         { n: '132', t: 'câu hỏi dự kiến được giải đáp' },
-        { n: '2008', t: 'năm tác giả bắt đầu nghiên cứu công nghiệp sáng tạo' },
+        { n: '18 năm', t: 'tác giả nghiên cứu công nghiệp sáng tạo (từ 2008)' },
         { n: 'Index', t: 'tra cứu từng khái niệm, không cần đọc từ đầu' },
         { n: 'Mở', t: 'cập nhật mỗi lần tái bản theo chính sách mới' },
       ],
