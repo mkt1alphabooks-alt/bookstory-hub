@@ -1,0 +1,17 @@
+{
+  "name": "bookstory-hub",
+  "version": "0.1.0",
+  "private": true,
+  "description": "BookStory Hub – trang đặt trước sách riêng cho từng tác giả, kèm báo cáo đặt hàng riêng",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "@vercel/blob": "^2.9.0",
+    "next": "^16.5.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  }
+}
