@@ -59,14 +59,24 @@ export default function Home() {
         </div>
       </div></section>
 
-      <section className="block"><div className="wrap">
-        <h2>Trạm BookStory</h2>
-        <p className="muted" style={{ marginTop: 0 }}>Góc sách độc bản tại 4 cửa hàng ở Hà Nội và TP.HCM: nhận sách, gặp tác giả, ra mắt sách.</p>
-        <a href="/tram-bookstory" style={{ fontWeight: 600 }}>Xem các Trạm BookStory →</a>
-        <div style={{ marginTop: 28 }}>
-          <p className="eyebrow" style={{ color: 'var(--muted)' }}>Hệ sinh thái đồng hành</p>
-          {eco.map((e) => <span key={e} className="pill">{e}</span>)}
+      <section className="block"><div className="wrap station">
+        <div className="st-copy">
+          <p className="eyebrow">Trạm BookStory</p>
+          <h2>Nơi sách gặp người đọc</h2>
+          <p className="muted">Góc sách độc bản tại 4 cửa hàng ở Hà Nội và TP.HCM. Mỗi cuốn sách đặt trước trên Hub đều có thể nhận tại Trạm.</p>
+          <div className="st-nums"><div><b>4</b><span>cửa hàng</span></div><div><b>2</b><span>thành phố</span></div><div><b>Thứ Bảy</b><span>Saturday Book Marathon</span></div></div>
+          <a className="btn" href="/tram-bookstory">Xem các Trạm BookStory</a>
         </div>
+        <div className="st-tiles">
+          <div className="tile"><i>📦</i><b>Nhận sách đặt trước</b><span>Chọn nhận tại Trạm khi đặt, không mất phí giao.</span></div>
+          <div className="tile"><i>✍️</i><b>Gặp tác giả</b><span>Ký tặng, trò chuyện riêng cho gói Đồng hành.</span></div>
+          <div className="tile"><i>🎤</i><b>Ra mắt sách</b><span>Mỗi cuốn sách đủ ngưỡng có buổi ra mắt tại Trạm.</span></div>
+          <div className="tile"><i>📚</i><b>Sách độc bản</b><span>Các đầu sách độc quyền chỉ có ở Trạm và trên Hub.</span></div>
+        </div>
+      </div>
+      <div className="wrap eco">
+        <p className="eyebrow" style={{ color: 'var(--muted)', margin: 0 }}>Hệ sinh thái đồng hành</p>
+        <div>{eco.map((e) => <span key={e} className="pill">{e}</span>)}</div>
       </div></section>
 
       <section className="block"><div className="wrap" style={{ display: 'flex', flexWrap: 'wrap', gap: 24, alignItems: 'center', justifyContent: 'space-between', borderTop: '1px solid var(--line)', paddingTop: 40 }}>
