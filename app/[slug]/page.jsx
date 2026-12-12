@@ -115,7 +115,7 @@ export default async function AuthorPage({ params }) {
 
       {a.story && (() => { const ep = podcasts.find((p) => p.authorPage === `/${a.slug}`); return (
         <section className="block dark" id="podcast"><div className="wrap">
-          <p className="eyebrow">Book Story Podcast · Tập {ep?.ep}</p>
+          <p className="eyebrow">Book&nbsp;Story&nbsp;Podcast · Tập&nbsp;{ep?.ep}</p>
           <h2>Nghe tác giả kể về cuốn sách</h2>
           <div className="pod">
             <div className="pod-media">

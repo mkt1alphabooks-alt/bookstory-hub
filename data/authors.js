@@ -21,7 +21,7 @@ export const authors = [
     book: {
       title: 'Hỏi – đáp về Công nghiệp văn hóa và Kinh tế sáng tạo',
       shortTitle: 'Công nghiệp văn hóa',
-      publisher: 'Alpha Books – NXB Dân Trí',
+      publisher: 'Alpha Books – NXB\u00A0Dân\u00A0Trí',
       imprint: 'Alpha Books',
       launch: 'Tháng 1/2027',
       intro:
