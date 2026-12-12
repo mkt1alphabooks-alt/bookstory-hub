@@ -1,3 +1,4 @@
+import { nb } from '@/lib/nb';
 import { podcasts } from '@/data/podcasts';
 
 export default function Podcasts({ highlight }) {
@@ -11,7 +12,7 @@ export default function Podcasts({ highlight }) {
             <h3 style={{ fontSize: 18 }}>{p.title}</h3>
             <p className="muted" style={{ margin: 0, fontSize: 14 }}>{p.role}</p>
             <p style={{ margin: '4px 0 0', fontSize: 15 }}>{p.summary}</p>
-            <p style={{ margin: '4px 0 0', fontSize: 13 }}><b>Sách:</b> {p.book}</p>
+            <p style={{ margin: '4px 0 0', fontSize: 13 }}><b>Sách:</b> {nb(p.book)}</p>
             <div style={{ marginTop: 'auto', paddingTop: 10, display: 'flex', flexWrap: 'wrap', gap: 10, fontSize: 14, fontWeight: 600 }}>
               {p.videoUrl ? <a href={p.videoUrl} target="_blank" rel="noopener">Xem tập {p.ep} →</a> : <span className="muted">Video sắp lên sóng</span>}
               {p.authorPage && <a href={p.authorPage}>Đặt trước sách →</a>}

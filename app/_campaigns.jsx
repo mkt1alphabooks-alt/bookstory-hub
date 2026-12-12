@@ -29,14 +29,14 @@ export default async function Campaigns({ showUpcoming = true }) {
         return (
           <Card key={a.slug} href={`/${a.slug}`} cover={a.book.cover} alt={`Bìa sách ${a.book.title}`}
             status="Đang đặt trước" statusColor="var(--red)" title={a.book.title} author={a.name}
-            meta={`Ra mắt ${a.book.launch.toLowerCase()}`}
+            meta={<>Ra mắt {a.book.launch.toLowerCase()}<br />{a.book.publisher}</>}
             bottom={<><div className="bar" style={{ height: 8 }}><div style={{ width: `${pct}%` }} /></div><span className="bc-cta" style={{ color: 'var(--ink)', fontWeight: 500 }}>{c}/{a.book.threshold} bản để vào in</span></>} />
         );
       })}
       {showUpcoming && upcoming.map((p) => (
         <Card key={p.notify} href={`/sach#${p.notify}`} cover={p.cover} mock={p.coverMockup} alt={`Bìa minh hoạ sách của ${p.guest}`}
           status="Sắp mở đặt trước" statusColor="var(--muted)" title={p.bookTitle} author={p.guest}
-          meta={`${p.bookStatus} · Podcast tập ${p.ep}`}
+          meta={<>{p.bookStatus}<br />Book Story Podcast tập {p.ep}</>}
           bottom={<span className="bc-cta">Nhận thông báo →</span>} />
       ))}
     </div>
