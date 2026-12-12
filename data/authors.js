@@ -28,6 +28,26 @@ export const authors = [
         'Công nghiệp văn hóa và kinh tế sáng tạo đang được nhắc đến ở khắp nơi, nhưng không phải ai cũng hiểu rõ chúng là gì và vận hành ra sao. Cuốn sách được viết dưới dạng hỏi – đáp, đi thẳng vào những câu hỏi mà người làm nghề, doanh nghiệp và người trẻ thường đặt ra.',
       threshold: 200,
     },
+    // mode: 'preorder' (chưa in, nhận đặt trước) | 'buy' (đã phát hành, mua ngay với giá listPrice)
+    mode: 'preorder',
+    listPrice: null,
+    // Gói doanh nghiệp: giá theo số lượng (VND/bản). null = báo giá theo yêu cầu.
+    b2b: {
+      minQty: 50,
+      perks: ['In logo doanh nghiệp hoặc lời đề tặng ở trang đầu', 'Chữ ký tác giả', 'Hộp quà, thiệp theo nhận diện doanh nghiệp', 'Hoá đơn VAT, giao tận nơi'],
+      priceBreaks: [
+        { from: 50, price: null },
+        { from: 100, price: null },
+        { from: 300, price: null },
+      ],
+      talk: true,
+    },
+    // Tài trợ / Đồng hành xuất bản: quyền lợi, KHÔNG chia lợi nhuận. amount null = liên hệ.
+    sponsor: [
+      { id: 'dong-hanh', name: 'Nhà đồng hành', amount: null, perks: ['Tên trong trang cảm ơn của sách', 'Sách có chữ ký tác giả'] },
+      { id: 'tai-tro', name: 'Nhà tài trợ', amount: null, perks: ['Logo trong trang cảm ơn của sách', 'Vé dự buổi ra mắt sách', 'Số lượng sách tặng theo thoả thuận'] },
+      { id: 'tai-tro-chinh', name: 'Nhà tài trợ chính', amount: null, perks: ['Logo trên bìa sau (theo thoả thuận với NXB)', 'Phát biểu tại buổi ra mắt', 'Talk riêng của tác giả tại doanh nghiệp'] },
+    ],
     tiers: [
       { id: 'tieu-chuan', name: 'Gói Tiêu chuẩn', desc: 'Sách + bookmark.', price: null },
       { id: 'tri-ky', name: 'Gói Tri kỷ', desc: 'Sách có chữ ký tác giả, đánh số, in tên người đặt trước ở trang cuối.', price: null },

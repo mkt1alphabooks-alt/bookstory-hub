@@ -1,6 +1,7 @@
 const links = [
   ['/sach', 'Sách đặt trước'],
   ['/podcast', 'Podcast'],
+  ['/doanh-nghiep', 'Doanh nghiệp'],
   ['/gui-ban-thao', 'Gửi bản thảo'],
   ['/tram-bookstory', 'Trạm BookStory'],
   ['/khu-vuc-tac-gia', 'Khu vực tác giả'],
@@ -32,7 +33,7 @@ export function Foot() {
           <p style={{ margin: '12px 0 0' }}>BookStory Hub – Nền tảng Đặt trước &amp; Đồng hành Xuất bản của Alpha Books.</p>
         </div>
         <div className="fcol"><b>Độc giả</b><a href="/sach">Sách đặt trước</a><a href="/podcast">Book Story Podcast</a><a href="/#hoi-dap">Hỏi đáp</a></div>
-        <div className="fcol"><b>Tác giả &amp; tổ chức</b><a href="/gui-ban-thao">Gửi bản thảo</a><a href="/khu-vuc-tac-gia">Khu vực tác giả</a><a href="/quan-tri">Quản trị</a></div>
+        <div className="fcol"><b>Tác giả &amp; tổ chức</b><a href="/gui-ban-thao">Gửi bản thảo</a><a href="/doanh-nghiep">Quà tặng &amp; talk doanh nghiệp</a><a href="/khu-vuc-tac-gia">Khu vực tác giả</a><a href="/quan-tri">Quản trị</a></div>
         <div className="fcol"><b>Kết nối</b><a href="https://bookstory.alphabooks.vn/">bookstory.alphabooks.vn</a><a href="/tram-bookstory">Trạm BookStory</a></div>
       </div>
     </footer>

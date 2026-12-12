@@ -2,12 +2,14 @@ import { notFound, redirect } from 'next/navigation';
 import { cookies } from 'next/headers';
 import { getAuthor } from '@/data/authors';
 import { getOrders, summarize } from '@/lib/orders';
+import { listRecords } from '@/lib/store';
 import { isAuthorized, keyMatches, cookieName } from '@/lib/auth';
 import { Top, Foot } from '../../_chrome';
 
 export const dynamic = 'force-dynamic';
 export const metadata = { title: 'Báo cáo đặt hàng', robots: { index: false, follow: false } };
 
+const B2B = { 'qua-tang': 'Quà tặng', talk: 'Talk', 'tai-tro': 'Tài trợ' };
 const vnd = (n) => n.toLocaleString('vi-VN') + ' đ';
 const fmt = (iso) => new Date(iso).toLocaleString('vi-VN', { timeZone: 'Asia/Ho_Chi_Minh', hour12: false });
 
@@ -57,7 +59,7 @@ export default async function Report({ params, searchParams }) {
     );
   }
 
-  const orders = await getOrders(a.slug);
+  const [orders, b2b] = await Promise.all([getOrders(a.slug), listRecords(`b2b/${a.slug}`)]);
   const s = summarize(a, orders);
   const t = a.book.threshold;
   const pct = Math.min(100, Math.round((s.copies / t) * 100));
@@ -134,6 +136,18 @@ export default async function Report({ params, searchParams }) {
             {orders.length === 0 && <tr><td colSpan={10} className="muted">Chưa có đơn đặt trước.</td></tr>}
             {orders.map((o) => (
               <tr key={o.id}><td>{o.code}</td><td style={{ whiteSpace: 'nowrap' }}>{fmt(o.createdAt)}</td><td>{o.name}</td><td>{o.phone}</td><td>{o.email}</td><td>{tierName[o.tier]}</td><td>{o.quantity}</td><td>{pickName[o.pickup]}</td><td>{o.address}</td><td>{o.note}</td></tr>
+            ))}
+          </tbody>
+        </table></div>
+      </div></section>
+      <section className="block" style={{ paddingTop: 0 }}><div className="wrap">
+        <h3 style={{ marginBottom: 12 }}>Yêu cầu từ doanh nghiệp ({b2b.length})</h3>
+        <div className="tablebox"><table>
+          <thead><tr><th>Mã</th><th>Thời gian</th><th>Nhu cầu</th><th>Doanh nghiệp</th><th>Liên hệ</th><th>SL</th><th>Thời điểm</th><th>Ghi chú</th></tr></thead>
+          <tbody>
+            {b2b.length === 0 && <tr><td colSpan={8} className="muted">Chưa có yêu cầu.</td></tr>}
+            {b2b.map((r) => (
+              <tr key={r.id}><td>DN-{r.id.toUpperCase()}</td><td style={{ whiteSpace: 'nowrap' }}>{fmt(r.createdAt)}</td><td>{r.types.map((t) => B2B[t]).join(', ')}{r.sponsorTier && r.types.includes('tai-tro') ? ` (${r.sponsorTier})` : ''}</td><td>{r.company}</td><td>{r.contactName}{r.role ? `, ${r.role}` : ''}<br />{r.phone} {r.email}</td><td>{r.quantity}</td><td>{r.timing}</td><td>{r.note}</td></tr>
             ))}
           </tbody>
         </table></div>

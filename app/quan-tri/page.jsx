@@ -44,11 +44,14 @@ export default async function Admin({ searchParams }) {
     );
   }
 
-  const [ordersBy, manuscripts, notifyBy] = await Promise.all([
+  const [ordersBy, manuscripts, notifyBy, b2b] = await Promise.all([
     Promise.all(authors.map((a) => getOrders(a.slug))),
     listRecords('manuscripts'),
     Promise.all(podcasts.filter((p) => p.notify).map(async (p) => [p, await listRecords(`notify/${p.notify}`)])),
+    listRecords('b2b'),
   ]);
+  const B2B = { 'qua-tang': 'Quà tặng', talk: 'Talk', 'tai-tro': 'Tài trợ' };
+  const bookName = Object.fromEntries(authors.map((a) => [a.slug, a.book.title]));
   const sums = authors.map((a, i) => [a, summarize(a, ordersBy[i])]);
   const totalCopies = sums.reduce((s, [, x]) => s + x.copies, 0);
   const totalNotify = notifyBy.reduce((s, [, l]) => s + l.length, 0);
@@ -64,6 +67,7 @@ export default async function Admin({ searchParams }) {
           <div className="kpi"><b>{totalCopies}</b>bản đã đặt trước</div>
           <div className="kpi"><b>{manuscripts.length}</b>bản thảo đã nhận</div>
           <div className="kpi"><b>{totalNotify}</b>đăng ký nhận thông báo</div>
+          <div className="kpi"><b>{b2b.length}</b>yêu cầu doanh nghiệp</div>
         </div>
       </div></section>
 
@@ -77,6 +81,19 @@ export default async function Admin({ searchParams }) {
           ))}</tbody>
         </table></div>
         <p className="note">Mỗi tác giả xem báo cáo riêng bằng link riêng; trang này cho Alpha Books xem tổng hợp.</p>
+      </div></section>
+
+      <section className="block" style={{ paddingTop: 0 }}><div className="wrap">
+        <h3 style={{ marginBottom: 12 }}>Yêu cầu doanh nghiệp: quà tặng, talk, tài trợ ({b2b.length})</h3>
+        <div className="tablebox"><table>
+          <thead><tr><th>Mã</th><th>Thời gian</th><th>Sách</th><th>Nhu cầu</th><th>Doanh nghiệp</th><th>Liên hệ</th><th>SL</th><th>Thời điểm</th><th>Ghi chú</th></tr></thead>
+          <tbody>
+            {b2b.length === 0 && <tr><td colSpan={9} className="muted">Chưa có yêu cầu.</td></tr>}
+            {b2b.map((r) => (
+              <tr key={r.id}><td>DN-{r.id.toUpperCase()}</td><td style={{ whiteSpace: 'nowrap' }}>{fmt(r.createdAt)}</td><td>{bookName[r.book] || 'Chưa chọn'}</td><td>{r.types.map((t) => B2B[t]).join(', ')}{r.sponsorTier && r.types.includes('tai-tro') ? ` (${r.sponsorTier})` : ''}</td><td>{r.company}</td><td>{r.contactName}{r.role ? `, ${r.role}` : ''}<br />{r.phone} {r.email}</td><td>{r.quantity}</td><td>{r.timing}</td><td>{r.note}</td></tr>
+            ))}
+          </tbody>
+        </table></div>
       </div></section>
 
       <section className="block" style={{ paddingTop: 0 }}><div className="wrap">

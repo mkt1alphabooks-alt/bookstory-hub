@@ -69,6 +69,15 @@ export default function Home() {
         </div>
       </div></section>
 
+      <section className="block"><div className="wrap" style={{ display: 'flex', flexWrap: 'wrap', gap: 24, alignItems: 'center', justifyContent: 'space-between', borderTop: '1px solid var(--line)', paddingTop: 40 }}>
+        <div style={{ flex: '1 1 480px' }}>
+          <p className="eyebrow">Dành cho doanh nghiệp</p>
+          <h2>Quà tặng tri thức, talk riêng với tác giả, đồng hành xuất bản</h2>
+          <p className="muted" style={{ margin: 0 }}>Sách in logo, lời đề tặng từ 50 bản; mời tác giả trò chuyện cùng đội ngũ; tài trợ để một cuốn sách ra đời.</p>
+        </div>
+        <a className="btn" href="/doanh-nghiep">Xem giải pháp doanh nghiệp</a>
+      </div></section>
+
       <section className="block tint" id="hoi-dap"><div className="wrap" style={{ maxWidth: 860 }}>
         <h2>Hỏi đáp</h2>
         <details><summary>Đặt trước khác gì mua sách thông thường?</summary><p>Sách chỉ được in khi đủ số bản đặt trước. Bạn là một trong những người giúp cuốn sách ra đời, và được hưởng quyền lợi riêng theo gói.</p></details>
