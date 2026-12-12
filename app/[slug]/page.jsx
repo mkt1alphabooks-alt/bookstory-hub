@@ -45,9 +45,14 @@ export default async function AuthorPage({ params }) {
             <a className="btn" href="#dat-truoc">{buy ? 'Mua ngay' : 'Đặt trước cuốn sách'}</a>
             <a className="btn btn-ghost" href="#doanh-nghiep" style={{ color: '#fff' }}>Dành cho doanh nghiệp</a>
           </div>
+          <div className="facts">
+            <div><b>{a.book.launch}</b><span>Dự kiến ra mắt</span></div>
+            {!buy && <div><b>{t} bản</b><span>Ngưỡng để vào in</span></div>}
+            {a.press?.length > 0 && <div><b>{a.press.length} bài</b><span>Báo chí về tác giả</span></div>}
+          </div>
         </div>
         <div className="media">
-          <div style={{ background: '#2A1E1E', borderRadius: 12, padding: '36px 24% 80px' }}>
+          <div className="stage">
             <img className="cover" src={a.book.cover} alt={`Bìa sách ${a.book.title}`} width="586" height="829" />
           </div>
           {!buy && <div className="progress">
@@ -61,13 +66,23 @@ export default async function AuthorPage({ params }) {
         </div>
       </div></section>
 
-      <section className="block"><div className="wrap" style={{ maxWidth: 860 }}>
+      <nav className="subnav" aria-label="Mục trong trang"><div className="wrap">
+        <a href="#ve-sach">Về cuốn sách</a>
+        <a href="#tac-gia">Tác giả</a>
+        <a href="#podcast">Podcast</a>
+        {a.talks && <a href="#talk">Talk & sự kiện</a>}
+        {a.press?.length > 0 && <a href="#tin-tuc">Báo chí</a>}
+        <a href="#doanh-nghiep">Doanh nghiệp</a>
+        <a className="go" href="#dat-truoc">{buy ? 'Mua ngay' : 'Đặt trước'}</a>
+      </div></nav>
+
+      <section className="block" id="ve-sach"><div className="wrap" style={{ maxWidth: 860 }}>
         <p className="eyebrow">Về cuốn sách</p>
         <h2>Vì sao nên đọc cuốn sách này?</h2>
         <p style={{ fontSize: 18 }}>{a.book.intro}</p>
       </div></section>
 
-      <section className="block tint"><div className="wrap author">
+      <section className="block tint" id="tac-gia"><div className="wrap author">
         <img src={a.photo} alt={a.name} width="1200" height="900" />
         <div className="txt">
           <p className="eyebrow">Tác giả</p>
@@ -91,7 +106,7 @@ export default async function AuthorPage({ params }) {
           <div className="talkgrid">
             {a.talks.events.map((e) => (
               <div className="card event" key={e.title}>
-                <p className={`pill ${e.status}`}>{e.kind}</p>
+                <p className={`evpill ${e.status}`}>{e.kind}</p>
                 <h3>{e.title}</h3>
                 <p className="ev-when">{e.when}</p>
                 <p className="muted" style={{ margin: 0 }}>{e.where}</p>
