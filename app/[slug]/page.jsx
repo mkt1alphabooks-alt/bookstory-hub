@@ -36,7 +36,7 @@ export default async function AuthorPage({ params }) {
 
   return (
     <>
-      <Top right={<a className="btn" href="#dat-truoc" style={{ padding: '10px 16px' }}>Đặt trước</a>} />
+      <Top />
       <section className="hero"><div className="wrap">
         <div className="copy">
           <p className="eyebrow">{a.book.imprint} · {buy ? 'Đã phát hành' : `Đặt trước · Ra mắt ${a.book.launch}`}</p>
