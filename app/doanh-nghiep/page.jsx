@@ -29,7 +29,7 @@ const services = [
     demo: 'talk',
   },
   {
-    id: 'tai-tro', n: '03', title: 'Đồng hành xuất bản', img: '/img/dn/tang-sach-vinh.jpg', cap: 'Tác giả Lê Quốc Vinh và ông Nguyễn Cảnh Bình',
+    id: 'tai-tro', n: '03', title: 'Đồng hành xuất bản', img: '/img/dn/alpha.jpg', cap: 'Không gian Alpha Books',
     lead: 'Tài trợ để một cuốn sách giá trị ra đời. Không chia lợi nhuận, doanh nghiệp nhận quyền lợi truyền thông và sách tặng.',
     acts: ['Ba mức: Nhà đồng hành, Nhà tài trợ, Nhà tài trợ chính', 'Tên hoặc logo trong trang cảm ơn của sách', 'Vé dự và phát biểu tại buổi ra mắt', 'Sách tặng theo thoả thuận'],
     gets: ['Dấu ấn lâu dài trong một cuốn sách', 'Có mặt trong truyền thông ra mắt sách', 'Gắn tên với tri thức và văn hoá đọc'],

@@ -23,7 +23,7 @@ export default function Stations() {
         <div className="copy sub">
           <p className="eyebrow">Trạm BookStory</p>
           <h1>Nơi sách gặp người&nbsp;đọc</h1>
-          <p className="lead">Góc sách độc bản tại 4 cửa hàng ở Hà Nội và TP.HCM: nhận sách đặt trước, gặp tác giả, dự buổi ra mắt sách và Saturday Book&nbsp;Marathon.</p>
+          <p className="lead">Góc sách độc bản tại 4 cửa hàng ở Hà Nội và TP.HCM. Đến Trạm để nhậnở Hà Nội và TP.HCM: nhận sách đặt trước, gặp tác giả, dự buổi ra mắt sách và Saturday Book&nbsp;Marathon.nbsp;sách đặt trước, gặp tácở Hà Nội và TP.HCM: nhận sách đặt trước, gặp tác giả, dự buổi ra mắt sách và Saturday Book&nbsp;Marathon.nbsp;giả, dự buổi ra mắt sách và Saturday Book&nbsp;Marathon.</p>
           <div className="th-nums">
             <div><b>4</b><span>cửa hàng</span></div>
             <div><b>2</b><span>thành phố</span></div>
