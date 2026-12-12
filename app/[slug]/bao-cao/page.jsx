@@ -59,7 +59,7 @@ export default async function Report({ params, searchParams }) {
     );
   }
 
-  const [orders, b2b] = await Promise.all([getOrders(a.slug), listRecords(`b2b/${a.slug}`)]);
+  const [orders, b2b, talkSubs] = await Promise.all([getOrders(a.slug), listRecords(`b2b/${a.slug}`), listRecords(`notify/talk-${a.slug}`)]);
   const s = summarize(a, orders);
   const t = a.book.threshold;
   const pct = Math.min(100, Math.round((s.copies / t) * 100));
@@ -149,6 +149,16 @@ export default async function Report({ params, searchParams }) {
             {b2b.map((r) => (
               <tr key={r.id}><td>DN-{r.id.toUpperCase()}</td><td style={{ whiteSpace: 'nowrap' }}>{fmt(r.createdAt)}</td><td>{r.types.map((t) => B2B[t]).join(', ')}{r.sponsorTier && r.types.includes('tai-tro') ? ` (${r.sponsorTier})` : ''}</td><td>{r.company}</td><td>{r.contactName}{r.role ? `, ${r.role}` : ''}<br />{r.phone} {r.email}</td><td>{r.quantity}</td><td>{r.timing}</td><td>{r.note}</td></tr>
             ))}
+          </tbody>
+        </table></div>
+      </div></section>
+      <section className="block" style={{ paddingTop: 0 }}><div className="wrap">
+        <h3 style={{ marginBottom: 12 }}>Đăng ký nhận lịch talk ({talkSubs.length})</h3>
+        <div className="tablebox"><table>
+          <thead><tr><th>Họ tên</th><th>Liên hệ</th><th>Thời gian</th></tr></thead>
+          <tbody>
+            {talkSubs.length === 0 && <tr><td colSpan={3} className="muted">Chưa có đăng ký.</td></tr>}
+            {talkSubs.map((n) => <tr key={n.id}><td>{n.name}</td><td>{n.contact}</td><td style={{ whiteSpace: 'nowrap' }}>{fmt(n.createdAt)}</td></tr>)}
           </tbody>
         </table></div>
       </div></section>

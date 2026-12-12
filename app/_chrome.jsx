@@ -10,7 +10,6 @@ const links = [
 export function Top({ right }) {
   return (
     <>
-      <div className="demo">Bản demo nội bộ: chưa nhận thanh toán, dữ liệu có thể được xoá.</div>
       <header className="top">
         <div className="wrap">
           <a className="brand" href="/"><img src="/img/logo.png" alt="BookStory" width="137" height="40" /><span>HUB</span></a>

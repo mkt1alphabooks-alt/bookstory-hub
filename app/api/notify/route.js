@@ -1,11 +1,14 @@
 import { NextResponse } from 'next/server';
 import { getUpcoming } from '@/data/podcasts';
+import { getAuthor } from '@/data/authors';
 import { saveRecord, newId } from '@/lib/store';
 
 export async function POST(req) {
   const b = await req.json().catch(() => null);
   if (!b) return NextResponse.json({ error: 'Dữ liệu không hợp lệ.' }, { status: 400 });
-  const up = getUpcoming(b.book);
+  const book = String(b.book || '');
+  const talkAuthor = book.startsWith('talk-') ? getAuthor(book.slice(5)) : null;
+  const up = talkAuthor ? { notify: `talk-${talkAuthor.slug}` } : getUpcoming(book);
   const name = String(b.name || '').trim().slice(0, 120);
   const contact = String(b.contact || '').trim().slice(0, 160);
   if (!up || !name || contact.length < 6) return NextResponse.json({ error: 'Vui lòng nhập họ tên và điện thoại/email.' }, { status: 400 });

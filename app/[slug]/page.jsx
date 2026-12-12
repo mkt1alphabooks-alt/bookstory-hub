@@ -4,6 +4,7 @@ import { getOrderedCopies } from '@/lib/orders';
 import { Top, Foot } from '../_chrome';
 import OrderForm from './OrderForm';
 import B2BForm from '../B2BForm';
+import NotifyForm from '../NotifyForm';
 import Podcasts from '../_podcasts';
 import { podcasts } from '@/data/podcasts';
 
@@ -81,6 +82,57 @@ export default async function AuthorPage({ params }) {
         <h2>Nghe câu chuyện đằng sau cuốn sách</h2>
         <Podcasts highlight={podcasts.find((p) => p.authorPage === `/${a.slug}`)?.ep} />
       </div></section>
+
+      {a.talks && (
+        <section className="block tint" id="talk"><div className="wrap">
+          <p className="eyebrow">Talk & sự kiện</p>
+          <h2>Gặp {a.honorific.toLowerCase()} {a.name} tại các buổi talk</h2>
+          <p className="muted" style={{ maxWidth: 760 }}>{a.talks.intro}</p>
+          <div className="talkgrid">
+            {a.talks.events.map((e) => (
+              <div className="card event" key={e.title}>
+                <p className={`pill ${e.status}`}>{e.kind}</p>
+                <h3>{e.title}</h3>
+                <p className="ev-when">{e.when}</p>
+                <p className="muted" style={{ margin: 0 }}>{e.where}</p>
+                {e.href && <a className="ev-link" href={e.href}>Xem chi tiết →</a>}
+              </div>
+            ))}
+          </div>
+          <h3 style={{ margin: '36px 0 14px' }}>Chủ đề {a.honorific.toLowerCase()} {a.name} chia sẻ</h3>
+          <div className="topics">
+            {a.talks.topics.map((t, i) => (
+              <div className="topic" key={t.title}><span className="tnum">0{i + 1}</span><div><p className="t-title">{t.title}</p><p className="muted" style={{ margin: 0 }}>{t.desc}</p></div></div>
+            ))}
+          </div>
+          <div className="talkcta">
+            <div style={{ flex: '1 1 280px' }}>
+              <p className="t-title" style={{ margin: '0 0 4px' }}>Nhận lịch talk sớm nhất</p>
+              <p className="muted" style={{ margin: 0 }}>Để lại liên hệ, Alpha Books sẽ báo khi có lịch ra mắt sách và talk công khai. Doanh nghiệp muốn mời talk riêng, xem <a href="#doanh-nghiep">mục Doanh nghiệp</a>.</p>
+            </div>
+            <div style={{ flex: '2 1 420px' }}><NotifyForm slug={`talk-${a.slug}`} label="Nhận lịch talk" doneText="Đã ghi nhận. Alpha Books sẽ gửi bạn lịch talk khi được công bố." /></div>
+          </div>
+        </div></section>
+      )}
+
+      {a.press?.length > 0 && (
+        <section className="block" id="tin-tuc"><div className="wrap">
+          <p className="eyebrow">Tin tức & báo chí</p>
+          <h2>{a.honorific} {a.name} trên báo chí</h2>
+          <p className="muted" style={{ maxWidth: 760 }}>Các bài phỏng vấn, bài viết và trích dẫn quan điểm của tác giả. Bấm để đọc bài gốc trên trang báo.</p>
+          <ul className="press">
+            {a.press.map((n) => (
+              <li key={n.url}>
+                <a href={n.url} target="_blank" rel="noopener noreferrer">
+                  <span className="pr-meta"><b>{n.outlet}</b> · {n.date} · {n.type}</span>
+                  <span className="pr-title">{n.title}</span>
+                  <span className="pr-go" aria-hidden="true">↗</span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div></section>
+      )}
 
       <section className="block tint" id="dat-truoc"><div className="wrap" style={{ maxWidth: 860 }}>
         <p className="eyebrow">{buy ? 'Mua sách' : 'Đặt trước'}</p>
