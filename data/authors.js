@@ -29,6 +29,52 @@ export const authors = [
       threshold: 200,
       cover: '/img/bia-le-quoc-vinh.jpg',
     },
+    // Chất liệu từ Book Story Podcast Tập 4 (bản ghi 12/2026). Trích dẫn đã làm sạch lỗi bóc băng, giữ nguyên ý.
+    story: {
+      numbers: [
+        { n: '132', t: 'câu hỏi dự kiến được giải đáp' },
+        { n: '2008', t: 'năm tác giả bắt đầu nghiên cứu công nghiệp sáng tạo' },
+        { n: 'Index', t: 'tra cứu từng khái niệm, không cần đọc từ đầu' },
+        { n: 'Mở', t: 'cập nhật mỗi lần tái bản theo chính sách mới' },
+      ],
+      inside: [
+        { t: 'Khái niệm chuẩn', d: 'Những khái niệm căn bản nhất về công nghiệp văn hóa của thế giới và của Việt Nam, giải thích dễ hiểu.' },
+        { t: 'Con đường của Việt Nam', d: 'Nghiên cứu riêng của tác giả qua nhiều năm làm việc với cơ quan, địa phương và doanh nghiệp.' },
+        { t: 'Hiểu đúng về IP', d: 'Sở hữu trí tuệ là gì, khai thác và phát triển quyền của mình thế nào để tạo giá trị kinh tế.' },
+        { t: 'Học qua tình huống', d: 'Các vấn đề được đặt ra và giải mã thông qua tình huống thực tế (case study).' },
+      ],
+      myth: {
+        wrong: 'Cứ tổ chức một hoạt động có tính văn hóa, như một lễ hội, là đang làm công nghiệp văn hóa.',
+        right: 'Công nghiệp văn hóa phải có kế hoạch, có định hướng thị trường, tạo ra giá trị kinh tế cao, bằng cách đưa hàm lượng sáng tạo vào sản phẩm và biến nó thành tài sản trí tuệ (IP).',
+      },
+      quotes: [
+        { q: 'Công nghiệp văn hóa không phải chỉ là thể hiện những giá trị văn hóa chúng ta đang có. Đấy là hiểu nhầm lớn nhất.', at: '10:19' },
+        { q: 'Cuốn sách của anh là một IP, nhưng ý tưởng về một nhân vật trong cuốn sách ấy cũng là một IP.', at: '17:58' },
+        { q: 'Không có cuốn sách nào là chân lý tuyệt đối. Nó có thể được phản biện, được đóng góp thêm để hoàn thiện hệ thống tri thức về công nghiệp văn hóa cho Việt Nam.', at: '41:27' },
+      ],
+      readers: [
+        { t: 'Cán bộ văn hóa địa phương', d: 'Người đang cần biến vốn văn hóa của tỉnh, xã, phường thành sản phẩm có giá trị.' },
+        { t: 'Nhà tư vấn, người làm chính sách', d: 'Để cùng “nói chung một ngôn ngữ” khi bàn về công nghiệp văn hóa.' },
+        { t: 'Giảng viên, sinh viên', d: 'Tra cứu theo từng vấn đề như một cuốn cẩm nang gối đầu giường.' },
+        { t: 'Doanh nghiệp, người sáng tạo', d: 'Những người then chốt của công nghiệp văn hóa, cần hiểu cách phát triển và khai thác IP.' },
+      ],
+      journey: [
+        { when: '2008', t: 'Bắt đầu nghiên cứu công nghiệp sáng tạo' },
+        { when: '15–16 năm trước', t: 'Ý tưởng đầu tiên: một cuốn sách 88 câu hỏi cho câu lạc bộ doanh nhân sáng tạo' },
+        { when: 'Hơn một năm qua', t: 'Viết lại từ đầu, mở rộng thành khoảng 132 câu hỏi' },
+        { when: 'Tháng 12/2026', t: 'Biên tập gần xong, đang thiết kế cùng Alpha Books' },
+        { when: 'Tháng 1/2027', t: 'Ra mắt sách' },
+      ],
+      chapters: [
+        { at: '03:40', t: 'Cuốn sách ra đời từ đâu' },
+        { at: '06:32', t: 'Khác gì những cuốn sách khác' },
+        { at: '10:19', t: 'Hiểu nhầm lớn nhất về công nghiệp văn hóa' },
+        { at: '13:15', t: 'Từ 88 lên 132 câu hỏi' },
+        { at: '17:18', t: 'IP là gì, khai thác thế nào' },
+        { at: '18:28', t: 'Ai nên đọc cuốn sách này' },
+        { at: '40:41', t: 'Kỳ vọng của tác giả' },
+      ],
+    },
     // Talk & sự kiện của tác giả. date: null = chưa chốt lịch (hiện "Sẽ công bố").
     talks: {
       intro: 'Ông Lê Quốc Vinh có nhiều năm chia sẻ về công nghiệp văn hóa, kinh tế sáng tạo, thương hiệu và bản quyền trên báo chí và các diễn đàn ngành. Các buổi talk quanh cuốn sách sẽ đi sâu vào những câu hỏi mà doanh nghiệp, nhà sáng tạo và người làm chính sách đang đặt ra.',
@@ -79,9 +125,9 @@ export const authors = [
     // Tiến độ làm sách: status = 'xong' | 'dang-lam' | 'chua'. Alpha Books cập nhật ở đây.
     // Bản demo chưa có dữ liệu thật nên để 'chua' (hiển thị "Chờ cập nhật").
     production: [
-      { step: 'Nhận bản thảo', status: 'chua' },
-      { step: 'Biên tập', status: 'chua' },
-      { step: 'Thiết kế bìa & dàn trang', status: 'chua' },
+      { step: 'Nhận bản thảo', status: 'xong' },
+      { step: 'Biên tập', status: 'dang-lam' },
+      { step: 'Thiết kế bìa & dàn trang', status: 'dang-lam' },
       { step: 'Duyệt morat', status: 'chua' },
       { step: 'In', status: 'chua' },
       { step: 'Ra mắt (dự kiến tháng 1/2027)', status: 'chua' },

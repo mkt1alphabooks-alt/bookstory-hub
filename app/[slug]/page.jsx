@@ -69,8 +69,10 @@ export default async function AuthorPage({ params }) {
 
       <nav className="subnav" aria-label="Mục trong trang"><div className="wrap">
         <a href="#ve-sach">Về cuốn sách</a>
+        {a.story && <a href="#trong-sach">Trong sách có gì</a>}
         <a href="#tac-gia">Tác giả</a>
         <a href="#podcast">Podcast</a>
+        {a.story && <a href="#danh-cho-ai">Dành cho ai</a>}
         {a.talks && <a href="#talk">Talk & sự kiện</a>}
         {a.press?.length > 0 && <a href="#tin-tuc">Báo chí</a>}
         <a href="#doanh-nghiep">Doanh nghiệp</a>
@@ -93,11 +95,64 @@ export default async function AuthorPage({ params }) {
         </div>
       </div></section>
 
+      {a.story && (
+        <section className="block" id="trong-sach"><div className="wrap">
+          <p className="eyebrow">Trong cuốn sách có gì</p>
+          <h2>Một cuốn cẩm nang để hiểu đúng, nói cùng một ngôn ngữ</h2>
+          <div className="numstrip">
+            {a.story.numbers.map((x) => <div key={x.n}><b>{x.n}</b><span>{x.t}</span></div>)}
+          </div>
+          <div className="inside">
+            {a.story.inside.map((x, i) => <div className="card" key={x.t}><span className="tnum">0{i + 1}</span><h3>{x.t}</h3><p className="muted" style={{ margin: 0 }}>{x.d}</p></div>)}
+          </div>
+          <div className="myth">
+            <div className="wrong"><span>Hiểu nhầm phổ biến</span><p>{a.story.myth.wrong}</p></div>
+            <div className="right"><span>Cuốn sách giải mã</span><p>{a.story.myth.right}</p></div>
+          </div>
+        </div></section>
+      )}
+
+      {a.story && (() => { const ep = podcasts.find((p) => p.authorPage === `/${a.slug}`); return (
+        <section className="block dark" id="podcast"><div className="wrap">
+          <p className="eyebrow">Book Story Podcast · Tập {ep?.ep}</p>
+          <h2>Nghe tác giả kể về cuốn sách</h2>
+          <div className="pod">
+            <div className="pod-media">
+              <img src={ep?.photo || a.podcastPhoto} alt={`Ông Nguyễn Cảnh Bình và ${a.honorific.toLowerCase()} ${a.name} trên Book Story Podcast`} width="1600" height="1200" />
+              <span className="onair-big">{ep?.videoUrl ? <a href={ep.videoUrl} target="_blank" rel="noopener noreferrer">▶ Xem tập {ep.ep}</a> : <>▶ Video sắp phát hành</>}</span>
+            </div>
+            <div className="pod-side">
+              <p className="muted" style={{ marginTop: 0 }}>Trò chuyện cùng ông Nguyễn Cảnh Bình, Chủ tịch Alpha Books. Những điểm đáng nghe:</p>
+              <ol className="chapters">{a.story.chapters.map((c) => <li key={c.at}><time>{c.at}</time><span>{c.t}</span></li>)}</ol>
+            </div>
+          </div>
+          <div className="quotes">
+            {a.story.quotes.map((x) => <figure key={x.at}><blockquote>“{x.q}”</blockquote><figcaption>{a.name} · phút {x.at}</figcaption></figure>)}
+          </div>
+        </div></section>
+      ); })()}
+
+      {a.story && (
+        <section className="block" id="danh-cho-ai"><div className="wrap">
+          <p className="eyebrow">Sách dành cho ai</p>
+          <h2>Viết cho những người đang làm công nghiệp văn hóa</h2>
+          <div className="readers">
+            {a.story.readers.map((x) => <div key={x.t}><h3>{x.t}</h3><p className="muted" style={{ margin: 0 }}>{x.d}</p></div>)}
+          </div>
+          <h3 style={{ margin: '48px 0 18px' }}>Hành trình của cuốn sách</h3>
+          <ol className="journey">
+            {a.story.journey.map((x, i) => <li key={x.when} className={i === a.story.journey.length - 1 ? 'last' : ''}><time>{x.when}</time><p>{x.t}</p></li>)}
+          </ol>
+        </div></section>
+      )}
+
+      {!a.story && (
       <section className="block" id="podcast"><div className="wrap">
         <p className="eyebrow">Book Story Podcast</p>
         <h2>Nghe câu chuyện đằng sau cuốn sách</h2>
         <Podcasts highlight={podcasts.find((p) => p.authorPage === `/${a.slug}`)?.ep} />
       </div></section>
+      )}
 
       {a.talks && (
         <section className="block tint" id="talk"><div className="wrap">
