@@ -48,12 +48,12 @@ function Demo({ kind }) {
   );
   if (kind === 'talk') return (
     <div className="mock page-talk" aria-label="Minh hoạ chương trình talk">
-      <span className="mock-tag">Minh hoạ chương trình 90 phút</span>
+      <span className="mock-tag">Minh hoạ chương trình 60 phút</span>
       <ol>
         <li><time>0'</time>Mở đầu, giới thiệu tác giả</li>
-        <li><time>10'</time>Tác giả chia sẻ quanh chủ đề cuốn sách</li>
-        <li><time>50'</time>Hỏi đáp cùng đội ngũ</li>
-        <li><time>80'</time>Ký tặng sách, chụp ảnh</li>
+        <li><time>5'</time>Tác giả chia sẻ quanh chủ đề cuốn sách</li>
+        <li><time>35'</time>Hỏi đáp cùng đội ngũ</li>
+        <li><time>50'</time>Ký tặng sách, chụp ảnh</li>
       </ol>
     </div>
   );
@@ -84,7 +84,7 @@ export default function Business() {
           </div>
           <div className="facts">
             <div><b>Từ 50 bản</b><span>Quà tặng in logo</span></div>
-            <div><b>90 phút</b><span>Talk riêng với tác giả</span></div>
+            <div><b>45–60 phút</b><span>Talk riêng với tác giả</span></div>
             <div><b>3 mức</b><span>Đồng hành xuất bản</span></div>
           </div>
         </div>
