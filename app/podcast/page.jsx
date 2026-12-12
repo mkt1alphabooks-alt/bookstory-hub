@@ -20,7 +20,7 @@ export default function PodcastPage() {
           <div className="pf-live"><span className="eq"><i /><i /><i /><i /></span>Mới nhất: Tập {podcasts[0].ep} · {podcasts[0].guest}</div>
         </div>
       }>
-        <div className="pf-stats"><div><b>{podcasts.length}</b><span>tập đã ghi hình</span></div><div><b>1</b><span>người dẫn: ông Nguyễn Cảnh Bình</span></div></div>
+        <div className="pf-stats"><div><b>{podcasts.length}</b><span>tập đã ghi hình tại studio Book Story</span></div></div>
       </PageHead>
       <section className="block"><div className="wrap">
         <h2>Các tập gần nhất</h2>
