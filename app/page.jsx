@@ -1,34 +1,85 @@
-import { authors } from '@/data/authors';
 import { Top, Foot } from './_chrome';
 import Podcasts from './_podcasts';
+import Campaigns from './_campaigns';
+
+export const dynamic = 'force-dynamic';
+
+const eco = ['Alpha Books', 'Omega+', 'Sống', 'MedInsights', 'Gamma', 'Mảng Di sản (Legacy)', 'CLB 100 người viết trẻ (W100)'];
 
 export default function Home() {
   return (
     <>
-      <Top />
-      <section className="hero"><div className="wrap"><div className="copy">
-        <p className="eyebrow">Nền tảng Đặt trước &amp; Đồng hành Xuất bản</p>
-        <h1>Nghe câu chuyện. Đặt trước cuốn sách.</h1>
-        <p className="lead">Mỗi tác giả có một trang riêng để giới thiệu cuốn sách và nhận đặt trước.</p>
-      </div></div></section>
+      <Top right={<a className="btn" href="/sach" style={{ padding: '10px 16px' }}>Đặt trước ngay</a>} />
+      <section className="hero"><div className="wrap">
+        <div className="copy">
+          <p className="eyebrow">Nền tảng Đặt trước &amp; Đồng hành Xuất bản</p>
+          <h1>Nghe câu chuyện.<br />Đặt trước cuốn sách.<br /><span style={{ color: '#FF6B72' }}>Cùng đưa sách ra đời.</span></h1>
+          <p className="lead">Mỗi cuốn sách trên BookStory Hub bắt đầu bằng một cuộc trò chuyện trên Book Story Podcast. Khi đủ độc giả đặt trước, sách mới được in và trao tận tay bạn.</p>
+          <div style={{ display: 'flex', flexWrap: 'wrap', gap: 12 }}>
+            <a className="btn" href="/sach">Khám phá sách đang đặt trước</a>
+            <a className="btn btn-ghost" href="/gui-ban-thao" style={{ color: '#fff' }}>Tôi có bản thảo</a>
+          </div>
+        </div>
+        <div className="media"><img src="/img/le-quoc-vinh-podcast.jpg" alt="Book Story Podcast" width="1600" height="1200" /></div>
+      </div></section>
+
       <section className="block"><div className="wrap">
-        <h2>Sách đang nhận đặt trước</h2>
-        <div className="grid">
-          {authors.map((a) => (
-            <a key={a.slug} href={`/${a.slug}`} className="card" style={{ textDecoration: 'none', color: 'inherit' }}>
-              <img src={a.photo} alt={a.name} style={{ width: '100%', aspectRatio: '16/9', objectFit: 'cover', borderRadius: 8, marginBottom: 14 }} />
-              <p className="eyebrow">Ra mắt {a.book.launch}</p>
-              <h3 style={{ fontSize: 20, marginBottom: 4 }}>{a.book.title}</h3>
-              <p className="muted" style={{ margin: 0 }}>{a.name}</p>
-            </a>
-          ))}
+        <h2>Bán trước – In sau: hoạt động thế nào?</h2>
+        <p className="muted" style={{ marginTop: 0 }}>Mỗi chiến dịch mở trong thời hạn nhất định. Sách chỉ vào in khi đạt ngưỡng đặt trước.</p>
+        <div className="steps">
+          <div className="step"><span className="n">01</span><h3 style={{ fontSize: 18, margin: '4px 0' }}>Nghe câu chuyện</h3><p className="muted" style={{ margin: 0 }}>Tác giả kể hành trình viết sách trên Book Story Podcast.</p></div>
+          <div className="step"><span className="n">02</span><h3 style={{ fontSize: 18, margin: '4px 0' }}>Chọn gói đặt trước</h3><p className="muted" style={{ margin: 0 }}>Tiêu chuẩn, Tri kỷ hoặc Đồng hành.</p></div>
+          <div className="step"><span className="n">03</span><h3 style={{ fontSize: 18, margin: '4px 0' }}>Đủ ngưỡng, sách vào in</h3><p className="muted" style={{ margin: 0 }}>Thanh tiến độ cập nhật theo từng đơn.</p></div>
+          <div className="step"><span className="n">04</span><h3 style={{ fontSize: 18, margin: '4px 0' }}>Nhận sách</h3><p className="muted" style={{ margin: 0 }}>Giao tận nhà hoặc nhận tại Trạm BookStory ở Hà Nội và TP.HCM.</p></div>
         </div>
       </div></section>
-      <section className="block tint" id="podcast"><div className="wrap">
+
+      <section className="block tint"><div className="wrap">
+        <div style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'space-between', alignItems: 'flex-end', gap: 12, marginBottom: 20 }}>
+          <h2 style={{ margin: 0 }}>Sách đang và sắp mở đặt trước</h2>
+          <a href="/sach" style={{ fontWeight: 600 }}>Xem tất cả →</a>
+        </div>
+        <Campaigns />
+      </div></section>
+
+      <section className="block" id="podcast"><div className="wrap">
         <p className="eyebrow">Book Story Podcast</p>
         <h2>4 tập gần nhất</h2>
-        <p className="muted">Trò chuyện cùng ông Nguyễn Cảnh Bình, Chủ tịch Alpha Books, về câu chuyện đằng sau mỗi cuốn sách.</p>
+        <p className="muted" style={{ marginTop: 0 }}>Trò chuyện cùng ông Nguyễn Cảnh Bình, Chủ tịch Alpha Books, về câu chuyện đằng sau mỗi cuốn sách.</p>
         <Podcasts />
+      </div></section>
+
+      <section className="block dark"><div className="wrap">
+        <h2>Không chỉ là một cuốn sách</h2>
+        <p className="muted" style={{ marginTop: 0 }}>Mỗi chiến dịch có 3 mức đặt trước. Giá và quyền lợi cụ thể do từng dự án quy định.</p>
+        <div className="grid">
+          <div className="card"><h3>Gói Tiêu chuẩn</h3><p className="muted">Sách + bookmark.</p></div>
+          <div className="card" style={{ borderColor: 'var(--red)', borderWidth: 2 }}><h3>Gói Tri kỷ</h3><p className="muted">Sách có chữ ký tác giả, đánh số, in tên người đặt trước ở trang cuối.</p></div>
+          <div className="card"><h3>Gói Đồng hành</h3><p className="muted">Gói Tri kỷ + vé dự buổi trò chuyện riêng với tác giả tại Trạm BookStory.</p></div>
+        </div>
+      </div></section>
+
+      <section className="block"><div className="wrap">
+        <h2>Trạm BookStory</h2>
+        <p className="muted" style={{ marginTop: 0 }}>Góc sách độc bản tại 4 cửa hàng ở Hà Nội và TP.HCM: nhận sách, gặp tác giả, ra mắt sách.</p>
+        <a href="/tram-bookstory" style={{ fontWeight: 600 }}>Xem các Trạm BookStory →</a>
+        <div style={{ marginTop: 28 }}>
+          <p className="eyebrow" style={{ color: 'var(--muted)' }}>Hệ sinh thái đồng hành</p>
+          {eco.map((e) => <span key={e} className="pill">{e}</span>)}
+        </div>
+      </div></section>
+
+      <section className="block tint" id="hoi-dap"><div className="wrap" style={{ maxWidth: 860 }}>
+        <h2>Hỏi đáp</h2>
+        <details><summary>Đặt trước khác gì mua sách thông thường?</summary><p>Sách chỉ được in khi đủ số bản đặt trước. Bạn là một trong những người giúp cuốn sách ra đời, và được hưởng quyền lợi riêng theo gói.</p></details>
+        <details><summary>Khi nào tôi nhận được sách?</summary><p>Thời gian dự kiến được ghi trên trang của từng cuốn sách. Bạn sẽ nhận thông báo ở từng mốc: đạt ngưỡng, vào in, sẵn sàng giao.</p></details>
+        <details><summary>Nếu sách không đủ số bản đặt trước thì sao?</summary><p>Chính sách xử lý đơn đang được Alpha Books hoàn thiện và sẽ công bố trước khi nhận thanh toán.</p></details>
+        <details><summary>Tôi thanh toán thế nào?</summary><p>Ở bản demo, Alpha Books liên hệ xác nhận đơn và hướng dẫn thanh toán. Thanh toán trực tuyến sẽ có ở bản chính thức.</p></details>
+      </div></section>
+
+      <section className="block cta"><div className="wrap" style={{ display: 'flex', flexWrap: 'wrap', gap: 24, alignItems: 'center', justifyContent: 'space-between' }}>
+        <div style={{ flex: '1 1 480px' }}><h2>Bạn có một bản thảo?</h2><p style={{ margin: 0, fontSize: 17 }}>Biên tập, xuất bản, lên sóng Book Story Podcast, mở đặt trước và ra mắt tại Trạm BookStory – trong một lộ trình.</p></div>
+        <a className="btn" href="/gui-ban-thao">Gửi bản thảo của bạn</a>
       </div></section>
       <Foot />
     </>

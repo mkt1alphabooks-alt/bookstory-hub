@@ -15,6 +15,7 @@ export default function Podcasts({ highlight }) {
             <div style={{ marginTop: 'auto', paddingTop: 10, display: 'flex', flexWrap: 'wrap', gap: 10, fontSize: 14, fontWeight: 600 }}>
               {p.videoUrl ? <a href={p.videoUrl} target="_blank" rel="noopener">Xem tập {p.ep} →</a> : <span className="muted">Video sắp lên sóng</span>}
               {p.authorPage && <a href={p.authorPage}>Đặt trước sách →</a>}
+              {p.notify && <a href={`/sach#${p.notify}`}>Nhận thông báo →</a>}
             </div>
           </div>
         </article>

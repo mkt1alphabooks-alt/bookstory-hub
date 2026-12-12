@@ -1,3 +1,11 @@
+const links = [
+  ['/sach', 'Sách đặt trước'],
+  ['/podcast', 'Podcast'],
+  ['/gui-ban-thao', 'Gửi bản thảo'],
+  ['/tram-bookstory', 'Trạm BookStory'],
+  ['/khu-vuc-tac-gia', 'Khu vực tác giả'],
+];
+
 export function Top({ right }) {
   return (
     <>
@@ -5,7 +13,10 @@ export function Top({ right }) {
       <header className="top">
         <div className="wrap">
           <a className="brand" href="/"><img src="/img/logo.png" alt="BookStory" width="137" height="40" /><span>HUB</span></a>
-          <nav style={{ display: "flex", flexWrap: "wrap", gap: 18, alignItems: "center", fontWeight: 600, fontSize: 15 }}><a href="/#podcast" style={{ color: "var(--ink)", textDecoration: "none" }}>Podcast</a><a href="/khu-vuc-tac-gia" style={{ color: "var(--ink)", textDecoration: "none" }}>Khu vực tác giả</a>{right}</nav>
+          <nav className="nav">
+            {links.map(([h, t]) => <a key={h} href={h}>{t}</a>)}
+            {right}
+          </nav>
         </div>
       </header>
     </>
@@ -15,10 +26,25 @@ export function Top({ right }) {
 export function Foot() {
   return (
     <footer>
-      <div className="wrap">
-        <img src="/img/logo-white.png" alt="BookStory" width="130" height="38" />
-        <span>BookStory Hub – Nền tảng Đặt trước &amp; Đồng hành Xuất bản của Alpha Books</span>
+      <div className="wrap cols">
+        <div style={{ flex: '1 1 260px' }}>
+          <img src="/img/logo-white.png" alt="BookStory" width="130" height="38" />
+          <p style={{ margin: '12px 0 0' }}>BookStory Hub – Nền tảng Đặt trước &amp; Đồng hành Xuất bản của Alpha Books.</p>
+        </div>
+        <div className="fcol"><b>Độc giả</b><a href="/sach">Sách đặt trước</a><a href="/podcast">Book Story Podcast</a><a href="/#hoi-dap">Hỏi đáp</a></div>
+        <div className="fcol"><b>Tác giả &amp; tổ chức</b><a href="/gui-ban-thao">Gửi bản thảo</a><a href="/khu-vuc-tac-gia">Khu vực tác giả</a><a href="/quan-tri">Quản trị</a></div>
+        <div className="fcol"><b>Kết nối</b><a href="https://bookstory.alphabooks.vn/">bookstory.alphabooks.vn</a><a href="/tram-bookstory">Trạm BookStory</a></div>
       </div>
     </footer>
+  );
+}
+
+export function PageHead({ eyebrow, title, lead }) {
+  return (
+    <section className="hero"><div className="wrap"><div className="copy">
+      <p className="eyebrow">{eyebrow}</p>
+      <h1>{title}</h1>
+      {lead && <p className="lead">{lead}</p>}
+    </div></div></section>
   );
 }

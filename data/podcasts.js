@@ -24,6 +24,7 @@ export const podcasts = [
     book: 'Tên tạm: Quản trị hiệu suất thông qua L&D (đang viết)',
     photo: '/img/tap3-nguyen-xuan-bach.jpg',
     authorPage: null,
+    notify: 'nguyen-xuan-bach',
     videoUrl: null,
   },
   {
@@ -36,6 +37,7 @@ export const podcasts = [
     book: 'Đang ấp ủ',
     photo: '/img/tap2-diem-hang.jpg',
     authorPage: null,
+    notify: 'diem-hang',
     videoUrl: null,
   },
   {
@@ -48,6 +50,9 @@ export const podcasts = [
     book: 'Tên tạm: Quyết liệt và lãng mạn (đang chuẩn bị)',
     photo: '/img/tap1-phan-ngoc-minh.jpg',
     authorPage: null,
+    notify: 'phan-ngoc-minh',
     videoUrl: null,
   },
 ];
+
+export function getUpcoming(slug) { return podcasts.find((p) => p.notify === slug) || null; }

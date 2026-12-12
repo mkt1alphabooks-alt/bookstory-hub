@@ -25,6 +25,7 @@ export default function AuthorArea() {
         <div className="card">
           <h3 style={{ marginBottom: 8 }}>Chưa có trang sách?</h3>
           <p className="muted" style={{ marginTop: 0 }}>Gửi ý tưởng hoặc bản thảo, Alpha Books sẽ mở trang đặt trước để bạn đo sức mua thực tế trước khi in.</p>
+          <a className="btn" href="/gui-ban-thao">Gửi bản thảo</a>
         </div>
       </div></section>
       <section className="block tint"><div className="wrap">
