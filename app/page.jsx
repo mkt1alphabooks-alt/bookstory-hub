@@ -1,4 +1,5 @@
 import { Top, Foot } from './_chrome';
+import Icon from './Icon';
 import Podcasts from './_podcasts';
 import Campaigns from './_campaigns';
 
@@ -35,10 +36,10 @@ export default function Home() {
         <h2>Bán trước – In sau: hoạt động thế nào?</h2>
         <p className="muted" style={{ marginTop: 0 }}>Mỗi chiến dịch mở trong thời hạn nhất định. Sách chỉ vào in khi đạt ngưỡng đặt trước.</p>
         <ol className="flow">
-          <li><i aria-hidden="true">🎧</i><span className="fn">01</span><h3>Nghe câu chuyện</h3><p>Tác giả kể hành trình viết sách trên Book Story Podcast.</p></li>
-          <li><i aria-hidden="true">🔖</i><span className="fn">02</span><h3>Chọn gói đặt trước</h3><p>Tiêu chuẩn, Tri kỷ hoặc Đồng hành, mỗi gói một quyền lợi.</p></li>
-          <li className="hot"><i aria-hidden="true">🖨️</i><span className="fn">03</span><h3>Đủ ngưỡng, sách vào in</h3><p>Thanh tiến độ cập nhật theo từng đơn đặt.</p><div className="fbar"><div /></div><small>200/200 bản · Vào in</small></li>
-          <li><i aria-hidden="true">📦</i><span className="fn">04</span><h3>Nhận sách</h3><p>Giao tận nhà hoặc nhận tại Trạm BookStory ở Hà Nội và TP.HCM.</p></li>
+          <li><i aria-hidden="true"><Icon n="headphones" /></i><span className="fn">01</span><h3>Nghe câu chuyện</h3><p>Tác giả kể hành trình viết sách trên Book Story Podcast.</p></li>
+          <li><i aria-hidden="true"><Icon n="bookmark" /></i><span className="fn">02</span><h3>Chọn gói đặt trước</h3><p>Tiêu chuẩn, Tri kỷ hoặc Đồng hành, mỗi gói một quyền lợi.</p></li>
+          <li className="hot"><i aria-hidden="true"><Icon n="printer" /></i><span className="fn">03</span><h3>Đủ ngưỡng, sách vào in</h3><p>Thanh tiến độ cập nhật theo từng đơn đặt.</p><div className="fbar"><div /></div><small>200/200 bản · Vào in</small></li>
+          <li><i aria-hidden="true"><Icon n="box" /></i><span className="fn">04</span><h3>Nhận sách</h3><p>Giao tận nhà hoặc nhận tại Trạm BookStory ở Hà Nội và TP.HCM.</p></li>
         </ol>
       </div></section>
 
@@ -60,10 +61,10 @@ export default function Home() {
       <section className="block dark"><div className="wrap">
         <h2>Không chỉ là một cuốn sách</h2>
         <p className="muted" style={{ marginTop: 0 }}>Mỗi chiến dịch có 3 mức đặt trước. Giá và quyền lợi cụ thể do từng dự án quy định.</p>
-        <div className="grid">
-          <div className="card"><h3>Gói Tiêu chuẩn</h3><p className="muted">Sách + bookmark.</p></div>
-          <div className="card" style={{ borderColor: 'var(--red)', borderWidth: 2 }}><h3>Gói Tri kỷ</h3><p className="muted">Sách có chữ ký tác giả, đánh số, in tên người đặt trước ở trang cuối.</p></div>
-          <div className="card"><h3>Gói Đồng hành</h3><p className="muted">Gói Tri kỷ + vé dự buổi trò chuyện riêng với tác giả tại Trạm BookStory.</p></div>
+        <div className="packs">
+          <div className="pack"><i><Icon n="bookmark" /></i><h3>Gói Tiêu chuẩn</h3><ul><li><Icon n="check" size={16} />Sách in lần đầu</li><li><Icon n="check" size={16} />Bookmark Book Story</li></ul></div>
+          <div className="pack hot"><span className="pk-badge">Được chọn nhiều</span><i><Icon n="pen" /></i><h3>Gói Tri kỷ</h3><ul><li><Icon n="check" size={16} />Sách có chữ ký tác giả, đánh số</li><li><Icon n="check" size={16} />In tên người đặt trước ở trang cuối</li></ul></div>
+          <div className="pack"><i><Icon n="users" /></i><h3>Gói Đồng hành</h3><ul><li><Icon n="check" size={16} />Toàn bộ quyền lợi Gói Tri kỷ</li><li><Icon n="check" size={16} />Vé dự buổi trò chuyện riêng với tác giả tại Trạm BookStory</li></ul></div>
         </div>
       </div></section>
 
@@ -76,10 +77,10 @@ export default function Home() {
           <a className="btn" href="/tram-bookstory">Xem các Trạm BookStory</a>
         </div>
         <div className="st-tiles">
-          <div className="tile"><i>📦</i><b>Nhận sách đặt trước</b><span>Chọn nhận tại Trạm khi đặt, không mất phí giao.</span></div>
-          <div className="tile"><i>✍️</i><b>Gặp tác giả</b><span>Ký tặng, trò chuyện riêng cho gói Đồng hành.</span></div>
-          <div className="tile"><i>🎤</i><b>Ra mắt sách</b><span>Mỗi cuốn sách đủ ngưỡng có buổi ra mắt tại Trạm.</span></div>
-          <div className="tile"><i>📚</i><b>Sách độc bản</b><span>Các đầu sách độc quyền chỉ có ở Trạm và trên Hub.</span></div>
+          <div className="tile"><i><Icon n="box" /></i><b>Nhận sách đặt trước</b><span>Chọn nhận tại Trạm khi đặt, không mất phí giao.</span></div>
+          <div className="tile"><i><Icon n="pen" /></i><b>Gặp tác giả</b><span>Ký tặng, trò chuyện riêng cho gói Đồng hành.</span></div>
+          <div className="tile"><i><Icon n="mic" /></i><b>Ra mắt sách</b><span>Mỗi cuốn sách đủ ngưỡng có buổi ra mắt tại Trạm.</span></div>
+          <div className="tile"><i><Icon n="books" /></i><b>Sách độc bản</b><span>Các đầu sách độc quyền chỉ có ở Trạm và trên Hub.</span></div>
         </div>
       </div>
       <div className="wrap eco">
@@ -91,13 +92,16 @@ export default function Home() {
         ))}</div>
       </div></section>
 
-      <section className="block"><div className="wrap" style={{ display: 'flex', flexWrap: 'wrap', gap: 24, alignItems: 'center', justifyContent: 'space-between', borderTop: '1px solid var(--line)', paddingTop: 40 }}>
-        <div style={{ flex: '1 1 480px' }}>
-          <p className="eyebrow">Dành cho doanh nghiệp</p>
-          <h2>Quà tặng tri thức, talk riêng với tác giả, đồng hành xuất bản</h2>
-          <p className="muted" style={{ margin: 0 }}>Sách in logo, lời đề tặng từ 50 bản; mời tác giả trò chuyện cùng đội ngũ; tài trợ để một cuốn sách ra đời.</p>
-        </div>
-        <a className="btn" href="/doanh-nghiep">Xem giải pháp doanh nghiệp</a>
+      <section className="block dn-band-wrap"><div className="wrap">
+        <a className="dn-band" href="/doanh-nghiep">
+          <div className="db-copy">
+            <p className="eyebrow" style={{ color: '#FF7A80' }}>Dành cho doanh nghiệp</p>
+            <h2>Quà tặng tri thức, talk riêng với tác giả, đồng hành xuất bản</h2>
+            <p>Sách in logo, lời đề tặng từ 50 bản; mời tác giả trò chuyện cùng đội ngũ; tài trợ để một cuốn sách ra&nbsp;đời.</p>
+            <span className="btn">Xem giải pháp doanh nghiệp</span>
+          </div>
+          <div className="db-pics"><img src="/img/dn/qua-tang-1.jpg" alt="" /><img src="/img/dn/talk.jpg" alt="" /></div>
+        </a>
       </div></section>
 
       <section className="block tint" id="hoi-dap"><div className="wrap" style={{ maxWidth: 860 }}>

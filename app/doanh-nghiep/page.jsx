@@ -1,4 +1,5 @@
 import { nb } from '@/lib/nb';
+import Icon from '../Icon';
 import { Top, Foot } from '../_chrome';
 import B2BForm from '../B2BForm';
 import { authors } from '@/data/authors';
@@ -6,10 +7,10 @@ import { authors } from '@/data/authors';
 export const metadata = { title: 'Dành cho doanh nghiệp' };
 
 const values = [
-  { i: '🎁', t: 'Món quà có câu chuyện', d: 'Không đụng hàng: mỗi cuốn sách gắn với một tác giả, một hành trình người nhận có thể nghe lại trên Book Story Podcast.' },
-  { i: '🏷️', t: 'Thương hiệu nằm trên trang sách', d: 'Logo, lời đề tặng in ngay trang đầu. Sách ở lại trên giá nhiều năm, lâu hơn mọi tấm thiệp.' },
-  { i: '🤝', t: 'Gắn kết đội ngũ', d: 'Một buổi talk với tác giả mở ra cuộc trò chuyện về nghề, về tri thức, thay cho một buổi đào tạo khô khan.' },
-  { i: '📣', t: 'Truyền thông có chiều sâu', d: 'Tên doanh nghiệp xuất hiện trong sách, tại buổi ra mắt và trên các kênh Book Story khi đồng hành.' },
+  { i: 'gift', t: 'Món quà có câu chuyện', d: 'Không đụng hàng: mỗi cuốn sách gắn với một tác giả, một hành trình người nhận có thể nghe lại trên Book Story Podcast.' },
+  { i: 'tag', t: 'Thương hiệu nằm trên trang sách', d: 'Logo, lời đề tặng in ngay trang đầu. Sách ở lại trên giá nhiều năm, lâu hơn mọi tấm thiệp.' },
+  { i: 'users', t: 'Gắn kết đội ngũ', d: 'Một buổi talk với tác giả mở ra cuộc trò chuyện về nghề, về tri thức, thay cho một buổi đào tạo khô khan.' },
+  { i: 'megaphone', t: 'Truyền thông có chiều sâu', d: 'Tên doanh nghiệp xuất hiện trong sách, tại buổi ra mắt và trên các kênh Book Story khi đồng hành.' },
 ];
 
 const services = [
@@ -98,7 +99,7 @@ export default function Business() {
         <p className="eyebrow">Doanh nghiệp nhận được gì</p>
         <h2>Một cuốn sách làm được nhiều việc hơn một món quà</h2>
         <div className="values">
-          {values.map((v) => <div key={v.t}><i aria-hidden="true">{v.i}</i><h3>{v.t}</h3><p className="muted">{v.d}</p></div>)}
+          {values.map((v) => <div key={v.t}><i aria-hidden="true"><Icon n={v.i} size={26} /></i><h3>{v.t}</h3><p className="muted">{v.d}</p></div>)}
         </div>
       </div></section>
 
@@ -129,10 +130,10 @@ export default function Business() {
         <p className="eyebrow">Quy trình</p>
         <h2>Từ yêu cầu đến khi trao quà</h2>
         <ol className="flow">
-          <li><i aria-hidden="true">✉️</i><span className="fn">01</span><h3>Gửi yêu cầu</h3><p>Chọn sách, số lượng, thời điểm cần.</p></li>
-          <li><i aria-hidden="true">💬</i><span className="fn">02</span><h3>Tư vấn & báo giá</h3><p>Alpha Books liên hệ, đề xuất sách và gói phù hợp.</p></li>
-          <li className="hot"><i aria-hidden="true">🎨</i><span className="fn">03</span><h3>Duyệt mẫu</h3><p>Duyệt mẫu in logo, lời đề tặng, hộp quà trước khi sản xuất.</p></li>
-          <li><i aria-hidden="true">🚚</i><span className="fn">04</span><h3>Giao quà, tổ chức talk</h3><p>Giao tận nơi kèm hoá đơn VAT, hoặc tổ chức buổi talk theo lịch.</p></li>
+          <li><i aria-hidden="true"><Icon n="mail" /></i><span className="fn">01</span><h3>Gửi yêu cầu</h3><p>Chọn sách, số lượng, thời điểm cần.</p></li>
+          <li><i aria-hidden="true"><Icon n="chat" /></i><span className="fn">02</span><h3>Tư vấn & báo giá</h3><p>Alpha Books liên hệ, đề xuất sách và gói phù hợp.</p></li>
+          <li className="hot"><i aria-hidden="true"><Icon n="palette" /></i><span className="fn">03</span><h3>Duyệt mẫu</h3><p>Duyệt mẫu in logo, lời đề tặng, hộp quà trước khi sản xuất.</p></li>
+          <li><i aria-hidden="true"><Icon n="truck" /></i><span className="fn">04</span><h3>Giao quà, tổ chức talk</h3><p>Giao tận nơi kèm hoá đơn VAT, hoặc tổ chức buổi talk theo lịch.</p></li>
         </ol>
       </div></section>
 

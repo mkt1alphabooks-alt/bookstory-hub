@@ -1,4 +1,5 @@
 import { Top, Foot, PageHead } from '../_chrome';
+import Icon from '../Icon';
 import ManuscriptForm from './ManuscriptForm';
 import Packages from './Packages';
 
@@ -11,7 +12,7 @@ const steps = [
   ['In & ra mắt', 'Đủ ngưỡng thì in, giao sách và ra mắt tại Trạm BookStory.'],
 ];
 
-const ICONS = ['✉️', '📖', '🎨', '🎙️', '🚀'];
+const ICONS = ['mail', 'bookopen', 'palette', 'mic', 'rocket'];
 
 export default function Submit() {
   return (
@@ -22,7 +23,7 @@ export default function Submit() {
         <p className="eyebrow">Lộ trình xuất bản</p>
         <h2>5 bước từ bản thảo đến tay độc giả</h2>
         <ol className="flow five">{steps.map(([t, d], i) => (
-          <li key={t} className={i === 3 ? 'hot' : ''}><i aria-hidden="true">{ICONS[i]}</i><span className="fn">{String(i + 1).padStart(2, '0')}</span><h3>{t}</h3><p>{d}</p></li>
+          <li key={t} className={i === 3 ? 'hot' : ''}><i aria-hidden="true"><Icon n={ICONS[i]} /></i><span className="fn">{String(i + 1).padStart(2, '0')}</span><h3>{t}</h3><p>{d}</p></li>
         ))}</ol>
       </div></section>
       <section className="block tint" id="goi"><div className="wrap">
@@ -30,7 +31,7 @@ export default function Submit() {
         <h2>Chọn gói phù hợp với cuốn sách của bạn</h2>
         <Packages />
         <div className="fair">
-          <i aria-hidden="true">🤝</i>
+          <i aria-hidden="true"><Icon n="handshake" size={26} /></i>
           <div><h3>Minh bạch từ đầu</h3><p className="muted" style={{ margin: 0 }}>Nền tảng cung cấp hạ tầng, truyền thông nền và uy tín thương hiệu; tác giả là người bán hàng đầu tiên cho mạng lưới của chính mình. Nếu chiến dịch không đạt ngưỡng tối thiểu, hai bên chuyển sang phương án tác giả tự chi trả chi phí in.</p></div>
         </div>
       </div></section>
