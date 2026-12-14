@@ -38,7 +38,7 @@ export default async function LMS() {
       </div></section>
 
       <section className="block"><div className="wrap">
-        <h2 className="panel-h">Phần việc của bạn ({mods.length})</h2>
+        <h2 className="panel-h">Phần việc của bạn</h2>
         <div className="lms-grid">
           {mods.filter((m) => m.id !== 'bao-cao-all').map((m) => (
             <a key={m.id} className="lms-card" href={href(m)}>
