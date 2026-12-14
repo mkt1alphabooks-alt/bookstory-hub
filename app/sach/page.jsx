@@ -32,7 +32,7 @@ export default function Books() {
           <div className="sh-topics">
             {topicKeys.map((k) => <a key={k} href={`/sach?chu-de=${k}#danh-muc`}>{TOPICS[k]}</a>)}
           </div>
-          <div className="hero-cta"><a className="btn" href="#top-10">TOP 10 tháng này</a><a className="btn btn-ghost" href="#danh-muc" style={{ color: '#fff' }}>Xem toàn bộ danh mục</a></div>
+          <div className="hero-cta"><a className="btn" href="#cung-tac-gia">Đặt trước sách mới</a><a className="btn btn-ghost" href="#top-10" style={{ color: '#fff' }}>TOP 10 tháng này</a><a className="btn btn-ghost" href="#danh-muc" style={{ color: '#fff' }}>Danh mục sách</a></div>
         </div>
         <div className="side">
           <div className="cover-wall" aria-hidden="true">
@@ -43,6 +43,11 @@ export default function Books() {
             ))}
           </div>
         </div>
+      </div></section>
+      <section className="block tint" id="cung-tac-gia"><div className="wrap">
+        <p className="eyebrow">Đang mở đặt trước</p>
+        <h2>Đặt trước sách cùng tác giả Book&nbsp;Story</h2>
+        <Campaigns />
       </div></section>
       <section className="block top10" id="top-10"><div className="wrap">
         <div className="top10-head">
@@ -66,10 +71,6 @@ export default function Books() {
       <section className="block" id="danh-muc"><div className="wrap">
         <h2>Danh mục sách theo chủ đề</h2>
         <Catalog books={slim} topics={TOPICS} />
-      </div></section>
-      <section className="block tint" id="cung-tac-gia"><div className="wrap">
-        <h2>Sách đặt trước cùng tác giả Book Story</h2>
-        <Campaigns />
       </div></section>
       <section className="block"><div className="wrap">
         <h2>Nhận thông báo khi mở đặt trước</h2>
