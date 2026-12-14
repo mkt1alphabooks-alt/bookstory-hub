@@ -1,4 +1,5 @@
 import './globals.css';
+import Feedback from './Feedback';
 import { Montserrat, Be_Vietnam_Pro } from 'next/font/google';
 
 const heading = Montserrat({ subsets: ['latin', 'vietnamese'], weight: ['600', '700', '800'], variable: '--font-heading' });
@@ -13,7 +14,7 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="vi" className={`${heading.variable} ${body.variable}`}>
-      <body>{children}</body>
+      <body>{children}<Feedback /></body>
     </html>
   );
 }
