@@ -5,7 +5,8 @@ import { authors } from '@/data/authors';
 import { podcasts } from '@/data/podcasts';
 import { getOrders, summarize } from '@/lib/orders';
 import { listRecords } from '@/lib/store';
-import { isAdmin, adminKeyMatches, ADMIN_COOKIE } from '@/lib/admin';
+import { canViewAdmin, adminKeyMatches, ADMIN_COOKIE } from '@/lib/admin';
+import { endSession } from '@/lib/session';
 
 export const dynamic = 'force-dynamic';
 export const metadata = { title: 'Quản trị', robots: { index: false, follow: false } };
@@ -21,12 +22,13 @@ async function login(fd) {
 async function logout() {
   'use server';
   (await cookies()).set(ADMIN_COOKIE, '', { path: '/', maxAge: 0 });
-  redirect('/quan-tri');
+  await endSession();
+  redirect('/dang-nhap');
 }
 
 export default async function Admin({ searchParams }) {
   const sp = await searchParams;
-  if (!(await isAdmin())) {
+  if (!(await canViewAdmin())) {
     return (
       <>
         <Top />
@@ -34,6 +36,7 @@ export default async function Admin({ searchParams }) {
           <div className="auth-form">
           <p className="eyebrow">Quản trị Alpha Books</p>
           <h2>Đăng nhập quản trị</h2>
+          <p className="muted">Đăng nhập bằng tài khoản tại <a href="/dang-nhap?next=/quan-tri">trang đăng nhập</a>, hoặc nhập mã quản trị.</p>
           <form action={login} style={{ display: 'grid', gap: 12 }}>
             <label style={{ fontWeight: 600, fontSize: 14 }}>Mã quản trị<input name="key" type="password" required autoComplete="current-password" /></label>
             {sp?.sai && <p className="err" style={{ margin: 0 }}>Mã không đúng.</p>}

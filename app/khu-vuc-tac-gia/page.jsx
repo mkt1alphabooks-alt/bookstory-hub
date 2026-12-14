@@ -18,9 +18,9 @@ export default function AuthorArea() {
           <p className="muted" style={{ marginTop: 0 }}>Alpha Books gửi cho bạn một đường link riêng qua Zalo hoặc email. Bấm vào là xem được báo cáo, không cần tạo tài khoản hay nhớ mật khẩu.</p>
         </div>
         <div className="card">
-          <h3 style={{ marginBottom: 8 }}>Đăng nhập bằng Google</h3>
-          <p className="muted" style={{ marginTop: 0 }}>Sắp có. Sau khi bật, tác giả đăng nhập bằng tài khoản Google đã đăng ký với Alpha Books.</p>
-          <button className="btn" disabled style={{ opacity: .5, cursor: 'not-allowed' }}>Đăng nhập bằng Google</button>
+          <h3 style={{ marginBottom: 8 }}>Đăng nhập bằng tài khoản</h3>
+          <p className="muted" style={{ marginTop: 0 }}>Dùng tên đăng nhập và mật khẩu Alpha Books cấp để vào khu làm việc của bạn.</p>
+          <a className="btn" href="/dang-nhap">Đăng nhập</a>
         </div>
         <div className="card">
           <h3 style={{ marginBottom: 8 }}>Chưa có trang sách?</h3>

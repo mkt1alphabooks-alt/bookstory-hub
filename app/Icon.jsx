@@ -24,6 +24,11 @@ const P = {
   star: 'M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1L12 2Z',
   coffee: 'M18 8h1a4 4 0 0 1 0 8h-1 M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8Z M6 1v3 M10 1v3 M14 1v3',
   check: 'M20 6 9 17l-5-5',
+  lock: 'M5 11h14v10H5V11Z M8 11V7a4 4 0 0 1 8 0v4',
+  bug: 'M8 6a4 4 0 0 1 8 0 M6 10h12v5a6 6 0 0 1-12 0v-5Z M12 10v11 M2 13h4 M18 13h4 M3 7l3 3 M21 7l-3 3 M3 20l3-3 M21 20l-3-3',
+  chart: 'M3 3v18h18 M7 15l4-4 3 3 6-6',
+  list: 'M9 6h12 M9 12h12 M9 18h12 M4 6h.01 M4 12h.01 M4 18h.01',
+  shield: 'M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z',
 };
 
 export default function Icon({ n, size = 22, className = '' }) {

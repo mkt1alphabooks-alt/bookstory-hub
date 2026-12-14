@@ -3,7 +3,7 @@ import { cookies } from 'next/headers';
 import { revalidatePath } from 'next/cache';
 import { Top, Foot } from '../_chrome';
 import { testcases, groups } from '@/data/testcases';
-import { canQA, qaKeyMatches, QA_COOKIE, TESTER_COOKIE, testerName, listReports, listResults, updateReport, saveResult, STATUSES, OPEN, RESULTS } from '@/lib/qa';
+import { canQA, canFixQA, qaKeyMatches, QA_COOKIE, TESTER_COOKIE, testerName, listReports, listResults, updateReport, saveResult, STATUSES, OPEN, RESULTS } from '@/lib/qa';
 import { adminKeyMatches, ADMIN_COOKIE } from '@/lib/admin';
 
 export const dynamic = 'force-dynamic';
@@ -43,7 +43,7 @@ async function saveCase(fd) {
 }
 async function saveReport(fd) {
   'use server';
-  if (!(await canQA())) return;
+  if (!(await canFixQA())) return;
   const status = STATUSES.includes(fd.get('status')) ? fd.get('status') : 'Mới';
   await updateReport(String(fd.get('id')), { status, techReply: String(fd.get('techReply') || '').slice(0, 3000), ownerReply: String(fd.get('ownerReply') || '').slice(0, 3000) });
   revalidatePath('/kiem-thu');
@@ -63,7 +63,7 @@ export default async function QA({ searchParams }) {
           <div className="auth-form">
             <p className="eyebrow">Khu kiểm thử BookStory Hub</p>
             <h2>Đăng nhập để kiểm thử</h2>
-            <p className="muted">Dùng link riêng Alpha Books gửi, hoặc nhập mã kiểm thử.</p>
+            <p className="muted">Đăng nhập bằng tài khoản tại <a href="/dang-nhap?next=/kiem-thu">trang đăng nhập</a>, dùng link riêng Alpha Books gửi, hoặc nhập mã kiểm thử.</p>
             <form action={login} style={{ display: 'grid', gap: 12 }}>
               <label style={{ fontWeight: 600, fontSize: 14 }}>Mã kiểm thử<input name="key" type="password" required autoComplete="current-password" /></label>
               {sp?.sai && <p className="err" style={{ margin: 0 }}>Mã không đúng.</p>}
@@ -76,7 +76,7 @@ export default async function QA({ searchParams }) {
     );
   }
   const tab = TABS.some(([k]) => k === sp?.the) ? sp.the : 'huong-dan';
-  const [reports, results, me] = await Promise.all([listReports(), listResults(), testerName()]);
+  const [reports, results, me, canFix] = await Promise.all([listReports(), listResults(), testerName(), canFixQA()]);
   const testers = [...new Set(results.map((r) => r.tester))];
   const latest = {};
   for (const r of results) { const cur = latest[r.tc]; if (!cur || cur.updatedAt < r.updatedAt) latest[r.tc] = r; }
@@ -160,14 +160,19 @@ export default async function QA({ searchParams }) {
                       {r.reason && <><p className="qa-h">Lý do đề xuất</p><p className="qa-txt">{r.reason}</p></>}
                       {r.images.length > 0 && <div className="qa-imgs">{r.images.map((i) => <a key={i} href={`/kiem-thu/anh/${i}`} target="_blank" rel="noopener noreferrer"><img src={`/kiem-thu/anh/${i}`} alt={`Ảnh của ${r.code}`} loading="lazy" /></a>)}</div>}
                     </div>
-                    <form action={saveReport} className="qa-reply">
+                    {canFix ? <form action={saveReport} className="qa-reply">
                       <input type="hidden" name="id" value={r.id} />
                       <label>Trạng thái<select name="status" defaultValue={r.status}>{STATUSES.map((s) => <option key={s}>{s}</option>)}</select></label>
                       <label>Phản hồi của kỹ thuật<textarea name="techReply" rows={3} defaultValue={r.techReply} /></label>
                       <label>Phản hồi của Alpha Books<textarea name="ownerReply" rows={2} defaultValue={r.ownerReply} /></label>
                       <button className="btn btn-sm">Lưu</button>
                       {r.updatedAt && <p className="qa-note">Cập nhật {fmt(r.updatedAt)}</p>}
-                    </form>
+                    </form> : <div className="qa-reply">
+                      <p className="qa-h">Trạng thái</p><p className="qa-txt">{r.status}</p>
+                      {r.techReply && <><p className="qa-h">Phản hồi của kỹ thuật</p><p className="qa-txt">{r.techReply}</p></>}
+                      {r.ownerReply && <><p className="qa-h">Phản hồi của Alpha Books</p><p className="qa-txt">{r.ownerReply}</p></>}
+                      <p className="qa-note">Chỉ kỹ thuật và quản trị sửa được trạng thái.</p>
+                    </div>}
                   </div>
                 </article>
               ))}
