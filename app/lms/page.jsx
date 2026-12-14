@@ -41,7 +41,7 @@ export default async function LMS() {
         <h2 className="panel-h">Phần việc của bạn</h2>
         <div className="lms-grid">
           {mods.filter((m) => m.id !== 'bao-cao-all').map((m) => (
-            <a key={m.id} className="lms-card" href={href(m)}>
+            <a key={m.id} className="lms-card" href={href(m)} {...(href(m).startsWith('http') ? { target: '_blank', rel: 'noopener noreferrer' } : {})}>
               <i><Icon n={m.icon} /></i>
               <b>{m.title}</b>
               <span>{m.desc}</span>

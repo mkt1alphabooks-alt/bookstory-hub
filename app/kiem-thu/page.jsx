@@ -5,6 +5,7 @@ import { Top, Foot } from '../_chrome';
 import { testcases, groups } from '@/data/testcases';
 import { canQA, canFixQA, qaKeyMatches, QA_COOKIE, TESTER_COOKIE, testerName, listReports, listResults, updateReport, saveResult, STATUSES, OPEN, RESULTS } from '@/lib/qa';
 import { adminKeyMatches, ADMIN_COOKIE } from '@/lib/admin';
+import { QA_DOCS } from '@/lib/docs';
 
 export const dynamic = 'force-dynamic';
 export const metadata = { title: 'Khu kiểm thử', robots: { index: false, follow: false } };
@@ -109,6 +110,15 @@ export default async function QA({ searchParams }) {
       <section className="block" style={{ paddingTop: 32 }}><div className="wrap">
         {tab === 'huong-dan' && (
           <div className="qa-guide">
+            <div className="qa-card qa-docs">
+              <h2>Tài liệu trên Google Drive</h2>
+              <p className="muted" style={{ marginTop: 0 }}>Bản đầy đủ để đọc hoặc ghi chép ngoài web.</p>
+              <div className="qa-doclinks">
+                <a className="btn btn-sm" href={QA_DOCS.guide} target="_blank" rel="noopener noreferrer">Hướng dẫn kiểm thử</a>
+                <a className="btn btn-sm" href={QA_DOCS.sheet} target="_blank" rel="noopener noreferrer">Sổ ghi kết quả kiểm thử</a>
+                <a className="btn btn-sm btn-ghost" href={QA_DOCS.folder} target="_blank" rel="noopener noreferrer">Mở thư mục</a>
+              </div>
+            </div>
             <div className="qa-card">
               <h2>Cách ghi</h2>
               <ol>
