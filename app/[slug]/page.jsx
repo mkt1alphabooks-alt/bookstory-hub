@@ -92,6 +92,7 @@ export default async function AuthorPage({ params }) {
           <h2>{a.honorific} {a.name}</h2>
           <p className="muted" style={{ margin: 0 }}>{a.roles.join(' · ')}</p>
           <ul>{a.bio.map((b) => <li key={b}>{b}</li>)}</ul>
+          <a className="btn btn-ghost" href={`/tac-gia/${a.slug}`}>Xem hồ sơ tác giả</a>
         </div>
       </div></section>
 

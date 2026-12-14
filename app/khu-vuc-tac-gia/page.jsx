@@ -20,7 +20,8 @@ export default function AuthorArea() {
         <div className="card">
           <h3 style={{ marginBottom: 8 }}>Đăng nhập bằng tài khoản</h3>
           <p className="muted" style={{ marginTop: 0 }}>Dùng tên đăng nhập và mật khẩu Alpha Books cấp để vào khu làm việc của bạn.</p>
-          <a className="btn" href="/dang-nhap">Đăng nhập</a>
+          <a className="btn" href="/dang-nhap?next=/lms/ho-so">Đăng nhập</a>
+          <p className="note" style={{ marginBottom: 0 }}>Sau khi đăng nhập, bạn tự sửa trang hồ sơ, duyệt và trả lời thư độc giả.</p>
         </div>
         <div className="card">
           <h3 style={{ marginBottom: 8 }}>Chưa có trang sách?</h3>
