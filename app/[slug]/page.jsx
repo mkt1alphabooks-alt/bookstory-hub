@@ -43,7 +43,7 @@ export default async function AuthorPage({ params }) {
           <h1>{nb(a.book.title)}</h1>
           <p className="lead">Tác giả {a.name}. {a.book.publisher}.</p>
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: 12 }}>
-            <a className="btn" href="#dat-truoc">{buy ? 'Mua ngay' : 'Đặt trước cuốn sách'}</a>
+            <a className="btn" href="#dat-truoc">{buy ? 'Mua ngay' : 'Đặt sách'}</a>
             <a className="btn btn-ghost" href="#doanh-nghiep" style={{ color: '#fff' }}>Dành cho doanh nghiệp</a>
           </div>
           <div className="facts">
@@ -76,7 +76,7 @@ export default async function AuthorPage({ params }) {
         {a.talks && <a href="#talk">Talk & sự kiện</a>}
         {a.press?.length > 0 && <a href="#tin-tuc">Báo chí</a>}
         <a href="#doanh-nghiep">Doanh nghiệp</a>
-        <a className="go" href="#dat-truoc">{buy ? 'Mua ngay' : 'Đặt trước'}</a>
+        <a className="go" href="#dat-truoc">{buy ? 'Mua ngay' : 'Đặt sách'}</a>
       </div></nav>
 
       <section className="block" id="ve-sach"><div className="wrap" style={{ maxWidth: 860 }}>
@@ -205,7 +205,7 @@ export default async function AuthorPage({ params }) {
       )}
 
       <section className="block tint" id="dat-truoc"><div className="wrap" style={{ maxWidth: 860 }}>
-        <p className="eyebrow">{buy ? 'Mua sách' : 'Đặt trước'}</p>
+        <p className="eyebrow">{buy ? 'Mua sách' : 'Đặt sách'}</p>
         <h2>{buy ? 'Để lại thông tin đặt mua' : 'Chọn gói và để lại thông tin'}</h2>
         <p className="muted">Đội ngũ Alpha Books sẽ liên hệ xác nhận đơn và hướng dẫn thanh toán.</p>
         <OrderForm slug={a.slug} tiers={tiers} pickup={a.pickup} />

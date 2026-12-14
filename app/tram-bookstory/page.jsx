@@ -97,7 +97,7 @@ export default function Stations() {
               <li><Icon n="star" size={18} />Ưu tiên chỗ ngồi cho người đặt trước</li>
             </ul>
             <div className="ev-actions">
-              <a className="btn" href="/le-quoc-vinh">Xem sách và đặt trước</a>
+              <a className="btn" href="/le-quoc-vinh">Xem sách và đặt ngay</a>
             </div>
             <div className="ev-notify"><NotifyForm slug="talk-le-quoc-vinh" label="Báo tôi khi có lịch" doneText="Đã ghi nhận. Alpha Books sẽ báo bạn ngày giờ và địa điểm buổi ra mắt." /></div>
           </div>

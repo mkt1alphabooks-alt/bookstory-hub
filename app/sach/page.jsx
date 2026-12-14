@@ -2,21 +2,31 @@ import { Top, Foot, PageHead } from '../_chrome';
 import Campaigns from '../_campaigns';
 import NotifyForm from '../NotifyForm';
 import { podcasts } from '@/data/podcasts';
+import { htxb } from '@/data/htxb';
+import Catalog from './Catalog';
 
 export const dynamic = 'force-dynamic';
-export const metadata = { title: 'Sách đặt trước' };
+export const metadata = { title: 'Đặt sách' };
 
 export default function Books() {
   const up = podcasts.filter((p) => p.notify);
+  const slim = htxb.map(({ slug, title, sub, author, price, cover, month, nxb }) => ({ slug, title, sub, author, price, cover, month, nxb }));
+  const fan = htxb.filter((b) => b.cover).slice(0, 4);
   return (
     <>
       <Top />
-      <PageHead eyebrow="Sách đặt trước" title="Cùng đưa những cuốn sách mới ra đời" aside={<div className="fan">{["le-quoc-vinh","nguyen-xuan-bach","diem-hang","phan-ngoc-minh"].map((s) => <img key={s} src={`/img/bia-${s}.jpg`} alt="" width="586" height="829" />)}</div>} lead="Đặt trước sách đang mở, hoặc đăng ký nhận thông báo cho những cuốn sách tác giả đang viết." />
-      <section className="block"><div className="wrap">
-        <h2>Tất cả chiến dịch</h2>
+      <PageHead eyebrow="Đặt sách" title="Sách Alpha Books, đặt ngay tại đây" aside={<div className="fan">{fan.map((b) => <img key={b.slug} src={b.cover} alt="" referrerPolicy="no-referrer" width="586" height="829" />)}</div>} lead={`${htxb.length} đầu sách hợp tác xuất bản cùng Alpha Books, cùng những cuốn sách đang mở đặt trước với tác giả Book Story.`}>
+        <div className="hero-cta"><a className="btn" href="#danh-muc">Xem danh mục sách</a><a className="btn btn-ghost" href="#cung-tac-gia" style={{ color: '#fff' }}>Sách đặt trước cùng tác giả</a></div>
+      </PageHead>
+      <section className="block" id="danh-muc"><div className="wrap">
+        <h2>Danh mục sách</h2>
+        <Catalog books={slim} />
+      </div></section>
+      <section className="block tint" id="cung-tac-gia"><div className="wrap">
+        <h2>Sách đặt trước cùng tác giả Book Story</h2>
         <Campaigns />
       </div></section>
-      <section className="block tint"><div className="wrap">
+      <section className="block"><div className="wrap">
         <h2>Nhận thông báo khi mở đặt trước</h2>
         <div style={{ display: 'grid', gap: 20 }}>
           {up.map((p) => (

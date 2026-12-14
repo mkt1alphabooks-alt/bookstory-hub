@@ -7,8 +7,8 @@ const heading = Montserrat({ subsets: ['latin', 'vietnamese'], weight: ['600', '
 const body = Be_Vietnam_Pro({ subsets: ['latin', 'vietnamese'], weight: ['400', '500', '600', '700', '800'], variable: '--font-body' });
 
 export const metadata = {
-  title: { default: 'BookStory Hub – Đặt trước & Đồng hành Xuất bản', template: '%s · BookStory Hub' },
-  description: 'Nền tảng Đặt trước & Đồng hành Xuất bản của Alpha Books. Nghe câu chuyện trên Book Story Podcast, đặt trước cuốn sách.',
+  title: { default: 'BookStory Hub – Đặt sách & Đồng hành Xuất bản', template: '%s · BookStory Hub' },
+  description: 'Nền tảng Đặt sách & Đồng hành Xuất bản của Alpha Books. Nghe câu chuyện trên Book Story Podcast, đặt trước cuốn sách.',
 };
 
 export default function RootLayout({ children }) {

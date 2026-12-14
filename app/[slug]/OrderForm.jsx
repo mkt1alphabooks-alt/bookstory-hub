@@ -28,7 +28,7 @@ export default function OrderForm({ slug, tiers, pickup }) {
   if (state.status === 'done') {
     return (
       <div className="ok">
-        <h3 style={{ marginBottom: 6 }}>Cảm ơn bạn đã đặt trước!</h3>
+        <h3 style={{ marginBottom: 6 }}>Cảm ơn bạn đã đặt sách!</h3>
         <p style={{ margin: 0 }}>Mã đơn của bạn: <b>{state.code}</b>. Alpha Books sẽ liên hệ để xác nhận và hướng dẫn thanh toán.</p>
       </div>
     );
@@ -65,10 +65,10 @@ export default function OrderForm({ slug, tiers, pickup }) {
       <label className="full">Ghi chú (ví dụ: tên muốn in ở trang cuối)<textarea name="note" rows={3} maxLength={500} /></label>
       <label className="full" style={{ display: 'flex', gap: 10, alignItems: 'flex-start', fontWeight: 400 }}>
         <input type="checkbox" required style={{ width: 'auto', margin: '4px 0 0' }} />
-        <span>Tôi đồng ý để Alpha Books dùng thông tin này để liên hệ về đơn đặt trước.</span>
+        <span>Tôi đồng ý để Alpha Books dùng thông tin này để liên hệ về đơn đặt sách.</span>
       </label>
       {state.status === 'error' && <p className="err full">{state.msg}</p>}
-      <button className="btn full" disabled={state.status === 'sending'}>{state.status === 'sending' ? 'Đang gửi…' : 'Gửi đơn đặt trước'}</button>
+      <button className="btn full" disabled={state.status === 'sending'}>{state.status === 'sending' ? 'Đang gửi…' : 'Gửi đơn đặt sách'}</button>
     </form>
   );
 }

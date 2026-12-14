@@ -2,6 +2,7 @@ import { Top, Foot } from './_chrome';
 import Icon from './Icon';
 import Podcasts from './_podcasts';
 import Campaigns from './_campaigns';
+import { htxb } from '@/data/htxb';
 
 export const dynamic = 'force-dynamic';
 
@@ -18,14 +19,14 @@ const eco = [
 export default function Home() {
   return (
     <>
-      <Top right={<a className="btn" href="/sach" style={{ padding: '10px 16px' }}>Đặt trước ngay</a>} />
+      <Top right={<a className="btn" href="/sach" style={{ padding: '10px 16px' }}>Đặt sách ngay</a>} />
       <section className="hero"><div className="wrap">
         <div className="copy">
-          <p className="eyebrow">Nền tảng Đặt trước &amp; Đồng hành Xuất bản</p>
-          <h1>Nghe câu chuyện.<br />Đặt trước cuốn sách.<br /><em style={{ color: '#FF6B72', fontStyle: 'italic' }}>Cùng đưa sách ra&nbsp;đời.</em></h1>
+          <p className="eyebrow">Nền tảng Đặt sách &amp; Đồng hành Xuất bản</p>
+          <h1>Nghe câu chuyện.<br />Đặt sách.<br /><em style={{ color: '#FF6B72', fontStyle: 'italic' }}>Cùng đưa sách ra&nbsp;đời.</em></h1>
           <p className="lead">Mỗi cuốn sách trên BookStory Hub bắt đầu bằng một cuộc trò chuyện trên Book Story Podcast. Khi đủ độc giả đặt trước, sách mới được in và trao tận tay bạn.</p>
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: 12 }}>
-            <a className="btn" href="/sach">Khám phá sách đang đặt trước</a>
+            <a className="btn" href="/sach">Khám phá và đặt sách</a>
             <a className="btn btn-ghost" href="/gui-ban-thao" style={{ color: '#fff' }}>Tôi có bản thảo</a>
           </div>
         </div>
@@ -49,6 +50,21 @@ export default function Home() {
           <a href="/sach" style={{ fontWeight: 600 }}>Xem tất cả →</a>
         </div>
         <Campaigns />
+      </div></section>
+
+      <section className="block"><div className="wrap">
+        <div style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'space-between', alignItems: 'flex-end', gap: 12, marginBottom: 20 }}>
+          <div><p className="eyebrow">Đặt sách</p><h2 style={{ margin: 0 }}>{htxb.length} đầu sách Alpha Books</h2></div>
+          <a href="/sach#danh-muc" style={{ fontWeight: 600 }}>Xem toàn bộ danh mục →</a>
+        </div>
+        <div className="cat-grid home-cat">
+          {htxb.filter((b) => b.cover && b.price).slice(0, 12).map((b) => (
+            <a key={b.slug} className="cat-card" href={`/sach/${b.slug}`}>
+              <div className="cat-cv"><img src={b.cover} alt={`Bìa sách ${b.title}`} loading="lazy" referrerPolicy="no-referrer" /></div>
+              <div className="cat-body"><b className="cat-t">{b.title}</b>{b.author && <span className="cat-a">{b.author}</span>}<span className="cat-p">{b.price.toLocaleString('vi-VN')} đ</span></div>
+            </a>
+          ))}
+        </div>
       </div></section>
 
       <section className="block" id="podcast"><div className="wrap">

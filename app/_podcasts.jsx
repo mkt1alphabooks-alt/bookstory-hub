@@ -19,7 +19,7 @@ export default function Podcasts({ highlight }) {
             <div className="pc-book">{p.cover || p.authorPage ? <img src={p.cover || '/img/bia-le-quoc-vinh.jpg'} alt="" width="586" height="829" /> : null}<span><b>Sách:</b> {nb(p.bookTitle || p.book)}</span></div>
             <div className="pc-links">
               {p.videoUrl ? <a href={p.videoUrl} target="_blank" rel="noopener noreferrer">Xem tập {p.ep} →</a> : <span className="muted">Video sắp lên sóng</span>}
-              {p.authorPage && <a href={p.authorPage}>Đặt trước sách →</a>}
+              {p.authorPage && <a href={p.authorPage}>Đặt sách →</a>}
               {p.notify && <a href={`/sach#${p.notify}`}>Nhận thông báo →</a>}
             </div>
           </div>

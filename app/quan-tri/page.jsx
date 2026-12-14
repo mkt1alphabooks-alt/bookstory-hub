@@ -49,12 +49,14 @@ export default async function Admin({ searchParams }) {
     );
   }
 
-  const [ordersBy, manuscripts, notifyBy, b2b] = await Promise.all([
+  const [ordersBy, manuscripts, notifyBy, b2b, bookOrders] = await Promise.all([
     Promise.all(authors.map((a) => getOrders(a.slug))),
     listRecords('manuscripts'),
     Promise.all(podcasts.filter((p) => p.notify).map(async (p) => [p, await listRecords(`notify/${p.notify}`)])),
     listRecords('b2b'),
+    listRecords('htxb-orders'),
   ]);
+  const PICK = { 'giao-tan-nha': 'Giao tận nhà', 'tram-hn': 'Trạm Hà Nội', 'tram-hcm': 'Trạm TP.HCM' };
   const B2B = { 'qua-tang': 'Quà tặng', talk: 'Talk', 'tai-tro': 'Tài trợ' };
   const bookName = Object.fromEntries(authors.map((a) => [a.slug, a.book.title]));
   const sums = authors.map((a, i) => [a, summarize(a, ordersBy[i])]);
@@ -92,6 +94,19 @@ export default async function Admin({ searchParams }) {
           ))}</tbody>
         </table></div>
         <p className="note">Mỗi tác giả xem báo cáo riêng bằng link riêng; trang này cho Alpha Books xem tổng hợp.</p>
+      </div></section>
+
+      <section className="block" style={{ paddingTop: 0 }}><div className="wrap">
+        <h3 className="panel-h">Đơn đặt sách từ danh mục ({bookOrders.length} đơn, {bookOrders.reduce((s, r) => s + r.quantity, 0)} cuốn)</h3>
+        <div className="tablebox"><table>
+          <thead><tr><th>Mã</th><th>Thời gian</th><th>Sách</th><th>SL</th><th>Tạm tính</th><th>Khách</th><th>Liên hệ</th><th>Nhận sách</th><th>Ghi chú</th></tr></thead>
+          <tbody>
+            {bookOrders.length === 0 && <tr><td colSpan={9} className="muted">Chưa có đơn.</td></tr>}
+            {bookOrders.map((r) => (
+              <tr key={r.id}><td>{r.code}</td><td style={{ whiteSpace: 'nowrap' }}>{fmt(r.createdAt)}</td><td><a href={`/sach/${r.book}`}>{r.title}</a></td><td>{r.quantity}</td><td>{r.price ? (r.price * r.quantity).toLocaleString('vi-VN') + ' đ' : 'Liên hệ'}</td><td>{r.name}</td><td>{r.phone}<br />{r.email}</td><td>{PICK[r.pickup]}{r.address ? `: ${r.address}` : ''}</td><td>{r.note}</td></tr>
+            ))}
+          </tbody>
+        </table></div>
       </div></section>
 
       <section className="block" style={{ paddingTop: 0 }}><div className="wrap">

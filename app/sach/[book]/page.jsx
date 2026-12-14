@@ -1,0 +1,77 @@
+import { notFound } from 'next/navigation';
+import { Top, Foot } from '../../_chrome';
+import Icon from '../../Icon';
+import BookOrder from './BookOrder';
+import { htxb, getHtxb } from '@/data/htxb';
+
+export const dynamicParams = false;
+export function generateStaticParams() { return htxb.map((b) => ({ book: b.slug })); }
+export async function generateMetadata({ params }) {
+  const b = getHtxb((await params).book);
+  if (!b) return {};
+  return { title: b.title, description: `Đặt sách “${b.title}”${b.author ? ` của ${b.author}` : ''}. Alpha Books phát hành.` };
+}
+const vnd = (n) => n.toLocaleString('vi-VN') + ' đ';
+
+function List({ items }) {
+  return <ul className="bk-list">{items.map((x, i) => <li key={i}><Icon n="check" size={16} />{x}</li>)}</ul>;
+}
+
+export default async function Book({ params }) {
+  const b = getHtxb((await params).book);
+  if (!b) notFound();
+  const facts = [
+    ['Tác giả', b.author], ['Dịch giả', b.translator], ['Nhà xuất bản', b.nxb && `NXB ${b.nxb}`],
+    ['Phát hành', b.month ? `Tháng ${b.month}/${b.year}` : b.year], ['Số trang', b.pages], ['Khổ sách', b.size],
+    ['Hình thức', b.form], ['ISBN', b.isbn],
+  ].filter(([, v]) => v);
+  const more = htxb.filter((x) => x.slug !== b.slug && x.author && x.author === b.author).slice(0, 4);
+  return (
+    <>
+      <Top />
+      <section className="bk-hero"><div className="wrap">
+        <div className="bk-cv">
+          {b.cover ? <img src={b.cover} alt={`Bìa sách ${b.title}`} referrerPolicy="no-referrer" /> : <div className="cat-ph big"><b>{b.title}</b><span>{b.author}</span></div>}
+        </div>
+        <div className="bk-info">
+          <p className="eyebrow"><a href="/sach">Đặt sách</a> · Alpha Books phát hành</p>
+          <h1>{b.title}</h1>
+          {b.sub && <p className="bk-sub">{b.sub}</p>}
+          {b.author && <p className="bk-by">{b.author}</p>}
+          <p className="bk-price">{b.price ? vnd(b.price) : 'Giá: liên hệ'}</p>
+          <div className="bk-cta">
+            <a className="btn" href="#dat-sach">Đặt sách</a>
+            {b.sample && <a className="btn bk-ghost" href={b.sample} target="_blank" rel="noopener noreferrer">Đọc thử</a>}
+          </div>
+          <dl className="bk-facts">{facts.map(([k, v]) => <div key={k}><dt>{k}</dt><dd>{v}</dd></div>)}</dl>
+        </div>
+      </div></section>
+
+      <section className="block"><div className="wrap bk-main">
+        <div className="bk-col">
+          {b.desc.length > 0 && <div className="bk-sec"><h2>Giới thiệu sách</h2>{b.desc.map((p, i) => <p key={i}>{p}</p>)}</div>}
+          {b.highlights.length > 0 && <div className="bk-sec"><h2>Điểm nổi bật</h2><List items={b.highlights} /></div>}
+          {b.readers.length > 0 && <div className="bk-sec"><h2>Cuốn sách dành cho ai</h2><List items={b.readers} /></div>}
+          {b.quotes.length > 0 && <div className="bk-sec"><h2>Trích đoạn</h2>{b.quotes.map((q, i) => <blockquote key={i} className="bk-q">{q}</blockquote>)}</div>}
+          {b.bio.length > 0 && <div className="bk-sec"><h2>Về tác giả</h2>{b.author && <p><b>{b.author}</b></p>}{b.bio.map((p, i) => <p key={i}>{p}</p>)}</div>}
+          {b.desc.length === 0 && <p className="muted">Thông tin chi tiết về cuốn sách đang được cập nhật.</p>}
+        </div>
+        <aside className="bk-side" id="dat-sach">
+          <div className="card">
+            <p className="eyebrow">Đặt sách</p>
+            <h3 style={{ marginBottom: 14 }}>{b.title}</h3>
+            <BookOrder slug={b.slug} price={b.price} />
+          </div>
+        </aside>
+      </div></section>
+
+      {more.length > 0 && <section className="block tint"><div className="wrap">
+        <h2>Sách khác của {b.author}</h2>
+        <div className="cat-grid" style={{ marginTop: 20 }}>
+          {more.map((x) => <a key={x.slug} className="cat-card" href={`/sach/${x.slug}`}><div className="cat-cv">{x.cover ? <img src={x.cover} alt={`Bìa sách ${x.title}`} loading="lazy" referrerPolicy="no-referrer" /> : <div className="cat-ph"><b>{x.title}</b></div>}</div><div className="cat-body"><b className="cat-t">{x.title}</b><span className="cat-p">{x.price ? vnd(x.price) : 'Giá: liên hệ'}</span></div></a>)}
+        </div>
+      </div></section>}
+      <Foot />
+    </>
+  );
+}
