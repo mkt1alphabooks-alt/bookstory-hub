@@ -979,3 +979,27 @@ table.perm td.yes svg{display:block;margin:0 auto}
 .t10-n{font-size:54px;text-align:right;justify-self:end}
 @media (max-width:640px){.top10-list a{grid-template-columns:40px minmax(0,1fr)}.t10-n{font-size:42px}}
 @media (max-width:640px){.topic-chips{flex-wrap:nowrap;overflow-x:auto;margin-left:-20px;margin-right:-20px;padding:0 20px 6px;scrollbar-width:none}.topic-chips button{flex:0 0 auto}}
+/* Hero trang Đặt sách */
+.shop-hero .wrap{align-items:center}
+.shop-hero h1{max-width:12ch}
+.shop-hero h1 .accent{color:var(--red);display:inline}
+.sh-stats{list-style:none;display:flex;flex-wrap:wrap;gap:10px 34px;margin:22px 0 0;padding:0}
+.sh-stats li{display:flex;flex-direction:column;border-left:2px solid var(--red);padding-left:12px}
+.sh-stats b{font-family:var(--font-heading);font-size:28px;line-height:1.1;color:#fff}
+.sh-stats span{font-size:14px;color:rgba(255,255,255,.65)}
+.sh-topics{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px;max-width:640px}
+.sh-topics a{font-size:14px;color:#fff;text-decoration:none;border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:7px 14px;transition:background .2s,border-color .2s,transform .2s}
+.sh-topics a:hover{background:var(--red);border-color:var(--red);transform:translateY(-2px)}
+.cover-wall{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;height:520px;overflow:hidden;transform:rotate(-6deg);-webkit-mask-image:linear-gradient(180deg,transparent,#000 14%,#000 86%,transparent);mask-image:linear-gradient(180deg,transparent,#000 14%,#000 86%,transparent)}
+.cw-col{overflow:hidden}
+.cw-track{display:flex;flex-direction:column;gap:14px;animation:cw-up 60s linear infinite}
+.cw-1 .cw-track{animation-name:cw-down;animation-duration:70s}
+.cw-2 .cw-track{animation-duration:54s}
+.cw-track img{width:100%;height:auto;aspect-ratio:2/3;object-fit:cover;border-radius:3px 7px 7px 3px;box-shadow:0 14px 30px rgba(0,0,0,.45);display:block}
+.cover-wall:hover .cw-track{animation-play-state:paused}
+@keyframes cw-up{from{transform:translateY(0)}to{transform:translateY(calc(-50% - 7px))}}
+@keyframes cw-down{from{transform:translateY(calc(-50% - 7px))}to{transform:translateY(0)}}
+@media (prefers-reduced-motion:reduce){.cw-track{animation:none}}
+@media (max-width:900px){.cover-wall{height:300px;transform:none;margin-top:8px}.sh-stats b{font-size:24px}}
+.shop-hero h1{max-width:none}
+@media (max-width:640px){.sh-topics{flex-wrap:nowrap;overflow-x:auto;margin-right:-20px;padding-right:20px;scrollbar-width:none}.sh-topics::-webkit-scrollbar{display:none}.sh-topics a{white-space:nowrap;flex:0 0 auto}}
