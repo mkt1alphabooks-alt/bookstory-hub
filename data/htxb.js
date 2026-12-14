@@ -1,5 +1,18 @@
-// Danh mục sách hợp tác xuất bản (HTXB) của Alpha Books.
-// Dữ liệu lấy từ file BI trong thư mục Drive HTXB. Bìa và file đọc thử dẫn về Google Drive.
+// Danh mục sách hợp tác xuất bản (HTXB) của Alpha Books, năm 2025 và 2026.
+// Dữ liệu lấy từ file BI trong thư mục Drive HTXB. Bìa mặt trước được cắt từ file bìa in, lưu trong public/img/htxb.
+export const TOPICS = {
+  K: 'Kinh doanh & Quản trị',
+  M: 'Bán hàng & Marketing',
+  F: 'Tài chính, Đầu tư & Pháp lý',
+  P: 'Phát triển bản thân',
+  T: 'Tâm lý & Chữa lành',
+  S: 'Sức khỏe & Gia đình',
+  G: 'Giáo dục',
+  V: 'Văn học & Hồi ký',
+  D: 'Du lịch & Văn hóa',
+  X: 'Lịch sử & Xã hội',
+};
+
 export const htxb = [
  {
   "slug": "chi-can-ban-bat-dau",
@@ -15,7 +28,7 @@ export const htxb = [
   "isbn": "978-632-02-0581-3",
   "month": 1,
   "year": 2026,
-  "cover": "https://lh3.googleusercontent.com/d/1Y8PnAGFIY_34fLDynxPRZITvmYvvz4uF=w600",
+  "cover": "/img/htxb/chi-can-ban-bat-dau.webp",
   "sample": "https://drive.google.com/file/d/1IC3k6pf6KFfCN6oJLNy1V4Vumb2uwg9H/view",
   "desc": [
    "Chỉ cần bạn bắt đầu là một cuốn sách hướng dẫn rèn luyện toàn diện về cả thân thể lẫn tâm trí, được xây dựng dựa trên triết lý rằng mọi sự thay đổi tích cực đều không đòi hỏi một khởi đầu hoàn hảo mà chỉ cần lòng quyết tâm dấn bước ngay từ hiện tại. Tác phẩm dẫn dắt người đọc đi qua lộ trình từ việc vượt qua rào cản tâm lý khi khởi đầu từ con số không, đến các phương pháp luyện thân cụ thể và những bí quyết để duy trì thói quen rèn luyện bền vững. Điểm đặc biệt của bản thảo là sự kết hợp giữa việc rèn luyện thể chất và nuôi dưỡng tinh thần thông qua khái niệm “Tĩnh Ngôn”, những thông điệp ngắn gọn nhưng sâu sắc giúp người đọc tìm thấy sự tĩnh lặng, sáng suốt và lòng nhân ái trong tâm hồn. Xuyên suốt các trang viết, tác giả khẳng định rằng mỗi nỗ lực nhỏ nhất đều là một nhịp thở của lòng mình và khuyến khích mỗi cá nhân hãy mạnh dạn bắt đầu hành trình tự tu dưỡng để trở nên mạnh mẽ hơn mỗi ngày mà không cần chờ đợi những điều kiện lý tưởng."
@@ -45,7 +58,8 @@ export const htxb = [
    "(Trích Chương 2)",
    "THÔNG TIN KHÁC VỀ TÁC GIẢ/TÁC PHẨM [các thông tin, sự kiện thú vị, gây sốc/ tò mò/ lôi cuốn… độc giả - nếu có]"
   ],
-  "reviews": []
+  "reviews": [],
+  "topic": "P"
  },
  {
   "slug": "essay-says",
@@ -61,7 +75,7 @@ export const htxb = [
   "isbn": "978-632-02-0502-8",
   "month": 1,
   "year": 2026,
-  "cover": "https://lh3.googleusercontent.com/d/1ZGuWWKij3Ontrla_KBc_eKsjSdjWQg1f=w600",
+  "cover": "/img/htxb/essay-says.webp",
   "sample": "https://drive.google.com/file/d/111Kk6MCglLAKXqW6QCQtNEVwNcVrff0y/view",
   "desc": [
    "Essay Says là tuyển tập các bài luận tiếng Anh đặc sắc của tác giả nhí Phạm Lam Anh, ghi lại hành trình từ những bước đầu tập viết đến khi trưởng thành hơn trong tư duy và nhận thức. Cuốn sách không chỉ đơn thuần là một tập hợp các bài làm văn mà là sự phản chiếu quá trình vượt qua những do dự cá nhân để dũng cảm bày tỏ tiếng nói chân thật về thế giới xung quanh. Thông qua việc phân tích và soi chiếu từ những tác phẩm văn học nổi tiếng, tác giả đã bàn luận về những chủ đề mang tính thời sự và nhân văn sâu sắc như giá trị của văn học trong kỷ nguyên số, nguyên nhân phức tạp của chiến tranh, sự tồn tại của định kiến, vai trò của gia đình và các hình mẫu lý tưởng. Thông điệp xuyên suốt của tác phẩm là sự khích lệ độc giả ở mọi lứa tuổi hãy bắt đầu cầm bút, đừng sợ sai lầm và hãy dùng việc viết lách như một công cụ để khám phá bản thân cũng như thế giới, đề cao sự trung thực hơn là sự hoàn hảo trong sáng tạo."
@@ -81,7 +95,8 @@ export const htxb = [
   "quotes": [
    "THÔNG TIN KHÁC VỀ TÁC GIẢ/TÁC PHẨM [các thông tin, sự kiện thú vị, gây sốc/ tò mò/ lôi cuốn… độc giả - nếu có]"
   ],
-  "reviews": []
+  "reviews": [],
+  "topic": "G"
  },
  {
   "slug": "go-cua-nghe-sales-cu-go-cua-se-mo",
@@ -97,7 +112,7 @@ export const htxb = [
   "isbn": "978-632-630-064-2",
   "month": 1,
   "year": 2026,
-  "cover": "https://lh3.googleusercontent.com/d/1SbJxLCg-2LAmFzeP3IcQbf3TgmU7nxrl=w600",
+  "cover": "/img/htxb/go-cua-nghe-sales-cu-go-cua-se-mo.webp",
   "sample": "https://drive.google.com/file/d/1oSnPhUXfhafpeMa3cMkbQqxoWuGs5PRA/view",
   "desc": [
    "Gõ cửa nghề sales – Cứ gõ cửa sẽ mở là một cuốn sách về bán hàng theo cách tiếp cận hệ thống, nhân bản được và mang chiều sâu phát triển con người. Cuốn sách không xem sales là chuỗi kỹ thuật chốt đơn, mà tái định nghĩa bán hàng như một hành trình rèn luyện nội tâm, năng lực tư duy và bản lĩnh nghề nghiệp.",
@@ -128,7 +143,8 @@ export const htxb = [
   ],
   "reviews": [
    "Nguyễn Cảnh Bình (Chủ tịch Alpha Books): “Khi sales được làm đúng, đó là một nghề đẹp: nghề của kết nối, thấu hiểu, phụng sự và kiến tạo niềm tin.”        – TS. Đàm Quang Thắng (Chủ tịch Hội đồng Cố vấn Khởi nghiệp ĐMST Quốc gia/CEO Agricare Việt Nam/CEO of BizCare): “Cuốn sách tái định vị nghề sales như một năng lực chiến lược, đặt con người và giá trị thật ở trung tâm.”        – ThS. Nguyễn Tiến Trung (Phó Chủ tịch Hội đồng Cố vấn Khởi nghiệp ĐMST Quốc gia/Chủ tịch Kanyo Vietnam SJC):        “Gõ cửa nghề sales không giúp bạn bán nhiều hơn bằng mánh khóe, mà giúp bạn bán tốt hơn bằng niềm tin, tư duy hệ thống và trái tim con người.”        – Ms. Vũ Thị Liễu (Founder & CEO Ecosoi): “Gõ cửa nghề sales không phải là một cuốn sách dạy mẹo bán hàng, mà là một bản đồ kỹ thuật giúp người làm sales và cả lãnh đạo sales hiểu đúng bản chất của việc bán hàng.”        – Nguyễn Hương Quỳnh (CEO BambuUP/Nguyên Tổng Giám đốc Nielsen Việt Nam & Campuchia): “Với tôi, đây không đơn thuần là một cuốn sách, mà là một khóa học sales thực chiến từ A đến Z, được viết riêng cho doanh nghiệp nhỏ và vừa.”"
-  ]
+  ],
+  "topic": "M"
  },
  {
   "slug": "ke-lu-hanh-bat-tan",
@@ -144,7 +160,7 @@ export const htxb = [
   "isbn": "978-632-623-974-4",
   "month": 1,
   "year": 2026,
-  "cover": "https://lh3.googleusercontent.com/d/1ytSNWFzACWRlTcUJMGjY-gESYL7YLxFg=w600",
+  "cover": "/img/htxb/ke-lu-hanh-bat-tan.webp",
   "sample": "https://drive.google.com/file/d/1fVX7Q6aPvtEYeLh4SiP1VFNBWVUm7nX4/view",
   "desc": [
    "Kẻ lữ hành bất tận là hành trình nội tâm của một con người bị tổn thương sâu sắc, lang thang giữa ký ức, bản năng, tội lỗi và khao khát được chạm tới một điểm ấm áp cuối cùng.",
@@ -176,7 +192,8 @@ export const htxb = [
   "reviews": [
    "“Đọc cả thơ và truyện của Phạm Phong tôi thấy lạnh và buồn. Một nỗi cô đơn da diết, những người trẻ là ai, họ ở đâu, Thanh là ai? Nghệ thuật đi vào những vùng khuất, không tránh né, không sợ hãi; người viết không ngần ngại khám phá những vết tối trong tâm hồn, trong cuộc sống, trong những thứ anh thấy hàng ngày. Ấy là một sự dấn thân, cũng là một cách khác biệt để văn chương chạm vào cuộc sống theo cách riêng của mình...”",
    "Nhà văn Uông Triều"
-  ]
+  ],
+  "topic": "V"
  },
  {
   "slug": "mother-monster-miracles",
@@ -192,7 +209,7 @@ export const htxb = [
   "isbn": "978-632-02-0666-7",
   "month": 1,
   "year": 2026,
-  "cover": "https://lh3.googleusercontent.com/d/198kdxCB1zSM7P3GTdyodctRfOlDrBqoS=w600",
+  "cover": "/img/htxb/mother-monster-miracles.webp",
   "sample": "https://drive.google.com/file/d/1F-U4jiRO2CHiPIQRI2bEBFtx263sclCf/view",
   "desc": [
    "Mother. Monster. Miracles. là một tác phẩm tự sự – chữa lành, ghi lại hành trình sống sót và tái sinh của một người phụ nữ đi qua nhiều tầng lớp sang chấn: tổn thương tuổi thơ, bạo hành tinh thần trong hôn nhân, trầm cảm sau sinh, làm mẹ đơn thân bốn con, sinh non trong đại dịch, nuôi con rối loạn phổ tự kỷ và đối diện trực diện với những thời khắc tận cùng của ý nghĩ tự hủy hoại bản thân.",
@@ -223,7 +240,8 @@ export const htxb = [
    "“Khó nhất trong việc làm mẹ không phải là nuôi dạy con, mà là học cách không bỏ quên chính mình trong vai trò làm mẹ.”",
    "“Chữa lành không phải là đi đâu đó thật xa để tìm thấy chính mình. Mà là ngồi yên, và trở về căn nhà bên trong mình. Và khi bạn bắt đầu từ nơi bạn đang đứng, mọi cánh cửa khác rồi cũng sẽ mở ra. Từng chút một. Như một đóa hoa giữa dòng đời, không cần chăm bón cầu kỳ, chỉ cần đủ nắng, đủ gió, hoa sẽ nở.”"
   ],
-  "reviews": []
+  "reviews": [],
+  "topic": "V"
  },
  {
   "slug": "noi-sao-de-tre-mo-long",
@@ -239,7 +257,7 @@ export const htxb = [
   "isbn": "978-632-02-0481-6",
   "month": 1,
   "year": 2026,
-  "cover": "https://lh3.googleusercontent.com/d/1rR8QfqfAPPH6Q-e-cgdXbBurSLn73_ov=w600",
+  "cover": "/img/htxb/noi-sao-de-tre-mo-long.webp",
   "sample": "https://drive.google.com/file/d/1KlBeh3QghMJUb0KEx66P42LkpCZYsAGn/view",
   "desc": [
    "Nói sao để trẻ mở lòng là cuốn sách về giao tiếp cha mẹ – con cái, tiếp cận từ góc nhìn NLP hội thoại, tâm lý học và giao tiếp tỉnh thức. Thay vì tập trung vào việc “dạy con thế nào cho đúng”, cuốn sách đi thẳng vào một gốc rễ thường bị bỏ qua: ngôn ngữ yêu thương của cha mẹ – những câu nói tưởng rất quen thuộc nhưng có thể âm thầm tạo ra tổn thương, khoảng cách và niềm tin tiêu cực trong thế giới nội tâm của trẻ.",
@@ -266,7 +284,8 @@ export const htxb = [
    "“Cha mẹ tỉnh thức là cha mẹ hiểu được quá khứ của chính mình đang ảnh hưởng đến cách mình phản ứng với con như thế nào.” - TS. Shefali Tsabary",
    "“Hầu hết cha mẹ không làm tổn thương con vì ác ý, mà vì yêu thương, chỉ là yêu thương ấy đi lạc trong cách diễn đạt.”"
   ],
-  "reviews": []
+  "reviews": [],
+  "topic": "S"
  },
  {
   "slug": "sieu-co-bong-da",
@@ -282,7 +301,7 @@ export const htxb = [
   "isbn": "978-632-02-0399-4",
   "month": 1,
   "year": 2026,
-  "cover": "https://lh3.googleusercontent.com/d/1qEWo8esbdOrUyhqcbJ9CfYC1tD3CYh-Y=w600",
+  "cover": "/img/htxb/sieu-co-bong-da.webp",
   "sample": "https://drive.google.com/file/d/1-M5xt1XDloPyX1lp48uXKgbuseYtR9J4/view",
   "desc": [
    "Siêu cò bóng đá xoay quanh thế giới hậu trường của bóng đá chuyên nghiệp, nơi các “siêu cò” (football agents) vận hành quyền lực, tiền bạc, quan hệ và chiến lược để chi phối sự nghiệp cầu thủ, các thương vụ chuyển nhượng và cả cấu trúc của ngành công nghiệp bóng đá hiện đại.",
@@ -314,7 +333,8 @@ export const htxb = [
    "Siêu cò bóng đá mở ra hậu trường của môn thể thao vua, nơi bóng đá không chỉ được quyết định bằng tài năng hay cảm xúc trên sân cỏ mà còn bởi quyền lực, tiền bạc và những thỏa thuận thầm lặng phía sau. Cuốn sách giúp người đọc nhìn thẳng vào phần chìm của bóng đá hiện đại, để hiểu rằng muốn bước vào cuộc chơi chuyên nghiệp – đặc biệt trong bối cảnh bóng đá Việt Nam – đam mê là chưa đủ, mà cần cả tri thức, tỉnh táo và bản lĩnh."
   ],
   "quotes": [],
-  "reviews": []
+  "reviews": [],
+  "topic": "K"
  },
  {
   "slug": "song-vung-vang",
@@ -330,7 +350,7 @@ export const htxb = [
   "isbn": "978-632-02-0504-2",
   "month": 1,
   "year": 2026,
-  "cover": "https://lh3.googleusercontent.com/d/1KgOyHljzwxmAKcOyeaaSMRtCC_GhtUsv=w600",
+  "cover": "/img/htxb/song-vung-vang.webp",
   "sample": "https://drive.google.com/file/d/1vEMk_XYPpZ8uBPHoDINuapRe8SLYFIdr/view",
   "desc": [
    "Sống vững vàng là một cuốn sách tâm lý – hành vi mang màu sắc chiêm nghiệm sâu sắc, được viết từ trải nghiệm sinh tử, quan sát xã hội và quá trình nghiên cứu nghiêm túc của tác giả trong nhiều năm. Cuốn sách không hứa hẹn “chữa lành tức thì”, cũng không dẫn dắt người đọc bằng những khẩu hiệu tích cực dễ dãi, mà lựa chọn một con đường khó hơn: giúp người đọc nhìn thẳng vào sự mong manh, hỗn loạn và nhiễu loạn của đời sống hiện đại để xây dựng một nền tảng nội lực bền vững.",
@@ -355,7 +375,8 @@ export const htxb = [
   "reviews": [
    "Ông Lương Tuấn Vũ (Tổng giám đốc Công ty Giao dịch Hàng hóa Gia Cát Lợi)",
    "“Là người có nhiều năm kinh nghiệm trên thị trường đầu tư, tôi rất thích cách Tracey diễn giải những khái niệm khó nhằn trong tài chính thành những điều dễ hiểu cho nhiều người, cả mới lẫn cũ. Càng bất ngờ và ấn tượng hơn nữa khi Tracey cho tôi đọc bản thảo của cuốn sách tâm lý quả là rất \"thực chiến\" với tinh thần Tracey, thân thương, dễ hiểu và áp dụng ra ngô ra khoai. Dù bạn là một nhân viên hay một người kinh doanh, tôi tin rằng những kiến thức này đều có thể giúp bạn có đời sống thịnh vượng và vững mạnh.”"
-  ]
+  ],
+  "topic": "T"
  },
  {
   "slug": "the-gioi-trong-mot-chen-tra",
@@ -371,7 +392,7 @@ export const htxb = [
   "isbn": "978-632-02-0503-5",
   "month": 1,
   "year": 2026,
-  "cover": "https://lh3.googleusercontent.com/d/1kKCM-R_5fReadooKGi-Bfjil3Fi-GaMT=w600",
+  "cover": "/img/htxb/the-gioi-trong-mot-chen-tra.webp",
   "sample": "https://drive.google.com/file/d/1y9CvjC21wliv9Wkeuoq7kIB0OTmitOXm/view",
   "desc": [
    "Thế giới trong một chén trà của hai tác giả Amy Nguyen Art và Vũ Ngọc Vượng là một công trình tổng hợp đồ sộ về văn hóa trà, dẫn dắt độc giả đi từ nguồn gốc lịch sử xa xưa đến sự lan tỏa mạnh mẽ của thức uống này trên toàn cầu. Tác phẩm không chỉ đơn thuần giới thiệu về trà như một loại đồ uống mà còn đi sâu vào triết lý và nghệ thuật của các nghi lễ trà đạo đặc sắc như Chanoyu của Nhật Bản, trà Công Phu của Trung Quốc, cùng phong cách thưởng trà thanh lịch của phương Tây. Thông qua các chương nội dung chi tiết, cuốn sách cung cấp kiến thức toàn diện từ kỹ thuật phân loại, sản xuất các dòng trà chính như trà xanh, trà trắng, trà ô long, trà đen đến những bí quyết tinh tế trong việc chọn nước, chọn ấm và kiểm soát nhiệt độ để pha được một chén trà hoàn hảo. Bằng cách kết hợp giữa giá trị truyền thống và ứng dụng hiện đại, bản thảo khẳng định trà là một nhịp cầu kết nối văn hóa, mang lại sự tĩnh lặng và sức khỏe cho con người trong nhịp sống hối hả, đồng thời khuyến khích một lối sống tỉnh thức và trân trọng những giá trị bền vững."
@@ -395,7 +416,8 @@ export const htxb = [
    "Đó không chỉ là nước và lá. Đó là lịch sử, là văn hóa, là nghệ thuật và là một phần câu chuyện của chính bạn. Hãy thưởng thức trà không chỉ bằng vị giác, mà bằng cả tâm hồn. Hãy để nó kết nối bạn với những vùng đất xa xôi, những nền văn hóa đa dạng, và quan trọng nhất, với chính khoảnh khắc tĩnh tại của hiện tại.",
    "THÔNG TIN KHÁC VỀ TÁC GIẢ/TÁC PHẨM [các thông tin, sự kiện thú vị, gây sốc/ tò mò/ lôi cuốn… độc giả - nếu có]"
   ],
-  "reviews": []
+  "reviews": [],
+  "topic": "D"
  },
  {
   "slug": "100-bi-mat-suc-khoe-biet-som-khoe-som",
@@ -411,7 +433,7 @@ export const htxb = [
   "isbn": "978-632-02-0528-8",
   "month": null,
   "year": null,
-  "cover": "https://lh3.googleusercontent.com/d/1zdtT_F0Q-PE-z2N8yg58kQhKlNWks4BU=w600",
+  "cover": "/img/htxb/100-bi-mat-suc-khoe-biet-som-khoe-som.webp",
   "sample": "https://drive.google.com/file/d/1INF3liXZfREF-n6Yewie6vEBBnfLN7aY/view",
   "desc": [
    "100 bí mật sức khỏe: Biết sớm - Khỏe sớm là cuốn cẩm nang y khoa thực tiễn, đóng vai trò như cầu nối giữa kiến thức chuyên môn sâu sắc và đời sống hằng ngày của mỗi cá nhân. Tác phẩm tổng hợp 100 bí quyết và sự thật về sức khỏe được trình bày hóm hỉnh, gần gũi nhưng vẫn đảm bảo tính xác thực khoa học, giúp độc giả nhận ra rằng việc duy trì sự sống trường thọ không phải là một bài toán quá nan giải nếu chúng ta biết cách đưa ra những lựa chọn thông minh. Thông qua các chương sách, tác giả dẫn dắt người đọc đi từ những thay đổi nhỏ trong chế độ dinh dưỡng, như việc tiết chế lượng thực phẩm để kéo dài tuổi thọ dựa trên các nghiên cứu uy tín, cho đến việc xây dựng những thói quen sinh hoạt lành mạnh và nuôi dưỡng tâm thế tích cực. Với triết lý xem sức khỏe là một sự lựa chọn chủ động và việc chăm sóc thân thể là một hành trình tử tế với chính mình, cuốn sách không chỉ cung cấp thông tin mà còn truyền cảm hứng để mỗi người trở nên thông thái hơn trên hành trình tự làm chủ chất lượng cuộc sống của bản thân."
@@ -436,7 +458,8 @@ export const htxb = [
   "quotes": [
    "THÔNG TIN KHÁC VỀ TÁC GIẢ/TÁC PHẨM [các thông tin, sự kiện thú vị, gây sốc/ tò mò/ lôi cuốn… độc giả - nếu có]"
   ],
-  "reviews": []
+  "reviews": [],
+  "topic": "S"
  },
  {
   "slug": "cam-nang-tu-hoc-tai-chinh-ca-nhan",
@@ -452,7 +475,7 @@ export const htxb = [
   "isbn": "978-632-630-291-2",
   "month": 2,
   "year": 2026,
-  "cover": "https://lh3.googleusercontent.com/d/1qcU69PPyWGhVnhOphFZnaoOmfZ_pg9J8=w600",
+  "cover": "/img/htxb/cam-nang-tu-hoc-tai-chinh-ca-nhan.webp",
   "sample": "https://drive.google.com/file/d/17xD9Wx13E46RT7WG0rIFDheEGhEVNsR4/view",
   "desc": [
    "Cẩm nang Tự học Tài chính Cá nhân không chỉ nói về cách kiếm tiền hay tiết kiệm, mà giúp người đọc hiểu sâu hơn về mối quan hệ của mình với tiền: vì sao mình hay lo lắng, chi tiêu theo cảm xúc, hoặc luôn thấy “thiếu” dù vẫn có thu nhập.",
@@ -485,7 +508,8 @@ export const htxb = [
    "2. Mô thức Chứng tỏ: Tiêu tiền để được công nhận.",
    "3. Mô thức Né tránh: Không dám nhìn vào con số thật."
   ],
-  "reviews": []
+  "reviews": [],
+  "topic": "F"
  },
  {
   "slug": "tu-lanh-dao",
@@ -501,7 +525,7 @@ export const htxb = [
   "isbn": "978-632-630-525-8",
   "month": 2,
   "year": 2026,
-  "cover": "https://lh3.googleusercontent.com/d/1hBi03-gXnEY2BwGhmvn-yoVVv6Mh95ce=w600",
+  "cover": "/img/htxb/tu-lanh-dao.webp",
   "sample": "https://drive.google.com/file/d/1tFQsZyAjfqMM3vAEVSjce_jHwLugwL7X/view",
   "desc": [
    "Tự lãnh đạo: Làm chủ bản thân → Tạo giá trị → Xây dựng cuộc đời bền vững là một cuốn sách phát triển bản thân mang tính hệ thống, kết hợp giữa tư duy lãnh đạo, quản trị cuộc đời và thực hành kinh doanh trong bối cảnh hiện đại. Dựa trên hơn 20 năm kinh nghiệm trong lĩnh vực kinh doanh và nghiên cứu con người, tác giả Lương Thị Vân xây dựng cuốn sách như một “hệ điều hành” giúp mỗi cá nhân học cách dẫn dắt chính mình trước khi dẫn dắt công việc, tổ chức hay cuộc đời.",
@@ -532,7 +556,8 @@ export const htxb = [
   "bio": [],
   "highlights": [],
   "quotes": [],
-  "reviews": []
+  "reviews": [],
+  "topic": "P"
  },
  {
   "slug": "cam-nang-tu-hoc-tu-lanh-dao-ban-than",
@@ -548,7 +573,7 @@ export const htxb = [
   "isbn": "978-632-630-292-9",
   "month": 2,
   "year": 2026,
-  "cover": "https://lh3.googleusercontent.com/d/1YatDHPFPdAm-ACtQ5loIAN1OxcTbmZKq=w600",
+  "cover": "/img/htxb/cam-nang-tu-hoc-tu-lanh-dao-ban-than.webp",
   "sample": "https://drive.google.com/file/d/1XO962Pp-pDjPegi_XsBpWPWX_U7ccTMK/view",
   "desc": [
    "Cẩm nang tự học – Tự lãnh đạo bản thân là một cuốn handbook phát triển cá nhân được xây dựng như một hệ thống thực hành giúp mỗi người học cách dẫn dắt chính mình một cách có ý thức. Cuốn sách không chỉ cung cấp kiến thức mà còn đưa ra các công cụ, câu hỏi phản tư và bài tập thực hành để người đọc từng bước rèn luyện năng lực tự nhận thức, tự quản trị và tự kỷ luật trong đời sống hằng ngày.",
@@ -593,7 +618,8 @@ export const htxb = [
    "Hành trình làm chủ chính mình để kiến tạo một cuộc đời có ý nghĩa"
   ],
   "quotes": [],
-  "reviews": []
+  "reviews": [],
+  "topic": "P"
  },
  {
   "slug": "chill-cung-logistics",
@@ -609,7 +635,7 @@ export const htxb = [
   "isbn": "978-632-612-955-7",
   "month": 2,
   "year": 2026,
-  "cover": "https://lh3.googleusercontent.com/d/1Q7aPPoE7rIpI9vauTUfdk3DMm5GyKaYt=w600",
+  "cover": "/img/htxb/chill-cung-logistics.webp",
   "sample": "https://drive.google.com/file/d/1eJ2mM5A9MYWmHUP84Pjj8cwn93LE7MzC/view",
   "desc": [
    "Chill cùng Logistics! là cuốn sách nhập môn – thực hành về Logistics và xuất nhập khẩu, với giọng kể gần gũi, đời thường, bám sát thực tế nghề. Thay vì diễn giải và phân tích những thuật ngữ khô khan, lý thuyết phức tạp, cuốn sách dẫn dắt người đọc qua những câu chuyện rất thật: từ cảng biển, kho bãi, container, đến những tình huống “toát mồ hôi” như hàng rớt tàu, kẹt cảng, sai chứng từ. Logistics được tái hiện như một ngành thầm lặng nhưng giữ vai trò xương sống của nền kinh tế và chuỗi cung ứng toàn cầu.",
@@ -637,7 +663,8 @@ export const htxb = [
    "Một lô giày thể thao nhập từ Việt Nam vào Pháp bị hải quan Pháp nghi ngờ là hàng giả, bị giữ lại để kiểm tra.",
    "Khó khăn: hàng bị giữ, khách lo lắng về uy tín, thời gian nhận và chi phí phát sinh."
   ],
-  "reviews": []
+  "reviews": [],
+  "topic": "K"
  },
  {
   "slug": "quan-tri-doanh-nghiep-gia-dinh",
@@ -653,7 +680,7 @@ export const htxb = [
   "isbn": "978-632-630-290-5",
   "month": 2,
   "year": 2026,
-  "cover": "https://lh3.googleusercontent.com/d/1ZJhm2DVmSEGupDbcONTlD9q7x74l6TW1=w600",
+  "cover": "/img/htxb/quan-tri-doanh-nghiep-gia-dinh.webp",
   "sample": "https://drive.google.com/file/d/1Tl2KEw-TQbXKSnhmsjIoNJvFbxiU-hIH/view",
   "desc": [
    "Quản trị doanh nghiệp gia đình là một công trình nghiên cứu và hướng dẫn chuyên sâu về cách thức vận hành, duy trì và phát triển bền vững các tổ chức kinh tế thuộc sở hữu gia đình. Tác phẩm đi sâu vào việc giải quyết bài toán cân bằng giữa các yếu tố tình cảm gia đình và tính chuyên nghiệp trong quản trị kinh doanh, nhằm mục tiêu giúp doanh nghiệp không chỉ tồn tại mà còn trường tồn qua nhiều thế hệ. Nội dung sách bao quát từ việc thiết lập các cấu trúc quản trị cốt lõi như Hội đồng gia đình và Hội đồng quản trị, đến các chiến lược chuyển giao quyền lực, quản lý xung đột và quy trình chuyên nghiệp hóa bộ máy vận hành. Bằng cách kết hợp giữa tư duy quản trị hiện đại và những bài học thực tiễn từ kinh nghiệm làm việc tại các tập đoàn tài chính lớn trên thế giới, tác giả đã cung cấp một lộ trình rõ ràng để các gia tộc kinh doanh biến mối quan hệ huyết thống thành thế mạnh cạnh tranh, thay vì là rào cản cho sự phát triển. Cuối cùng, bản thảo khẳng định rằng chìa khóa của sự thịnh vượng nằm ở khả năng kiến tạo một hệ thống quản trị minh bạch, nơi các giá trị truyền thống được gìn giữ song hành cùng tinh thần đổi mới sáng tạo."
@@ -686,7 +713,8 @@ export const htxb = [
    "Tiến sĩ D. Tran",
    "Giáo sư Quản trị và Nghiên cứu Doanh nghiệp Gia đình",
    "“Tăng trưởng tốt không đồng nghĩa với bền vững lâu dài. Cuốn sách này giúp tôi nhìn lại câu hỏi cốt lõi: ‘Quyền lực gia đình đã được chuyển hóa thành hệ thống quản trị hay chưa?’ và ‘Thế hệ kế tiếp đã thực sự được chuẩn bị đến đâu?’ Điểm khác biệt đáng giá của cuốn sách là tình huống mô phỏng doanh nghiệp Hải Minh được triển khai xuyên suốt các chương, giúp người đọc thấy rõ một doanh nghiệp gia đình ở từng giai đoạn sẽ đối diện với vấn đề gì và cách họ tiếp cận, điều chỉnh và ra quyết định. Cuốn sách không đưa ra công thức sẵn có, mà giúp người sáng lập hiểu rằng bảo tồn thịnh vượng không chỉ là giữ tài sản, mà là giữ được di sản và khả năng lựa chọn cho tương lai của gia nghiệp.”"
-  ]
+  ],
+  "topic": "K"
  },
  {
   "slug": "chien-luoc-nguon-nhan-luc",
@@ -702,7 +730,7 @@ export const htxb = [
   "isbn": "978-632-630-355-1",
   "month": 2,
   "year": 2026,
-  "cover": "https://lh3.googleusercontent.com/d/14qUO8JLJvpxlt81Dmn2zcDrOguNn-_6V=w600",
+  "cover": "/img/htxb/chien-luoc-nguon-nhan-luc.webp",
   "sample": "https://drive.google.com/file/d/1hDVQtUsLpQR2g3dRu5ImYNOuTxmh1ieP/view",
   "desc": [
    "Cuốn sách tập trung vào chiến lược quản trị nguồn nhân lực (SHRM) – cách thức doanh nghiệp đạt được mục tiêu kinh doanh thông qua con người bằng hệ thống chính sách, quy trình và hoạt động nhân sự được thiết kế đồng bộ.",
@@ -741,7 +769,8 @@ export const htxb = [
    "Cốt lõi của cuốn sách: Chuyển đổi vai trò HR từ hỗ trợ → đối tác chiến lược → người kiến tạo giá trị."
   ],
   "quotes": [],
-  "reviews": []
+  "reviews": [],
+  "topic": "K"
  },
  {
   "slug": "giao-duc-khai-phong",
@@ -757,7 +786,7 @@ export const htxb = [
   "isbn": "978-632-630-390-2",
   "month": 3,
   "year": 2026,
-  "cover": "https://lh3.googleusercontent.com/d/1ttUH8h3bRdBoToQGuvrUcKAmRihbiU7q=w600",
+  "cover": "/img/htxb/giao-duc-khai-phong.webp",
   "sample": "https://drive.google.com/file/d/1EflCqeKfoCMtpdb6FbAwMaWgDYjhahLa/view",
   "desc": [
    "Giáo dục khai phóng không phải là một phương pháp mới, càng không phải một khẩu hiệu mang tính hình thức. Đó là một cách nhìn lại giáo dục từ gốc rễ: giáo dục để con người lớn lên, không chỉ để đạt được kết quả.",
@@ -796,7 +825,8 @@ export const htxb = [
    "NGƯT Trần Đức Huyên",
    "Hiệu trưởng Trường Tiểu học, THCS và THPT Hoàng Việt, Chủ biên bộ sách giáo khoa Toán",
    "“Chân trời sáng tạo”"
-  ]
+  ],
+  "topic": "G"
  },
  {
   "slug": "me-thuc-chien",
@@ -812,7 +842,7 @@ export const htxb = [
   "isbn": "978-632-02-0701-5",
   "month": 3,
   "year": 2026,
-  "cover": "https://lh3.googleusercontent.com/d/1PnI-eRojl2JTLHuppmwnZhmxsv6Ymohx=w600",
+  "cover": "/img/htxb/me-thuc-chien.webp",
   "sample": "https://drive.google.com/file/d/1rRDsLbXE7t6tMJE3cwwrPy_wmJ5D8Y_N/view",
   "desc": [
    "Mẹ thực chiến: Giải mã bệnh lý hô hấp là cuốn sách phổ biến kiến thức y khoa dành cho cha mẹ và người chăm sóc trẻ, tập trung vào các bệnh lý hô hấp thường gặp ở trẻ em, cách nhận diện triệu chứng, nguyên nhân, hướng chăm sóc, phòng ngừa và xử trí trong từng tình huống thực tế. Từ chương mở đầu về hệ hô hấp của trẻ và các dấu hiệu bệnh hô hấp, sách đi sâu vào những vấn đề cha mẹ thường gặp như sốt và co giật do sốt, viêm mũi họng cấp, viêm mũi dị ứng, viêm VA, viêm amidan, viêm tai giữa, viêm thanh quản, viêm tiểu phế quản, viêm phế quản, viêm phổi, hen phế quản, ho, cúm, sử dụng điều hòa đúng cách, chăm sóc và phòng ngừa bệnh hô hấp, dùng kháng sinh đúng liệu trình, các tình huống cấp cứu và cả những lầm tưởng phổ biến trong quá trình nuôi con.",
@@ -845,7 +875,8 @@ export const htxb = [
    "Bình tĩnh xử trí tại nhà: Thực hành những phương pháp khoa học và an toàn, giúp con dễ chịu và hồi phục tự nhiên.",
    "Nhận biết “tín hiệu đỏ”: Phân biệt rõ ràng đâu là dấu hiệu nguy hiểm cần can thiệp y tế ngay, đâu là tình trạng có thể theo dõi thêm."
   ],
-  "reviews": []
+  "reviews": [],
+  "topic": "S"
  },
  {
   "slug": "nhung-lat-cat-mong-cua-giao-duc-khai-phong",
@@ -861,7 +892,7 @@ export const htxb = [
   "isbn": "978-632-630-403-9",
   "month": 3,
   "year": 2026,
-  "cover": "https://lh3.googleusercontent.com/d/1HDSVOJtSZvv4em3LLKQbwrfo9akdLzFm=w600",
+  "cover": "/img/htxb/nhung-lat-cat-mong-cua-giao-duc-khai-phong.webp",
   "sample": "https://drive.google.com/file/d/1ZoiAMN0w6uzNxKY5PBWsLAr_aMytl7st/view",
   "desc": [
    "Những lát cắt của giáo dục khai phóng là một tập hợp các suy ngẫm, quan sát và chiêm nghiệm về giáo dục, được triển khai dưới dạng những mảnh ghép ngắn – mỗi “lát cắt” là một góc nhìn, một câu hỏi hoặc một trải nghiệm cụ thể trong hành trình dạy và học.",
@@ -891,7 +922,8 @@ export const htxb = [
   "reviews": [
    "“Cuốn sách chọn một con đường khiêm tốn nhưng sâu sắc: nhìn giáo dục qua những lát cắt mỏng, những khoảnh khắc nhỏ, rất thật, nơi con người học, vấp ngã và lớn lên từ bên trong đời sống.”",
    "TS. Đặng Ngọc Toàn"
-  ]
+  ],
+  "topic": "G"
  },
  {
   "slug": "tiem-ca-phe-cam-xuc",
@@ -907,7 +939,7 @@ export const htxb = [
   "isbn": "978-632-02-0844-9",
   "month": 3,
   "year": 2026,
-  "cover": "https://lh3.googleusercontent.com/d/1WG_kwHRPWXB5XcHrDLE66_mL5USUFy2a=w600",
+  "cover": "/img/htxb/tiem-ca-phe-cam-xuc.webp",
   "sample": "https://drive.google.com/file/d/1fCLcGHIPhnWYmS6H17OphLoJWaMkRq6e/view",
   "desc": [
    "Tiệm cà phê cảm xúc là tập tản văn đưa người đọc bước vào một không gian giàu tính ẩn dụ, nơi mỗi phần sách được ví như một “món” trong tiệm cà phê: trà cho trải nghiệm sống, bánh ngọt cho chữa lành, sô cô la cho tình yêu và cà phê cho ký ức. Từ cấu trúc đó, cuốn sách mở ra nhiều lát cắt quen thuộc của đời sống như trưởng thành, lựa chọn, tổn thương, cô đơn, yêu thương, mất mát và hành trình học cách thấu hiểu chính mình.",
@@ -934,7 +966,8 @@ export const htxb = [
    "Cảm ơn những tách trà đã lưu giữ một thời thanh xuân tươi đẹp, để khi nhìn lại, ta có thể mỉm cười vì mình đã từng có một khoảng thời gian đáng nhớ đến vậy.”",
    "“Chúng ta không thể kỳ vọng mọi quân cờ trên bàn cờ cuộc đời đều đi đúng nước mình mong muốn. Sẽ luôn có những được và mất, những nụ cười đan xen cùng những giọt nước mắt. Thay vì mải mê kiếm tìm một đáp án “đúng” duy nhất, hãy kiên trì bước đi để nhận ra rằng: Chỉ khi bản thân thực sự cảm thấy an yên từ bên trong, ta mới có đủ sức mạnh để lan tỏa tình thương đến những người mình trân quý. Lựa chọn không nằm ở việc đi con đường nào dễ nhất, mà là chọn con đường dù có gian truân, trái tim ta vẫn biết đó là nơi mình thuộc về.\""
   ],
-  "reviews": []
+  "reviews": [],
+  "topic": "T"
  },
  {
   "slug": "168-chien-luoc-dot-pha-doanh-so-va-loi-nhuan",
@@ -950,7 +983,7 @@ export const htxb = [
   "isbn": "978-632-630-472-5",
   "month": 4,
   "year": 2026,
-  "cover": "https://lh3.googleusercontent.com/d/1NaoEDg_3vrGaURx-bL7YpAa-IxKUWmor=w600",
+  "cover": "/img/htxb/168-chien-luoc-dot-pha-doanh-so-va-loi-nhuan.webp",
   "sample": "https://drive.google.com/file/d/1eXCeYSz6UenqxHIdR_rKOLqUK1KdCTc2/view",
   "desc": [
    "168 Chiến lược đột phá doanh số và lợi nhuận là cuốn sách kinh doanh thực chiến dành cho chủ doanh nghiệp, chủ shop, người làm marketing và bán hàng muốn tăng trưởng doanh thu một cách bài bản và bền vững.",
@@ -1003,7 +1036,8 @@ export const htxb = [
    "Đỗ Thị Hà Vân - Chủ cửa hàng Hoa quả sạch Fancy Lào Cai.",
    "Cửa hàng: Hoa quả sạch Fancy Lào Cai.",
    "168 chiến lược đột phá doanh số và lợi nhuận là cuốn sách thực chiến, giàu tính ứng dụng, phù hợp với các chủ doanh nghiệp vừa và nhỏ đang tìm kiếm những hướng đi cụ thể để nâng cao hiệu quả kinh doanh. Giá trị nổi bật của cuốn sách nằm ở chỗ không chỉ tập trung vào tăng doanh số, mà còn nhấn mạnh đúng yếu tố cốt lõi của tăng trưởng bền vững: lợi nhuận."
-  ]
+  ],
+  "topic": "M"
  },
  {
   "slug": "ban-de-nhu-choi",
@@ -1019,7 +1053,7 @@ export const htxb = [
   "isbn": "978-632-02-0810-4",
   "month": 4,
   "year": 2026,
-  "cover": "https://lh3.googleusercontent.com/d/1Qg31aK1jgiPGBc0e6BjR3LNWuF15S616=w600",
+  "cover": "/img/htxb/ban-de-nhu-choi.webp",
   "sample": "https://drive.google.com/file/d/1UUi3qj2FpGk0Cz8RofD1cEYi2_gQfucu/view",
   "desc": [
    "Bán dễ như chơi không phải là một cuốn sách lý thuyết suông, mà là tập hợp những câu chuyện, bài học thực tế từ hơn 20 năm kinh nghiệm kinh doanh và các chuyến đi xuyên Việt, đi nước ngoài của tác giả. Cuốn sách hướng tới việc thay đổi góc nhìn về nghề bán hàng nhằm giúp công việc này trở nên nhẹ nhàng, hấp dẫn và tự nhiên như hơi thở (đạt đến cảnh giới \"bán như không bán\").  Nội dung cốt lõi của phần mở đầu và Phần 1 tập trung vào việc định hình lại tư duy đúng đắn cho người bán hàng, bao gồm:",
@@ -1060,7 +1094,8 @@ export const htxb = [
    "Luật sư Nguyễn Thị Hướng",
    "Founder Công ty TNHH Luật Nguyễn Hướng và cộng sự",
    "Bán dễ như chơi của người anh Phi Hồng Huy là cuốn sách khiến tôi phải nói “Wow!”, vì viết đúng những gì người làm sales thật sự đã và đang trải qua. Với hơn 17 năm làm sales và kinh doanh, tôi có thể cảm nhận rõ từng trang sách đều đến từ va chạm thật, không lý thuyết hóa. Đọc sách giống như đang nghe một người đi trước kể lại nghề của mình: thẳng thắn, rõ ràng và dễ nhớ. Các công thức, chiến lược và ví dụ được dẫn dắt tự nhiên, khiến nhiều lúc có cảm giác chính mình đang ở trong những câu chuyện đó. Đây là một cuốn sách đáng có cho những ai đang trăn trở trong việc xây dựng chiến lược kinh doanh và bán hàng cho doanh nghiệp của mình."
-  ]
+  ],
+  "topic": "M"
  },
  {
   "slug": "bac-thay-dam-phan",
@@ -1076,14 +1111,15 @@ export const htxb = [
   "isbn": "",
   "month": 4,
   "year": 2026,
-  "cover": "https://lh3.googleusercontent.com/d/1fuEiwzgNHQWV0eTbfrPVF3H8c308j6lA=w600",
+  "cover": "/img/htxb/bac-thay-dam-phan.webp",
   "sample": "https://drive.google.com/file/d/1otVCk16w9ODIEC5gXrF2BGiwI2pahI89/view",
   "desc": [],
   "readers": [],
   "bio": [],
   "highlights": [],
   "quotes": [],
-  "reviews": []
+  "reviews": [],
+  "topic": "M"
  },
  {
   "slug": "bien-quan-he-thanh-tien",
@@ -1099,7 +1135,7 @@ export const htxb = [
   "isbn": "978-632-630-471-8",
   "month": 4,
   "year": 2026,
-  "cover": "https://lh3.googleusercontent.com/d/1a7oixuaIw9FIceACbr8CVKVbTCy8sXYO=w600",
+  "cover": "/img/htxb/bien-quan-he-thanh-tien.webp",
   "sample": "https://drive.google.com/file/d/1-Cm9ABmNTy-l0gkZU6vK3SwKZjT2zVm_/view",
   "desc": [
    "Biến quan hệ thành tiền là một bản hướng dẫn thực chiến về cách khai thác sức mạnh của các mối quan hệ xã hội để tạo ra doanh thu mà không cần phụ thuộc quá nhiều vào chi phí quảng cáo đắt đỏ. Tác giả tập trung vào chiến lược marketing truyền miệng và tận dụng sự lan tỏa tự nhiên trên mạng xã hội thông qua các hoạt động đơn giản nhưng tinh tế như chụp ảnh check-in và tặng quà tri ân.",
@@ -1133,7 +1169,8 @@ export const htxb = [
    "Nếu bạn vừa mới bước chân vào kinh doanh hoặc đang loay hoay không biết làm thế nào để phát triển doanh nghiệp của mình, thì đây chính là một chiến lược marketing vô cùng dễ hiểu, dễ áp dụng, không tốn kém nguồn lực.”",
    "Lương Thị Ninh",
    "Giám đốc Công ty TNHH Ninovital"
-  ]
+  ],
+  "topic": "M"
  },
  {
   "slug": "phuong-thuc-toyota",
@@ -1149,7 +1186,7 @@ export const htxb = [
   "isbn": "978-632-630-524-1",
   "month": 4,
   "year": 2026,
-  "cover": "https://lh3.googleusercontent.com/d/1N0kMN31WA93cPcl6Yd_6SkE3z_UYkxfw=w600",
+  "cover": "/img/htxb/phuong-thuc-toyota.webp",
   "sample": "https://drive.google.com/file/d/1Euo5IPi5wVRPSq30gd6nmSPQb8IDH_Kj/view",
   "desc": [
    "Phương thức Toyota là cuốn sách lý giải vì sao Toyota không chỉ thành công như một nhà sản xuất hàng đầu thế giới, mà còn trở thành hình mẫu về quản trị, vận hành và cải tiến liên tục. Điểm nổi bật của cuốn sách nằm ở chỗ Jeffrey K. Liker không xem Lean đơn thuần là tập hợp công cụ cắt giảm lãng phí, mà đặt nó trong một hệ thống quản trị hoàn chỉnh gồm 14 nguyên tắc, xoay quanh bốn trụ cột: triết lý dài hạn, quy trình, con người và giải quyết vấn đề. Từ đó, cuốn sách giúp người đọc hiểu rằng năng lực cạnh tranh bền vững không đến từ vài sáng kiến rời rạc, mà được xây dựng từ tư duy hệ thống, kỷ luật vận hành và văn hóa học hỏi mỗi ngày.",
@@ -1181,7 +1218,8 @@ export const htxb = [
    "Tiến sĩ JAMES KUFFNER,",
    "Giám đốc Điều hành Viện Nghiên cứu Toyota – Phát triển Nâng cao và Giám đốc Toyota",
    "Một bản cập nhật bổ sung giá trị bằng cách cung cấp thêm hướng dẫn cho việc triển khai thành công hệ thống quản trị xuất sắc của doanh nghiệp. Tài liệu bổ sung về các đặc điểm triển khai Lean, phát triển thói quen, cấu trúc nhóm làm việc và phát triển lãnh đạo, Lean trong thời đại số, và lập sơ đồ dòng chảy giá trị cung cấp cái nhìn hữu ích cho tất cả các công ty trong thế giới số luôn thay đổi và khó lường."
-  ]
+  ],
+  "topic": "K"
  },
  {
   "slug": "theo-dau-mat-troi",
@@ -1197,7 +1235,7 @@ export const htxb = [
   "isbn": "978-632-02-0811-1",
   "month": 4,
   "year": 2026,
-  "cover": "https://lh3.googleusercontent.com/d/1svpV1b4_d8WXgMVVaYtfFFa8nBnVkBfr=w600",
+  "cover": "/img/htxb/theo-dau-mat-troi.webp",
   "sample": "https://drive.google.com/file/d/1xwi4vjY57YdGt2iYlRWteAoaxJlOmbuu/view",
   "desc": [
    "Theo dấu Mặt Trời không phải là một cuốn sách “truyền động lực để rồi quên”, mà là hành trình đánh thức ngọn lửa bên trong mỗi người bằng tư duy đúng, kỷ luật bền bỉ và hành động thực tế.",
@@ -1222,7 +1260,8 @@ export const htxb = [
    "“Muốn rèn luyện sự tích cực, bạn phải chủ động kết nối với những mối quan hệ tích cực và rời xa những mối quan hệ độc hại. Những người hay than vãn, hay đổ lỗi, hay lo sợ; nếu cần thiết, hãy bỏ theo dõi họ trên mạng xã hội hay hạn chế tiếp xúc, trò chuyện với họ. Đó không phải sự ghét bỏ hay phán xét, mà bạn cần bảo vệ năng lượng của chính mình.",
    "Hãy quan sát những người mà bạn cảm thấy họ tích cực. Họ làm gì, bạn làm cùng họ việc đó. Họ hỗ trợ ai, bạn hỗ trợ cùng. Dần dần, năng lượng tích cực sẽ truyền vào bạn một cách tự nhiên.”"
   ],
-  "reviews": []
+  "reviews": [],
+  "topic": "P"
  },
  {
   "slug": "toi-la-nhung-gi-minh-nghi",
@@ -1238,7 +1277,7 @@ export const htxb = [
   "isbn": "978-632-02-0891-3",
   "month": 4,
   "year": 2026,
-  "cover": "https://lh3.googleusercontent.com/d/13x_GrPIR4E6M1SSnpOb5jzC_QiJO_BPR=w600",
+  "cover": "/img/htxb/toi-la-nhung-gi-minh-nghi.webp",
   "sample": "https://drive.google.com/file/d/1Xd-bdAcuXPD3Ti74--jKTRe_7rpvfTrZ/view",
   "desc": [
    "Tôi là những gì mình nghĩ được xem là hành trình tiếp nối những chiêm nghiệm từ cuốn sách đầu tay Tôi là sản phẩm của chính mình của tác giả Dư Hoài Bảo. Nội dung tác phẩm tập trung vào hành trình kết nối năng lượng và thức tỉnh tâm linh, nơi tác giả chia sẻ những trải nghiệm cá nhân về việc vận hành các quy luật vũ trụ như Luật hấp dẫn, Luật nhân quả và chuỗi số 3-6-9 trong đời sống thường nhật. Cuốn sách không mang tính chất thuyết phục hay áp đặt lý thuyết, mà thay vào đó, nó mở ra một không gian để độc giả tự quan sát, lắng nghe và kết nối lại với bản thể bên trong mình. Thông qua việc lồng ghép các góc nhìn về Phật pháp dưới lăng kính năng lượng, tác giả đưa người đọc đi tìm sự thấu hiểu về vai trò của sự sống và cách thức duy trì tần số rung động tích cực giữa đời sống vật chất. Bản thảo đóng vai trò như một điểm neo năng lượng từ Linh thức, giúp độc giả thực hành việc quay về bên trong để tìm kiếm sự tỉnh thức và nhịp chảy phù hợp với bản thân thay vì chạy theo những khuôn mẫu tri thức có sẵn."
@@ -1263,7 +1302,8 @@ export const htxb = [
    "Cuốn sách sử dụng cách diễn đạt mang tính cá nhân, chú trọng vào việc tạo ra không gian để độc giả tự trải nghiệm nhịp chảy phù hợp với bản thân thay vì chứng minh hay thuyết phục lý thuyết."
   ],
   "quotes": [],
-  "reviews": []
+  "reviews": [],
+  "topic": "P"
  },
  {
   "slug": "tu-viet-nam-den-90-nam",
@@ -1279,7 +1319,7 @@ export const htxb = [
   "isbn": "978-632-02-0822-7",
   "month": 4,
   "year": 2026,
-  "cover": "https://lh3.googleusercontent.com/d/1AgG43UIx-_Qhvgheo9-K-IpYL044Al6_=w600",
+  "cover": "/img/htxb/tu-viet-nam-den-90-nam.webp",
   "sample": "https://drive.google.com/file/d/14TnOHFgxoovlsoRW331TtBzsbRJ6Z55I/view",
   "desc": [
    "Từ Việt Nam đến 90o Nam là một tập ký sự hành trình đầy cảm hứng, ghi lại chi tiết chuyến thám hiểm chinh phục điểm cực Nam của Trái Đất. Tác phẩm không chỉ đơn thuần thuật lại những cột mốc địa lý từ Việt Nam, băng qua các lục địa để đến Punta Arenas (Chile) và cuối cùng là lục địa trắng Nam Cực, mà còn là một cuộc hành trình nội tâm sâu sắc. Thông qua những trang nhật ký sống động, tác giả chia sẻ về quá trình chuẩn bị nghiêm túc, những bài huấn luyện khắc nghiệt và cảm giác đối diện với sự cô độc giữa thiên nhiên kỳ vĩ. Điểm nhấn đặc biệt của cuốn sách nằm ở triết lý “Đi là học, Đi là yêu, Đi là trở về”, nơi tác giả nhận ra rằng đỉnh cao thực sự không nằm ở tọa độ 90o Nam, mà là sự thấu hiểu chính bản thân mình và trân trọng những giá trị gia đình, nguồn cội. Cuốn sách cũng lan tỏa thông điệp về một thế giới không biên giới, sự bình đẳng giữa các dân tộc và tinh thần nhân văn cao cả thông qua các hoạt động thiện nguyện gắn liền với chuyến đi."
@@ -1309,7 +1349,8 @@ export const htxb = [
    "Nguyễn Cảnh Bình, Chủ tịch Alpha Books",
    "“Tôi tin rằng Từ Việt Nam đến 90o Nam sẽ mang đến cho bạn đọc không chỉ những thông tin giá trị về Nam Cực mà còn là động lực để mỗi người tìm cho mình một hành trình khám phá riêng – dù là hướng ra thế giới rộng lớn hay đi sâu vào chính nội tâm mình.”",
    "TS. Nguyễn Trùng Khánh, Cục trưởng Cục Du lịch Quốc gia Việt Nam"
-  ]
+  ],
+  "topic": "D"
  },
  {
   "slug": "lam-sep-hay-lam-het",
@@ -1325,7 +1366,7 @@ export const htxb = [
   "isbn": "978-632-630-473-2",
   "month": 4,
   "year": 2026,
-  "cover": "https://lh3.googleusercontent.com/d/1jzo7ebkgJWYAEBuT6HlgpGkTZOXQYRRF=w600",
+  "cover": "/img/htxb/lam-sep-hay-lam-het.webp",
   "sample": "https://drive.google.com/file/d/1IojIo7bQOeC0P0B2JXe0B7ZgrjxDFx1M/view",
   "desc": [
    "Làm sếp hay làm hết! tập trung giải quyết bài toán kinh điển trong quản trị: Làm thế nào để chuyển đổi từ một người \"làm tất ăn cả\" (ôm đồm mọi việc từ lớn đến nhỏ) thành một người lãnh đạo đúng nghĩa – biết điều phối, ủy quyền và xây dựng hệ thống.",
@@ -1357,7 +1398,8 @@ export const htxb = [
    "Sau khi đọc cuốn sách này và áp dụng vào thực tế doanh nghiệp của mình, tôi đã sắp xếp lại hệ thống công việc, từ đó, phân chia trách nhiệm cho từng người, từng bộ phận rõ ràng, khuyến khích nâng cao tinh thần nhân viên làm việc tốt hơn. Nhờ vậy, tôi quản lý công việc đơn giản, hiệu quả và có nhiều thời gian cho bản thân và gia đình hơn.",
    "Cuốn sách này được viết bằng ngôn từ đời thường, dễ hiểu, dễ áp dụng vào thực tế, phù hợp với những ai làm kinh doanh nhưng chưa từng được đào tạo bài bản.",
    "Hồ Văn Quý – Đại diện chuyên môn Trang sức Hadosa"
-  ]
+  ],
+  "topic": "K"
  },
  {
   "slug": "duoc-ngu-hanh",
@@ -1373,7 +1415,7 @@ export const htxb = [
   "isbn": "978-632-02-1084-8",
   "month": 5,
   "year": 2026,
-  "cover": "https://lh3.googleusercontent.com/d/13O3YRu49BTN55fo0DYZtSHpww1QCbnw-=w600",
+  "cover": "/img/htxb/duoc-ngu-hanh.webp",
   "sample": "https://drive.google.com/file/d/1-Yuzp1nF1bWOvNX4Xzje7MXKVx--RDca/view",
   "desc": [
    "Dược ngũ hành là cuốn sách nghiên cứu về dược liệu dưới góc nhìn của y học cổ truyền, tập trung giải thích mối liên hệ giữa tính vị, quy kinh, dược lực, sự vận hành khí cơ và đặc tính ngũ hành của từng vị thuốc. Cuốn sách không chỉ giới thiệu công dụng của dược liệu mà còn đi sâu vào cách lý giải vì sao một vị thuốc có thể tác động đến một tạng phủ, một chứng bệnh hoặc một trạng thái mất cân bằng trong cơ thể.",
@@ -1409,7 +1451,8 @@ export const htxb = [
    "3. “Các vị thuốc cần được nhìn nhận trong sự cân bằng giữa tính chất của thuốc và trạng thái của người sử dụng.”",
    "4. “Hiểu thuốc không chỉ là biết thuốc chữa bệnh gì, mà còn phải hiểu thuốc đi vào đâu, vận hành thế nào và phối hợp ra sao.”"
   ],
-  "reviews": []
+  "reviews": [],
+  "topic": "S"
  },
  {
   "slug": "giau-cham-trong-mot-the-gioi-qua-nhanh",
@@ -1425,7 +1468,7 @@ export const htxb = [
   "isbn": "978-632-02-1065-7",
   "month": 5,
   "year": 2026,
-  "cover": "https://lh3.googleusercontent.com/d/1gPblPAQJKfCH0luXkBPMmcw-cyx1pM7f=w600",
+  "cover": "/img/htxb/giau-cham-trong-mot-the-gioi-qua-nhanh.webp",
   "sample": "https://drive.google.com/file/d/1podt3xJjx3E3K55m-ycNpf6JgRkDUTkj/view",
   "desc": [
    "Trong thời đại mà thành công được đo bằng tốc độ, Giàu chậm trong một thế giới quá nhanh đặt ra một câu hỏi ngược dòng: liệu nhanh hơn có thực sự tốt hơn?",
@@ -1464,7 +1507,8 @@ export const htxb = [
    "“Giàu thật sự không phải là có nhiều tiền nhất, mà là có đủ bình yên để ngủ ngon dù tài khoản biến động.”",
    "“Tiền không thay đổi bản chất con người, nhưng nó làm bản chất ấy trở nên rõ ràng hơn.”"
   ],
-  "reviews": []
+  "reviews": [],
+  "topic": "F"
  },
  {
   "slug": "hanh-trinh-phat-trien-ban-than-co-chu-dich",
@@ -1480,7 +1524,7 @@ export const htxb = [
   "isbn": "978-632-630-539-5",
   "month": 5,
   "year": 2026,
-  "cover": "https://lh3.googleusercontent.com/d/1hWIwcdjxJwfjY5aX164ndMbLNTjkNtzO=w600",
+  "cover": "/img/htxb/hanh-trinh-phat-trien-ban-than-co-chu-dich.webp",
   "sample": "https://drive.google.com/file/d/1tgg0DuYrWQEDCWDx0FU6PdwJ3HgNhAGp/view",
   "desc": [
    "Hành trình phát triển bản thân có chủ đích là một lộ trình thực hành toàn diện trong 21 ngày, được thiết kế để giúp độc giả quay trở lại với bản thể, thay đổi tư duy, thiết lập kỷ luật và giành lại quyền kiểm soát cuộc đời. Bản thảo được chia thành 6 giai đoạn logic, dẫn dắt người đọc đi từ việc thức tỉnh, nhận diện giá trị bản thân, chữa lành những tổn thương nội tâm, cho đến việc xây dựng nền tảng thực tế (sức khỏe, tài chính) và rèn luyện trí tuệ, lối sống có kỷ luật tự nhiên. Thông điệp xuyên suốt là sự chuyển hóa bền vững không đến từ những nỗ lực bứt phá tức thời, mà đến từ việc sống có chủ đích, nhất quán trong từng suy nghĩ, ngôn từ và hành động nhỏ mỗi ngày."
@@ -1496,7 +1540,8 @@ export const htxb = [
    "Tác giả không tập trung vào lý thuyết suông mà cung cấp một hệ thống bài tập cụ thể, thực tế cho từng ngày (như danh sách “tính cách bị hiểu lầm”, bản đồ bản sắc, nghi thức buổi sáng – buổi tối), biến cuốn sách thành một công cụ thực hành chứ không chỉ là tài liệu tham khảo.",
    "Mỗi giai đoạn và mỗi ngày được thiết kế như một hệ thống tích lũy (nhận diện, chữa lành, hiện diện, xây nền, kỷ luật, trí tuệ), giúp độc giả không bỏ qua nền tảng mà xây dựng phiên bản mạnh mẽ hơn qua từng bước nhỏ.",
    "Khác với nhiều cuốn sách phát triển bản thân nhấn mạnh vào thành tích, tác giả đề cao việc quay về bên trong, tôn trọng nhịp sống tự nhiên của cơ thể và chữa lành những tổn thương tiềm thức trước khi xây dựng các mục tiêu thực tế."
-  ]
+  ],
+  "topic": "P"
  },
  {
   "slug": "ke-di",
@@ -1512,7 +1557,7 @@ export const htxb = [
   "isbn": "978-632-00-5507-4",
   "month": 5,
   "year": 2026,
-  "cover": "https://lh3.googleusercontent.com/d/1TNpNXcXs-iK3QhlPDuPm0-_AMHXpCFf2=w600",
+  "cover": "/img/htxb/ke-di.webp",
   "sample": "https://drive.google.com/file/d/1sV-5DnzMKgdRYDdkTCqicAXaXdCzHHOh/view",
   "desc": [
    "Kệ đi! là một cuốn sách phát triển bản thân dễ đọc, thẳng thắn và giàu tính thực tế, dành cho những người đang mệt mỏi vì cố gắng quá nhiều nhưng chưa chắc đã cố gắng đúng chỗ. Cuốn sách xoay quanh một câu hỏi trung tâm: Bạn đang khổ vì điều gì, và điều đó có thật sự đáng không?",
@@ -1543,7 +1588,8 @@ export const htxb = [
    "Thế nên, đừng mong một cuộc đời không có khổ đau. Hãy mong một cuộc đời có những thứ đáng để mà khổ. Thái tử Siddhartha phải mất hàng chục năm – đi qua cả cực sướng lẫn cực khổ – mới nhận ra một điều: Không phải sướng hay khổ quyết định hạnh phúc mà là bạn chọn khổ vì cái gì. Nghe kỹ nhé: Bạn không được chọn “có khổ hay không”, bạn chỉ chọn được “khổ vì cái gì”.",
    "Bởi vì đằng nào cũng khổ, chi bằng khổ cho đáng."
   ],
-  "reviews": []
+  "reviews": [],
+  "topic": "T"
  },
  {
   "slug": "kien-tao-doanh-nghiep-gia-dinh-tram-nam",
@@ -1559,7 +1605,7 @@ export const htxb = [
   "isbn": "978-632-630-610-1",
   "month": 5,
   "year": 2026,
-  "cover": "https://lh3.googleusercontent.com/d/19LuID8qhNzXwzpXn10Pz96PHXWlNTnkF=w600",
+  "cover": "/img/htxb/kien-tao-doanh-nghiep-gia-dinh-tram-nam.webp",
   "sample": "https://drive.google.com/file/d/11xcCR-fi90bB1UXIM57OElY2BGgHJ7gA/view",
   "desc": [
    "Kiến tạo doanh nghiệp gia đình trăm năm tập trung khai thác những giá trị cốt lõi làm nên sự trường tồn của các doanh nghiệp gia đình tại Nhật Bản. Nội dung chính của tác phẩm đi sâu vào việc phân tích các triết lý quản trị mang tính bền vững, cách thức xây dựng cấu trúc sở hữu chặt chẽ và văn hóa gia đình làm nền tảng cho sự phát triển lâu dài qua nhiều thế hệ. Thay vì chỉ chú trọng vào các kỹ năng điều hành thương mại thuần túy, cuốn sách nhấn mạnh vào tư duy truyền thừa có tính toán, sự kết hợp giữa truyền thống gia đình với kỷ luật kinh doanh hiện đại để duy trì tâm thế trăm năm, giúp doanh nghiệp đứng vững trước những biến động khôn lường của thị trường toàn cầu."
@@ -1582,7 +1628,8 @@ export const htxb = [
    "Cuốn sách giải mã cách người Nhật duy trì được sự cân bằng mong manh giữa “tình thân gia đình” và “sự chuyên nghiệp của doanh nghiệp”. Thay vì tách rời hai phạm trù này, tác giả chỉ ra rằng doanh nghiệp trăm năm là nơi tình thân được chuẩn hóa thông qua Hiến chương gia đình và các giá trị đạo đức bền vững.",
    "Hầu hết các sách kinh doanh hiện nay đều tập trung vào việc tăng trưởng doanh thu cấp số nhân trong thời gian ngắn. Cuốn sách này đi ngược lại dòng chảy đó bằng cách tập trung vào khái niệm “di sản”. Tác giả phân tích tại sao người Nhật có thể chấp nhận đi chậm, giữ gìn chất lượng sản phẩm thay vì đánh đổi bằng lợi nhuận tức thời.",
    "Cuốn sách không đi vào tiểu tiết kỹ thuật ngay lập tức mà xây dựng từ gốc (Tư tưởng, Triết lý, Đạo đức gia đình) lên tới ngọn (Hệ thống quản trị, Quy trình kế nghiệp, Quản trị tài sản). Điều này giúp độc giả có cái nhìn xuyên suốt, hiểu rõ vì sao hệ thống quản trị chỉ là bề nổi, còn di sản tinh thần mới là tảng băng chìm giữ cho doanh nghiệp đứng vững trước cơn sóng dữ của thị trường."
-  ]
+  ],
+  "topic": "K"
  },
  {
   "slug": "kinh-te-tu-nhan-viet-nam",
@@ -1598,7 +1645,7 @@ export const htxb = [
   "isbn": "978-632-628-948-0",
   "month": 5,
   "year": 2026,
-  "cover": "https://lh3.googleusercontent.com/d/18-Ebgz4Q3Ibff5bYc1NcMqH60YYnh2YZ=w600",
+  "cover": "/img/htxb/kinh-te-tu-nhan-viet-nam.webp",
   "sample": "https://drive.google.com/file/d/1vqL7h-Iy_lybtfjee5RHS3iPAs-wd2Dn/view",
   "desc": [
    "Kinh tế tư nhân Việt Nam - Động lực quan trọng nhất để dân giàu nước mạnh là công trình nghiên cứu, phân tích toàn diện về vai trò, hành trình phát triển và những điều kiện cần thiết để khu vực kinh tế tư nhân Việt Nam vươn lên trở thành một động lực quan trọng của nền kinh tế trong giai đoạn mới.",
@@ -1630,7 +1677,8 @@ export const htxb = [
    "3. “Doanh nghiệp tư nhân cần tự đổi mới, nâng tầm, nâng năng lực, liên kết để phát triển.”",
    "4. “Thể chế đã và đang là ‘điểm nghẽn của điểm nghẽn’ cần được tháo gỡ.”"
   ],
-  "reviews": []
+  "reviews": [],
+  "topic": "X"
  },
  {
   "slug": "nhan-dich",
@@ -1646,7 +1694,7 @@ export const htxb = [
   "isbn": "978-632-630-538-8",
   "month": 5,
   "year": 2026,
-  "cover": "https://lh3.googleusercontent.com/d/1iR6K4Q0TzT-0lcan1ebozqXejC3QE683=w600",
+  "cover": "/img/htxb/nhan-dich.webp",
   "sample": "https://drive.google.com/file/d/1J4J31mokPcIY-79gwRoywP3IrfYmJEZt/view",
   "desc": [
    "Nhân dịch là một tác phẩm mang tính triết luận, tâm linh và chữa lành, soi chiếu hành trình của một kiếp người qua lăng kính tổng hòa giữa khoa học phương Tây (vật lý lượng tử, y học) và triết học, tâm linh phương Đông (Phật giáo, Thiên – Địa – Nhân).  Nội dung tổng thể của bản thảo dẫn dắt người đọc đi qua ba chặng hành trình lớn:",
@@ -1673,7 +1721,8 @@ export const htxb = [
    "“Thực tại không được định hình bởi những gì xảy ra bên ngoài, mà bởi bộ lọc của tâm trí. Khi trạng thái nội tâm thay đổi, cách chúng ta nhìn nhận thế giới và trải nghiệm thời gian cũng hoàn toàn thay đổi. Vạn pháp duy tâm.”",
    "THÔNG TIN KHÁC VỀ TÁC GIẢ/TÁC PHẨM [các thông tin, sự kiện thú vị, gây sốc/ tò mò/ lôi cuốn… độc giả - nếu có]"
   ],
-  "reviews": []
+  "reviews": [],
+  "topic": "T"
  },
  {
   "slug": "tay-trang-khi-den",
@@ -1689,7 +1738,7 @@ export const htxb = [
   "isbn": "978-632-02-1037-4",
   "month": 5,
   "year": 2026,
-  "cover": "https://lh3.googleusercontent.com/d/1n128o6KJpSrA1u4dEhl-LGOI9tsZAse-=w600",
+  "cover": "/img/htxb/tay-trang-khi-den.webp",
   "sample": "https://drive.google.com/file/d/1iKDsx3P-iPeXmMTBnHd3EwjDkqiV4HWW/view",
   "desc": [
    "Tay trắng khi đến là cuốn sách phát triển bản thân khai thác những sự thật khó chấp nhận nhưng không thể né tránh của cuộc sống: sự hữu hạn của đời người, thất bại, mất mát, thời gian, sự thay đổi, thành công, tiền bạc và cái chết. Tác giả dẫn dắt người đọc nhìn thẳng vào những điều thường bị che khuất bởi các lời khuyên màu hồng hoặc những quan niệm thành công được lý tưởng hóa.",
@@ -1714,7 +1763,8 @@ export const htxb = [
    "“Thất bại và vấp ngã là cốt lõi. Chúng là nguồn nguyên liệu thô, chứ không phải kẻ thù của bạn. Chúng là học phí bạn phải trả để trở thành phiên bản tốt hơn của chính mình.”",
    "“Sự thay đổi chính là điều bất biến duy nhất. Và những người thật sự biết vươn lên không phải là người chống lại nó, mà là biết đón nhận, thích nghi, và biến nó thành động lực để tiếp tục tiến về phía trước.”"
   ],
-  "reviews": []
+  "reviews": [],
+  "topic": "P"
  },
  {
   "slug": "thi-truong-nghe-thuat",
@@ -1730,7 +1780,7 @@ export const htxb = [
   "isbn": "978-632-02-1091-6",
   "month": 5,
   "year": 2026,
-  "cover": "https://lh3.googleusercontent.com/d/10bM-mMVaV7FC6D5qlLAXUqLrS5gn8mdy=w600",
+  "cover": "/img/htxb/thi-truong-nghe-thuat.webp",
   "sample": "https://drive.google.com/file/d/1VhTGwS00rDpQsoIcjkLcXf_RK3yqf4YQ/view",
   "desc": [
    "Cuốn sách là một công trình nghiên cứu chuyên sâu, cung cấp cái nhìn toàn cảnh và có hệ thống về cơ chế vận hành của thị trường nghệ thuật, đặc biệt là trong bối cảnh Việt Nam đặt trong mối liên hệ với thị trường quốc tế. Nội dung chính của sách không chỉ dừng lại ở việc liệt kê các khái niệm nghệ thuật đơn thuần, mà đi sâu vào phân tích khía cạnh kinh tế của cái đẹp: từ vai trò của các nhà sưu tập, gallery, nhà đấu giá cho đến các yếu tố định giá tác phẩm, quản lý rủi ro và đầu tư nghệ thuật. Tác giả làm rõ mối quan hệ cộng sinh giữa giá trị văn hóa và giá trị thương mại, giúp người đọc hiểu được cách một tác phẩm nghệ thuật chuyển mình từ một sản phẩm sáng tạo trở thành một loại tài sản có giá trị đầu tư cao cấp."
@@ -1750,7 +1800,8 @@ export const htxb = [
    "Điểm đặc biệt của cuốn sách nằm ở tính thực chiến và sự kết hợp giữa lý thuyết hàn lâm với thực trạng tại Việt Nam:",
    "Tác giả không áp đặt các lý thuyết khô khan từ phương Tây mà khéo léo lồng ghép vào thực tế thị trường nghệ thuật Việt Nam, vốn có những đặc thù về lịch sử và văn hóa riêng biệt.",
    "Cuốn sách giúp độc giả thoát khỏi tư duy nghệ thuật chỉ để thưởng lãm. Thay vào đó, tác giả chỉ ra các yếu tố cấu thành nên giá trị của một tác phẩm, từ danh tiếng nghệ sĩ, độ hiếm, tính xác thực cho đến tâm lý thị trường."
-  ]
+  ],
+  "topic": "F"
  },
  {
   "slug": "1-buoc-nho-1-cuoc-doi-moi",
@@ -1766,7 +1817,7 @@ export const htxb = [
   "isbn": "978-632-02-0962-0",
   "month": 6,
   "year": 2026,
-  "cover": "https://lh3.googleusercontent.com/d/1d2ZKFr4U3aG2D81LA5Kjv8tzsZplfOHW=w600",
+  "cover": "/img/htxb/1-buoc-nho-1-cuoc-doi-moi.webp",
   "sample": "https://drive.google.com/file/d/1qdNZJpEfj89Pgj1AZNjBYfHuvHqmeiY_/view",
   "desc": [
    "1 bước nhỏ - 1 cuộc đời mới là cuốn sách về hành trình thay đổi bản thân thông qua những hành động nhỏ nhưng có sức ảnh hưởng lâu dài. Cuốn sách không bắt đầu từ những mục tiêu quá lớn hay những lời hô hào thay đổi cuộc đời trong một ngày, mà tập trung vào việc xây dựng lại con người từ những lựa chọn nhỏ trong sức khỏe, tư duy, thói quen và kỷ luật cá nhân.",
@@ -1797,7 +1848,8 @@ export const htxb = [
    "3. “Bạn không phải là một sản phẩm lỗi. Bạn chỉ là một cỗ máy sinh học đang trong quá trình hoàn thiện.”",
    "4. “Thất bại = Dữ liệu phản hồi. Mỗi lần bạn ngã, cuộc đời đang gửi cho bạn một gói dữ liệu để điều chỉnh.”"
   ],
-  "reviews": []
+  "reviews": [],
+  "topic": "P"
  },
  {
   "slug": "giai-ma-video-marketing",
@@ -1813,7 +1865,7 @@ export const htxb = [
   "isbn": "978-632-630-649-1",
   "month": 6,
   "year": 2026,
-  "cover": "https://lh3.googleusercontent.com/d/1wzR_FRDYPHq3kvhdGqT-a9fH0SY2IdMe=w600",
+  "cover": "/img/htxb/giai-ma-video-marketing.webp",
   "sample": "https://drive.google.com/file/d/1x28AiLk5VXfjYlS3RT9izTtLWA0jRnw1/view",
   "desc": [
    "Giải mã Video Marketing là cuốn sách chuyên sâu nhưng dễ tiếp cận về cách sử dụng video như một công cụ chiến lược trong marketing và truyền thông hiện đại. Cuốn sách không xem video chỉ là một sản phẩm hình ảnh đẹp hay một công cụ quảng cáo ngắn hạn, mà nhìn video như một phương tiện giúp thương hiệu tạo điểm chạm, xây dựng nhận biết, truyền tải giá trị và nuôi dưỡng niềm tin với khách hàng.",
@@ -1842,7 +1894,8 @@ export const htxb = [
    "3. “Video Marketing hiếm khi thất bại do yếu kỹ thuật, sai điểm nhìn mới là nguyên nhân chính.”",
    "4. “Trong môi trường số, sự chú ý là tài nguyên khan hiếm hơn cả ngân sách sản xuất.”"
   ],
-  "reviews": []
+  "reviews": [],
+  "topic": "M"
  },
  {
   "slug": "ly-thu-phuc-thoi-the-tao-nen-toi",
@@ -1858,7 +1911,7 @@ export const htxb = [
   "isbn": "978-632-02-1113-5",
   "month": 6,
   "year": 2026,
-  "cover": "https://lh3.googleusercontent.com/d/1p26NAGCt9h_OAWmwyWYhJQUQZhDiTByC=w600",
+  "cover": "/img/htxb/ly-thu-phuc-thoi-the-tao-nen-toi.webp",
   "sample": "https://drive.google.com/file/d/1U_VwNA0fCKhQmc_bBD8hjj9ToUlkC5Wz/view",
   "desc": [
    "Lý Thư Phúc - Thời thế tạo nên tôi kể về hành trình trưởng thành và lập nghiệp của Lý Thư Phúc, nhà sáng lập Geely, từ một cậu bé chăn trâu ở Lộ Kiều trở thành doanh nhân có ảnh hưởng trong ngành ô tô và công nghệ di chuyển toàn cầu. Cuốn sách không chỉ thuật lại các cột mốc của Geely như sản xuất tủ lạnh, xe máy, ô tô, thâu tóm Volvo, hợp tác với Daimler, phát triển năng lượng methanol xanh và vệ tinh, mà còn đi sâu vào con người phía sau những quyết định táo bạo ấy.",
@@ -1882,7 +1935,8 @@ export const htxb = [
    "1. Trong số các doanh nhân Trung Quốc đương đại, Lý Thư Phúc chắc chắn sẽ có vị thế lịch sử của riêng mình, bất kể tương lai của Geely ra sao. “Sự trưởng thành của một cậu bé chăn trâu đã chứng minh sức sống mãnh liệt của nền kinh tế thị trường xã hội chủ nghĩa trong thời đại mới.” Lý Thư Phúc nói với tôi, nghe như lời quan chức, nhưng lại là lời phát ra từ tận đáy lòng ông. Xuất thân của Lý Thư Phúc không có ưu thế, ông luôn lao như vũ bão về phía bầu trời mơ ước, không ai biết “bầu trời mơ ước” của Lý Thư Phúc lớn đến mức nào, nhưng ông giúp chúng ta hiểu rằng xuất thân không quyết định số phận, thành công là biết nắm bắt cơ hội, phải đưa việc mình muốn làm đạt đến một cảnh giới nhất định. Lý Thư Phúc dẫn dắt Geely hát vang khúc khải hoàn, thực hiện những thương vụ mua lại toàn cầu gần như điên rồ, ai cũng tưởng là “mua mua mua”, thực tế là “thay thay thay”, quyết tâm đưa “sản xuất tại Trung Quốc” tiến hóa thành “trí tuệ Trung Quốc”, trở thành đỉnh cao lý tưởng của Lý Thư Phúc và Geely.",
    "2. Thuở nhỏ tôi chăn trâu, đến tuổi thiếu niên thì đạp xe đi buôn bán, thời thanh niên lái xe máy khởi nghiệp, sau ba mươi tuổi mới bước vào ngành công nghiệp ô tô. Làn sóng chính sách Cải cách và Mở cửa đã đẩy một người nông dân như tôi vào dòng chảy của công cuộc xây dựng kinh tế và chuyển mình công nghiệp. Với tôi, tất cả mọi thứ có được ngày hôm nay đều là may mắn. Tôi luôn mang lòng biết ơn – biết ơn trời đất, biết ơn tất cả những người đã mang đến cho tôi cơ hội. Tôi sẽ tiếp tục nỗ lực, cống hiến tất cả để đáp lại thế giới và trao lại cho những con người lương thiện, chăm chỉ."
   ],
-  "reviews": []
+  "reviews": [],
+  "topic": "V"
  },
  {
   "slug": "tro-chuyen-voi-thoi-gian",
@@ -1898,7 +1952,7 @@ export const htxb = [
   "isbn": "978-632-630-781-8",
   "month": 6,
   "year": 2026,
-  "cover": "https://lh3.googleusercontent.com/d/1PUGXVTpOdW_kRg_jYRnA_4jmuR4O0M15=w600",
+  "cover": "/img/htxb/tro-chuyen-voi-thoi-gian.webp",
   "sample": "https://drive.google.com/file/d/1bIr52uCknSYDA9cBKELQB0cTscolkN8h/view",
   "desc": [
    "Trò chuyện với thời gian là cuốn sách về đầu tư, nhưng sâu hơn là một hành trình khám phá cách con người nhìn nhận thị trường, thời gian và chính bản thân mình trong quá trình ra quyết định. Cuốn sách không tập trung vào những biến động ngắn hạn hay những công thức dự đoán nhanh, mà hướng người đọc đến tư duy quan sát cấu trúc lớn, chu kỳ vận động và những quy luật ẩn phía sau thị trường.",
@@ -1929,7 +1983,8 @@ export const htxb = [
    "3. “Đầu tư chứng khoán ở cấp độ cao không còn là trò chơi của tốc độ mà là trò chơi của nhận thức.”",
    "4. “Thị trường không tạo ra những trạng thái tâm lý, nó chỉ phóng đại chúng lên.”"
   ],
-  "reviews": []
+  "reviews": [],
+  "topic": "F"
  },
  {
   "slug": "vong-xoay-co-bac",
@@ -1945,7 +2000,7 @@ export const htxb = [
   "isbn": "978-632-02-0983-5",
   "month": 6,
   "year": 2026,
-  "cover": "https://lh3.googleusercontent.com/d/1oA6IYrzWrfrvIN6g2akMxsuXVL4TOzAn=w600",
+  "cover": "/img/htxb/vong-xoay-co-bac.webp",
   "sample": "https://drive.google.com/file/d/1_phkqddnZgeWeLMPUQTCoS61OkEoVQsC/view",
   "desc": [
    "Vòng xoáy cờ bạc là cuốn sách khám phá bản chất của cờ bạc trong thời đại số – nơi những sòng bạc không còn nằm ở những không gian kín đáo, mà đã len vào chính chiếc điện thoại thông minh, biến công nghệ thành công cụ kéo con người vào một vòng lặp mất kiểm soát.",
@@ -1979,7 +2034,8 @@ export const htxb = [
    "3. “Nhà cái không bán vận may. Họ thuê bộ não của bạn để làm giàu.”",
    "4. “Khi chiếc điện thoại xoay ngang, thế giới thực bị gạt sang một bên. Nó không còn là phương tiện liên lạc, mà đã trở thành một sới bạc di động giam cầm lý trí.”"
   ],
-  "reviews": []
+  "reviews": [],
+  "topic": "X"
  },
  {
   "slug": "kien-tao-thanh-pho-tam-thuc",
@@ -1995,7 +2051,7 @@ export const htxb = [
   "isbn": "978-632-636-220-6",
   "month": 6,
   "year": 2026,
-  "cover": "https://lh3.googleusercontent.com/d/1ufkkeh1rdLBJu7ivkX9SZZZIMnlQPYAS=w600",
+  "cover": "/img/htxb/kien-tao-thanh-pho-tam-thuc.webp",
   "sample": "https://drive.google.com/file/d/1E2b5nWSJse7mcWxgBbAzN3vwVoaGn6eu/view",
   "desc": [
    "Kiến tạo Thành phố Tâm thức là một cuốn sách về phát triển bản thân và kiến tạo hệ thống tư duy, giới thiệu mô hình \"Thành phố Tâm thức\" như một phép ẩn dụ để giúp con người tái cấu trúc \"hệ điều hành\" bên trong, từ đó chuyển hóa trạng thái quá tải, hỗn độn thành một hệ thống sống có trật tự, có khả năng tự vận hành và phát triển.",
@@ -2027,7 +2083,8 @@ export const htxb = [
    "Kết hợp giữa tư duy hệ thống, quản trị tri thức cá nhân và triết học phát triển, tạo cảm giác gần với một \"framework\" hơn là một cuốn sách truyền động lực thông thường."
   ],
   "quotes": [],
-  "reviews": []
+  "reviews": [],
+  "topic": "T"
  },
  {
   "slug": "luoc-su-tam-thuc",
@@ -2043,7 +2100,7 @@ export const htxb = [
   "isbn": "978-632-630-563-0",
   "month": 6,
   "year": 2026,
-  "cover": "https://lh3.googleusercontent.com/d/1vhjX19JJGhGImWe1r_iQkplAHyo4FCNE=w600",
+  "cover": "/img/htxb/luoc-su-tam-thuc.webp",
   "sample": "https://drive.google.com/file/d/1dlvP8czuGJ-Up64EafMMoYAGYoL0KF6G/view",
   "desc": [
    "Lược sử tâm thức là một bản “giải phẫu” toàn diện về con người qua lăng kính triết học, tâm lý học và tiến hóa, được dẫn dắt bởi nhân vật Adam – một kẻ bất tử đứng ngoài dòng chảy lịch sử để quan sát nhân loại suốt 300.000 năm. Cuốn sách lập luận rằng con người không thực sự tự do như họ tin, mà phần lớn hành vi bị chi phối bởi những “mã nguồn” sinh học và tâm lý hình thành từ thời nguyên thủy. Từ kỷ nguyên sinh học, nơi bản năng sợ hãi, tham lam và nhu cầu sinh tồn thống trị; đến kỷ nguyên xã hội, nơi con người bị cuốn vào bầy đàn, so sánh và ảo giác sở hữu; rồi sang kỷ nguyên kỹ thuật số, nơi các thuật toán thao túng cảm xúc và biến con người thành những thực thể dữ liệu; tất cả đều cho thấy một sự thật nhất quán: con người đang vận hành theo những cơ chế vô thức nhiều hơn là lựa chọn có ý thức. Điểm kết của hành trình là kỷ nguyên vĩnh cửu, nơi tác giả đề xuất con đường “tỉnh thức” – không phải trốn khỏi thế giới mà là phát triển khả năng quan sát chính mình, nhận diện và vượt qua các lập trình cũ để thiết lập lại hệ tọa độ sống. Qua đó, cuốn sách đặt ra câu hỏi cốt lõi: liệu con người có thể thoát khỏi “ma trận tâm thức” của chính mình để trở nên thực sự tự do hay không.",
@@ -2077,7 +2134,8 @@ export const htxb = [
   "bio": [],
   "highlights": [],
   "quotes": [],
-  "reviews": []
+  "reviews": [],
+  "topic": "T"
  },
  {
   "slug": "7-suc-bat-de-thay-doi-tam-voc-cua-ban-va-doi-nhom-tren-internet",
@@ -2093,7 +2151,7 @@ export const htxb = [
   "isbn": "978-632-630-614-9",
   "month": 7,
   "year": 2026,
-  "cover": "https://lh3.googleusercontent.com/d/1aFHqjZz-Q1_KYTX8dFw3E8soONaSKHSq=w600",
+  "cover": "/img/htxb/7-suc-bat-de-thay-doi-tam-voc-cua-ban-va-doi-nhom-tren-internet.webp",
   "sample": "https://drive.google.com/file/d/1kNNvZkfPcn88CZABsCLUz75Zd7qKrrbz/view",
   "desc": [
    "7 sức bật để thay đổi tầm vóc của bạn và đội nhóm trên Internet là cuốn sách về tư duy phát triển bản thân, xây dựng sự nghiệp và tận dụng sức mạnh của công nghệ trong thời đại số. Cuốn sách tập trung vào câu hỏi: Làm thế nào để một cá nhân có thể thay đổi vị thế của mình, phát triển năng lực và xây dựng đội nhóm mạnh mẽ thông qua môi trường Internet?",
@@ -2128,7 +2186,8 @@ export const htxb = [
    "3. “Bạn không thể chọn được môi trường mình sinh ra, nhưng bạn có quyền lựa chọn môi trường để sống, học tập và phát triển.”",
    "4. “Năng lực = Môi trường + Hành động.”"
   ],
-  "reviews": []
+  "reviews": [],
+  "topic": "P"
  },
  {
   "slug": "21-ngay-tro-thanh-nguoi-co-tu-duy-phan-bien",
@@ -2144,7 +2203,7 @@ export const htxb = [
   "isbn": "978-632-630-802-0",
   "month": 7,
   "year": 2026,
-  "cover": "https://lh3.googleusercontent.com/d/1AWHSgGY03ooniOTkzsj-SuYt25sHRepR=w600",
+  "cover": "/img/htxb/21-ngay-tro-thanh-nguoi-co-tu-duy-phan-bien.webp",
   "sample": "https://drive.google.com/file/d/15-FhWbD1q2vpPsWE0dCTUI_KXrdt77_R/view",
   "desc": [
    "21 Ngày trở thành người có tư duy phản biện là cuốn sách hướng dẫn người đọc xây dựng tư duy phản biện thông qua lộ trình thực hành kéo dài 21 ngày. Thay vì trình bày những khái niệm học thuật khô khan, tác phẩm biến tư duy phản biện thành một kỹ năng có thể rèn luyện từng bước bằng những tình huống gần gũi, bài tập ngắn và quá trình tự chiêm nghiệm mỗi ngày.",
@@ -2177,7 +2236,8 @@ export const htxb = [
    "3. \"Bạn không tìm sự thật – bạn tìm thứ bạn muốn tin.\"",
    "4. \"Ba câu hỏi vàng không biến bạn thành người hoài nghi, mà nhắc nhở bạn luôn cảnh giác.\""
   ],
-  "reviews": []
+  "reviews": [],
+  "topic": "P"
  },
  {
   "slug": "ban-phan-bon-o-mien-tay",
@@ -2193,7 +2253,7 @@ export const htxb = [
   "isbn": "978-632-02-1297-2",
   "month": 7,
   "year": 2026,
-  "cover": "https://lh3.googleusercontent.com/d/12xUPzH3OXFsgcBg3t1DjfpbiC_ppEAVS=w600",
+  "cover": "/img/htxb/ban-phan-bon-o-mien-tay.webp",
   "sample": "https://drive.google.com/file/d/1xzX1r5aR5l_gZ4zAbUL9Hcb8mrvnHr_Q/view",
   "desc": [
    "Bán phân bón ở miền Tây là cuốn cẩm nang thực chiến dành cho nhân viên kinh doanh ngành vật tư nông nghiệp, được đúc kết từ hơn 18 năm làm việc, quản lý đội ngũ bán hàng và trực tiếp đi thị trường tại 13 tỉnh Đồng bằng sông Cửu Long. Thay vì trình bày lý thuyết bán hàng, tác giả chia sẻ những tình huống thực tế cùng cách xử lý đã được kiểm chứng ngoài thị trường, giúp người đọc biết phải làm gì trong từng hoàn cảnh cụ thể.",
@@ -2223,7 +2283,8 @@ export const htxb = [
    "3. \"Hỏi trước, giải thích sau.\"",
    "4. \"Đại lý không mua vì giá rẻ nhất, họ mua vì thấy mua chỗ này có lời hơn chỗ khác.\""
   ],
-  "reviews": []
+  "reviews": [],
+  "topic": "M"
  },
  {
   "slug": "bo-thu-an-don-gian-ky-dieu-de-thuc-hanh",
@@ -2239,7 +2300,7 @@ export const htxb = [
   "isbn": "978-632-02-1166-1",
   "month": 7,
   "year": 2026,
-  "cover": "https://lh3.googleusercontent.com/d/1rWxJf5vtBOdr8tVN2D_DQNbRapuszjrA=w600",
+  "cover": "/img/htxb/bo-thu-an-don-gian-ky-dieu-de-thuc-hanh.webp",
   "sample": "https://drive.google.com/file/d/1UW2OOjmjHuEb6aKb8gCMsoIiaM3DLGCF/view",
   "desc": [
    "Bộ Thủ ấn đơn giản kỳ diệu dễ thực hành là cuốn sách giới thiệu phương pháp thực hành thủ ấn (Mudra) - những tư thế, cách kết nối và điều chỉnh các ngón tay nhằm hỗ trợ cân bằng năng lượng, cải thiện trạng thái cơ thể và nuôi dưỡng sự hài hòa giữa thân - tâm. Cuốn sách tiếp cận thủ ấn dưới góc nhìn kết hợp giữa tri thức phương Đông, ngũ đại, y học cổ truyền và phương pháp thực hành đơn giản trong đời sống hằng ngày.",
@@ -2275,7 +2336,8 @@ export const htxb = [
    "3. “Phong Ấn giúp dập tắt ngọn gió dữ, làm dịu sự co thắt và đưa cơ thể trở lại trạng thái cân bằng.”",
    "4. “Hỏa Ấn giúp đánh thức nguồn dương khí, hỗ trợ sự vận hành và chuyển hóa của cơ thể.”"
   ],
-  "reviews": []
+  "reviews": [],
+  "topic": "S"
  },
  {
   "slug": "con-den-that-tu-nhien",
@@ -2291,7 +2353,7 @@ export const htxb = [
   "isbn": "978-632-05-1339-0",
   "month": 7,
   "year": 2026,
-  "cover": "https://lh3.googleusercontent.com/d/1jnX9vSy3ewP-Rl__Itoz9iEMMB3H4f2z=w600",
+  "cover": "/img/htxb/con-den-that-tu-nhien.webp",
   "sample": "https://drive.google.com/file/d/1UtPbI6n6oAbQFXqVr91Lpsi0uaD_WnkA/view",
   "desc": [
    "Con đến thật tự nhiên là cuốn sách kết hợp giữa kiến thức y học sinh sản hiện đại và kinh nghiệm lâm sàng của bác sĩ Phạm Thành Sơn, mang đến một lộ trình khoa học giúp các cặp vợ chồng chuẩn bị tốt nhất cho hành trình làm cha mẹ. Thay vì chỉ tập trung vào các phương pháp hỗ trợ sinh sản như IUI hay IVF, tác giả nhấn mạnh việc cải thiện sức khỏe sinh sản từ gốc thông qua thay đổi lối sống, dinh dưỡng, nội tiết, sức khỏe tinh thần và các yếu tố môi trường.",
@@ -2321,7 +2383,8 @@ export const htxb = [
    "Phó Giám đốc phụ trách khối Ngoại sản Bệnh viện Đa khoa Đức Giang",
    "Con đến thật tự nhiên là cuốn cẩm nang khoa học và cảm xúc dành cho những ai đang trên hành trình tìm con. Không chỉ là sách về sức khỏe sinh sản, đây còn là hành trình chữa lành, nơi mỗi người phụ nữ học cách lắng nghe cơ thể, cân bằng tinh thần và cùng người bạn đời chuẩn bị tốt nhất cho thiên chức làm cha mẹ.",
    "Dựa trên nền tảng y học sinh sản hiện đại kết hợp triết lý sống lành mạnh, cuốn sách hướng dẫn bạn lộ trình 90 ngày vàng – Giai đoạn then chốt để tối ưu chất lượng trứng và tinh trùng, cải thiện hormone, thanh lọc cơ thể và nuôi dưỡng tinh thần tích cực."
-  ]
+  ],
+  "topic": "S"
  },
  {
   "slug": "de-lai-gio-tren-doi",
@@ -2337,7 +2400,7 @@ export const htxb = [
   "isbn": "978-632-00-6460-1",
   "month": 7,
   "year": 2026,
-  "cover": "https://lh3.googleusercontent.com/d/1gaQHfCFwvR2Bdv47bQs-EtO9e3nY3Obn=w600",
+  "cover": "/img/htxb/de-lai-gio-tren-doi.webp",
   "sample": "https://drive.google.com/file/d/1axvWawDWTuFy09p7djzyghNJA2VKa1C_/view",
   "desc": [
    "Để lại gió trên đời là cuốn tự truyện kể lại hành trình trưởng thành của tác giả từ những năm tháng tuổi thơ nhiều thiếu thốn, những ký ức gia đình, làng quê đến những trải nghiệm đã tạo nên con người của hiện tại. Cuốn sách không chỉ là câu chuyện của một cá nhân, mà còn là bức tranh về một thế hệ lớn lên trong những năm tháng khó khăn, nơi tình thân, nghị lực và sự chịu đựng âm thầm trở thành điểm tựa để con người bước tiếp.",
@@ -2369,7 +2432,8 @@ export const htxb = [
    "3. “Thằng bé là tôi ngày ấy không trả lời được. Giờ lớn lên rồi, đôi khi nghĩ lại, tôi mới hiểu: đó không chỉ là ảo tưởng của một người bệnh, mà còn là khát vọng được công nhận, được lắng nghe.”",
    "4. “Được tự đi học là niềm vui lớn của tôi: cái vui của đứa trẻ lần đầu tự bước vào một thế giới khác.”"
   ],
-  "reviews": []
+  "reviews": [],
+  "topic": "V"
  },
  {
   "slug": "giao-dich-su-bat-dinh",
@@ -2385,7 +2449,7 @@ export const htxb = [
   "isbn": "978-604-40-7532-7",
   "month": 7,
   "year": 2026,
-  "cover": "https://lh3.googleusercontent.com/d/1j9TKVIw2rO1QvD9mlLNLhnWAK_kaTgSt=w600",
+  "cover": "/img/htxb/giao-dich-su-bat-dinh.webp",
   "sample": "https://drive.google.com/file/d/1AWmOcismmgNJaLSicc9c5pXp34LOVCff/view",
   "desc": [
    "“Giao Dịch Sự Bất Định” viết về phương pháp đầu tư thông qua việc nắm bắt đặc trưng của thị trường là luôn vận động và biến đổi, là một sân chơi đầy tiềm năng nhưng cũng chứa đựng nhiều thử thách khắc nghiệt.",
@@ -2409,7 +2473,8 @@ export const htxb = [
    "Thành công trong giao dịch không đến từ việc kiếm tiền nhanh chóng, mà từ khả năng xây dựng một quá trình bền vững để vượt qua những giai đoạn khó khăn.",
    "Các nhà giao dịch mới khi bước chân vào thị trường thường hay gặt hái được lợi nhuận, bởi họ thường suy nghĩ đơn giản. Họ sẽ làm theo những gì thị trường hiển thị mà không cố gắng diễn giải phức tạp. Họ không nghĩ quá nhiều đến “cá mập”, “dòng tiền thông minh”, các thế lực thao túng hay những mánh khóe của thị trường. Với họ, các biểu đồ giá là biểu đồ giá, xu hướng là xu hướng. Không có sự hoài nghi hay những phân tích phức tạp làm cản trở quyết định giao dịch. Đây là trạng thái tâm lý và cũng vô tình là cách giúp họ hòa nhịp với chuyển động của thị trường. Khi thị trường báo hiệu lực mua lớn hơn lực bán, một trader mới sẽ mua vào mà không mảy may lo lắng rằng liệu đây có phải là bẫy tăng giá (bull trap) của cá mập tạo ra hay không. Họ đã tin tưởng vào những gì họ thấy và hành động theo đó. Chính sự đơn giản có phần ngây thơ này khiến họ gặt hái thành công trong giai đoạn đầu."
   ],
-  "reviews": []
+  "reviews": [],
+  "topic": "F"
  },
  {
   "slug": "khoi-day-dong-luc-hoc-tap-o-hoc-sinh",
@@ -2425,7 +2490,7 @@ export const htxb = [
   "isbn": "978-632-630-627-9",
   "month": 7,
   "year": 2026,
-  "cover": "https://lh3.googleusercontent.com/d/10CMK-WqfaOpGAaXAjgEANptINfZZs-Mu=w600",
+  "cover": "/img/htxb/khoi-day-dong-luc-hoc-tap-o-hoc-sinh.webp",
   "sample": "https://drive.google.com/file/d/1XjHFmcnIwoCqLONmFnYPO4t_GgwFypsR/view",
   "desc": [
    "Khơi dậy động lực học tập ở học sinh của Kathryn R. Wentzel là một công trình nền tảng về tâm lý học giáo dục, giúp giáo viên hiểu vì sao học sinh muốn học, ngại học hoặc dần mất kết nối với việc học. Thay vì đưa ra các “mẹo” tạo hứng thú nhất thời, cuốn sách hệ thống hóa những nghiên cứu quan trọng về động lực và chuyển chúng thành các nguyên tắc có thể vận dụng trong lớp học.",
@@ -2456,7 +2521,8 @@ export const htxb = [
    "Viện trưởng Viện Công nghệ và Giáo dục Trí tuệ mới tạo sinh (IGNITE)",
    "“Đây không phải là một cuốn sách đưa ra những “bí quyết” giúp học sinh học chăm hơn sau vài ngày, cũng không phải là một tập hợp các hoạt động có thể áp dụng ngay vào lớp học. Ngược lại, đây là một công trình mang tính lý luận khá sâu, tổng hợp nhiều kết quả nghiên cứu của tâm lý học giáo dục hiện đại để phân tích những yếu tố tạo nên động lực học tập: từ nhu cầu, mục tiêu, hứng thú, cảm nhận về năng lực bản thân cho đến ảnh hưởng của gia đình, nhà trường và môi trường xã hội.",
    "Chính vì cuốn sách mang tính nền tảng nên theo tôi, nó nên được các giáo viên đọc nhiều lần. Mỗi lần đọc trong một hoàn cảnh khác nhau, người giáo viên sẽ nhìn thấy những điều khác nhau. Khi mới bước vào nghề, người đọc có thể quan tâm đến các kỹ thuật khơi gợi hứng thú. Sau nhiều năm đứng lớp, điều đọng lại có lẽ sẽ là cách nhìn toàn diện hơn về người học, về động lực nội tại và về vai trò của giáo viên trong việc tạo nên một môi trường học tập tích cực."
-  ]
+  ],
+  "topic": "G"
  },
  {
   "slug": "21-thu-an-don-gian-ky-dieu",
@@ -2472,7 +2538,7 @@ export const htxb = [
   "isbn": "978-632-02-1388-7",
   "month": 8,
   "year": 2026,
-  "cover": "https://lh3.googleusercontent.com/d/1DzOfA_lhMRTjIcm7RksKI6wVy4W7pMbT=w600",
+  "cover": "/img/htxb/21-thu-an-don-gian-ky-dieu.webp",
   "sample": "https://drive.google.com/file/d/1RsEtvgYO0HLmmRpF7SVmbgKKDT3jm-vs/view",
   "desc": [
    "21 thủ ấn đơn giản kỳ diệu là cuốn sách hướng dẫn người đọc sử dụng các thủ ấn (Mudra) như một phương pháp hỗ trợ cân bằng cơ thể và tinh thần thông qua những động tác bàn tay đơn giản. Dựa trên nền tảng của y học cổ truyền phương Đông, khí huyết và triết lý ngũ hành, tác giả trình bày hệ thống 21 thủ ấn theo cách dễ hiểu, dễ thực hành và phù hợp với cuộc sống hiện đại.",
@@ -2504,7 +2570,8 @@ export const htxb = [
    "3. \"Tổ hợp có thể tan rã. Cấu trúc có thể thay đổi. Nhưng 'hạt gốc' không mất đi.\"",
    "4. \"Bàn tay không chỉ để cầm nắm, mà còn là chìa khóa giúp cơ thể tự điều chỉnh từ bên trong.\" (Diễn đạt theo tinh thần xuyên suốt của tác phẩm.)"
   ],
-  "reviews": []
+  "reviews": [],
+  "topic": "S"
  },
  {
   "slug": "dong-song-rhein-co-xua",
@@ -2520,7 +2587,7 @@ export const htxb = [
   "isbn": "978-632-02-1254-5",
   "month": 8,
   "year": 2026,
-  "cover": "https://lh3.googleusercontent.com/d/1n-siHSEzLe5JTfGHVtMQocZRPH7MiXdg=w600",
+  "cover": "/img/htxb/dong-song-rhein-co-xua.webp",
   "sample": "https://drive.google.com/file/d/12_NXhRb8Z3PMBISSEXpppGKj6tbvQFdI/view",
   "desc": [
    "Dòng sông Rhein cổ xưa là một tác phẩm du ký mang màu sắc triết luận, đưa người đọc theo hành trình dọc dòng Rhein - một trong những dòng sông lâu đời và giàu giá trị văn hóa nhất châu Âu. Từ thượng nguồn trên dãy Alps của Thụy Sĩ đến cửa biển Bắc, mỗi vùng đất hiện lên không chỉ bằng vẻ đẹp thiên nhiên, lịch sử và kiến trúc, mà còn trở thành điểm khởi phát cho những suy tư về con người, thời gian và ý nghĩa của sự sống.",
@@ -2549,7 +2616,8 @@ export const htxb = [
    "3. \"Dòng Rhein không dạy tôi cách sống. Nó dạy tôi cách trôi trong im lặng, trong nhận biết, và trong từ bỏ.\"",
    "4. \"Chảy đi không phải là mất, mà là cách tồn tại sâu nhất.\""
   ],
-  "reviews": []
+  "reviews": [],
+  "topic": "D"
  },
  {
   "slug": "son-doong-noi-trai-dat-tho",
@@ -2565,7 +2633,7 @@ export const htxb = [
   "isbn": "978-632-02-1312-2",
   "month": 8,
   "year": 2026,
-  "cover": "https://lh3.googleusercontent.com/d/1zLTetxYUfc5gwmYNUi3tdJ10t8GpAiH0=w600",
+  "cover": "/img/htxb/son-doong-noi-trai-dat-tho.webp",
   "sample": "https://drive.google.com/file/d/1B4tUAG6_a3T4A16jdltP2q5wQ4lTvfEg/view",
   "desc": [
    "“Sơn Đoòng – Nơi Trái Đất thở” của tác giả Đoàn Văn Bình là cuốn nhật ký hành trình kết hợp với các chiêm nghiệm, ghi lại chuyến thám hiểm 4 ngày 3 đêm tại Sơn Đoòng của đoàn CDiscovery cùng đội ngũ chuyên nghiệp Oxalis. Tác phẩm tái hiện sống động hành trình vượt qua các cột mốc kỳ vĩ như Bản Đoòng, Hang Én, bơi qua khe tối Angel’s Pond (Hồ Tiên), chiêm ngưỡng hai hố sụt ngập tràn ánh sáng và thảm thực vật (Garden of Eva, Garden of Edam), đi qua khối thạch nhũ Wedding Cake, đoạn lội bùn Passchendaele và thử thách leo Bức tường Việt Nam cao. Không dừng lại ở việc miêu tả cảnh quan địa chất hay kỹ thuật trekking mạo hiểm, cuốn sách nâng tầm trải nghiệm thành bài học sâu sắc về tinh thần Khắc kỷ, sự kiên nhẫn, lòng tin cậy đồng đội và tư duy quản trị sự khan hiếm thông qua mô hình du lịch bảo tồn giới hạn. Tác phẩm đồng thời tôn vinh đóng góp của những con người lặng lẽ giữ nhịp cho di sản – từ người tìm ra cửa hang Hồ Khanh, các chuyên gia quốc tế như Howard Limbert đến đội ngũ khuân vác, hướng dẫn viên bản địa – nhằm gửi gắm thông điệp về sự khiêm nhường của con người trước vũ trụ, tôn trọng ranh giới bảo tồn thiên nhiên và thể hiện tình yêu đất nước sâu sắc qua từng tầng sâu của di sản Việt Nam."
@@ -2594,7 +2662,8 @@ export const htxb = [
    "“Cuốn sách này mang lại cho người đọc sự thay đổi về tư duy chinh phục. Bằng lối viết trực diện nhưng đầy chiêm nghiệm, ông Đoàn Văn Bình đã phác họa một hành trình dấn thân đầy thử thách. Khi đối thoại với không gian vĩ đại của tự nhiên, tác giả đã nhìn nhận rõ ràng mối tương quan giữa con người và thế giới xung quanh, để thấy rằng chúng ta đang được thiên nhiên đón nhận, và điều duy nhất cần mang theo chính là lòng biết ơn sâu sắc cùng một thái độ tôn trọng tuyệt đối.”",
    "Nguyễn Châu Á",
    "Founder & CEO Oxalis Adventure"
-  ]
+  ],
+  "topic": "D"
  },
  {
   "slug": "thiet-ke-cuoc-doi-kien-tao-su-nghiep",
@@ -2610,7 +2679,7 @@ export const htxb = [
   "isbn": "978-632-630-901-0",
   "month": 8,
   "year": 2026,
-  "cover": "https://lh3.googleusercontent.com/d/1qPreLB9L2_noqs36Pr3GJDK73rJDDoNR=w600",
+  "cover": "/img/htxb/thiet-ke-cuoc-doi-kien-tao-su-nghiep.webp",
   "sample": "https://drive.google.com/file/d/1qWBcJrKaFrSSGCD5X9SMcSRZjCshIqoD/view",
   "desc": [
    "Thiết kế cuộc đời, kiến tạo sự nghiệp giúp người đọc chủ động nhìn lại bản thân, xác định hướng đi và xây dựng một lộ trình phát triển dài hạn thay vì để cuộc sống và sự nghiệp vận hành theo quán tính. Cuốn sách dẫn dắt người đọc từ những câu hỏi nền tảng về bản sắc, giá trị sống, mục đích sống và tầm nhìn 5 năm đến việc nhận diện nguồn lực hiện tại, lựa chọn môi trường phù hợp và chuyển mục tiêu thành kế hoạch hành động cụ thể trong 90 ngày.",
@@ -2638,7 +2707,8 @@ export const htxb = [
    "Tầm nhìn 5 năm tạo ra phương hướng, nhưng cuộc đời được xây dựng bằng những việc diễn ra trong từng quý, từng tuần và từng ngày. Khi một người biết mục tiêu quan trọng của mình là gì, xác định những việc cần ưu tiên trong 90 ngày và duy trì thói quen nhìn lại đều đặn, khoảng cách giữa điều mong muốn và thực tế sẽ dần được thu hẹp.",
    "Trích đoạn 4 – Về sự nghiệp trong thời đại công nghệ và AI"
   ],
-  "reviews": []
+  "reviews": [],
+  "topic": "P"
  },
  {
   "slug": "bong-hoa-nho",
@@ -2654,7 +2724,7 @@ export const htxb = [
   "isbn": "978-632-635-947-3",
   "month": 9,
   "year": 2026,
-  "cover": "https://lh3.googleusercontent.com/d/1VvLIHLTflicWqZw7kNVLAoNt0Puq83Tz=w600",
+  "cover": "/img/htxb/bong-hoa-nho.webp",
   "sample": "",
   "desc": [
    "Tác phẩm là một câu chuyện mầm non/thiếu nhi kể về nàng công chúa nhỏ sống hạnh phúc bên người vua cha rất mực yêu thương. Vua cha không chỉ đưa công chúa đi khắp nơi, kể những câu chuyện lịch sử hào hùng mà còn ân cần dạy nàng về thiên nhiên, đặc biệt là loài cây hoa dại thân tím có bông trắng nhỏ bé nhưng giàu sức sống mọc ở góc vườn, đó chính là cây Cỏ Nhọ Nồi. Khi công chúa bị sốt, vua cha đã giã loài cỏ này đắp lên trán giúp nàng bình phục.",
@@ -2675,7 +2745,8 @@ export const htxb = [
   "quotes": [
    "THÔNG TIN KHÁC VỀ TÁC GIẢ/TÁC PHẨM [các thông tin, sự kiện thú vị, gây sốc/ tò mò/ lôi cuốn… độc giả - nếu có]"
   ],
-  "reviews": []
+  "reviews": [],
+  "topic": "V"
  },
  {
   "slug": "bong-sen-trong-tuyet-trang",
@@ -2691,7 +2762,7 @@ export const htxb = [
   "isbn": "978-632-05-1683-4",
   "month": 9,
   "year": 2026,
-  "cover": "https://lh3.googleusercontent.com/d/1s5qnMeKJY7yV8ebLgGko8gf7ckYxdkYk=w600",
+  "cover": "/img/htxb/bong-sen-trong-tuyet-trang.webp",
   "sample": "https://drive.google.com/file/d/1mONdAfeg5mgdUMZfUgdU1Vt7LH0Hs3tV/view",
   "desc": [
    "Bông sen trong tuyết trắng (Lotus in the White Snow) là tập thơ song ngữ Việt - Anh của tác giả Lương Anh Mỹ Linh (13 tuổi), viết về hành trình gần bốn mươi năm của bà ngoại - bà Đào Thị Côi. Tập thơ tái hiện những khoảnh khắc then chốt trên con đường bà quyết định ở lại Nga, từ công việc phiên dịch cho công nhân Việt Nam đến việc thành lập công ty Vitarus năm 1991, xây dựng các chợ thương mại và nuôi dưỡng ba người con đến học vị Tiến sĩ.",
@@ -2718,7 +2789,8 @@ export const htxb = [
    "“Đồng rúp sụt giá chỉ sau một đêm, Ổ bánh mì bỗng trở nên đắt đỏ… Mỗi sớm mai, Con của tôi lại cùng mẹ băng qua những lối chợ, Vai gầy mang những lo toan triu nặng tuổi thơ con.”",
    "— Sống còn"
   ],
-  "reviews": []
+  "reviews": [],
+  "topic": "V"
  },
  {
   "slug": "cu-ngo-dream-home-la-dieu-khong-the",
@@ -2734,7 +2806,7 @@ export const htxb = [
   "isbn": "978-632-05-1473-1",
   "month": 9,
   "year": 2026,
-  "cover": "https://lh3.googleusercontent.com/d/13tBuynvCpKNos1IfzECW9wD18XoINNQ8=w600",
+  "cover": "/img/htxb/cu-ngo-dream-home-la-dieu-khong-the.webp",
   "sample": "https://drive.google.com/file/d/1R7whuYfiOGUN0BfqbqwgugXYUfEdhA1z/view",
   "desc": [
    "Cứ ngỡ Dream Home là điều không thể là hồi ký chân thực và đầy cảm xúc của Tram Nguyen về hành trình dài gần hai thập kỷ của một gia đình Việt Nam – từ hai người trẻ với một chiếc vali và những lá thư báo trúng tuyển đại học ở Phần Lan, đến bốn người cùng đóng gói cuộc sống để chuyển tiếp sang Hà Lan.",
@@ -2761,7 +2833,8 @@ export const htxb = [
    "“Mua vali cho một chuyến đi còn chưa chắc chắn. Nhưng có lẽ tuổi trẻ là như thế. Người ta tin trước cả khi có lý do để tin.”",
    "“Chiếc vali ấy đã đi cùng chúng tôi lâu hơn bất kỳ ngôi nhà nào.”"
   ],
-  "reviews": []
+  "reviews": [],
+  "topic": "V"
  },
  {
   "slug": "nhung-dua-tre-cua-nong-truong-bo",
@@ -2777,7 +2850,7 @@ export const htxb = [
   "isbn": "978-632-05-1781-7",
   "month": 9,
   "year": 2026,
-  "cover": "https://lh3.googleusercontent.com/d/1PRODkX0J7leVs_W6O5PQmM_Bv-C29wZb=w600",
+  "cover": "/img/htxb/nhung-dua-tre-cua-nong-truong-bo.webp",
   "sample": "https://drive.google.com/file/d/1xc7zwEg_4_C4mSwIhibiYJ45E8WHNpOR/view",
   "desc": [
    "Những đứa trẻ của nông trường bò là tập truyện ngắn gồm 30 truyện, tái hiện tuổi thơ của những đứa trẻ lớn lên tại một nông trường bò ở Tây Nguyên vào cuối những năm 1980 và đầu những năm 1990. Dưới góc nhìn của nhân vật “tôi”, tác phẩm đưa người đọc trở về một miền ký ức mộc mạc, nơi tuổi thơ gắn liền với những mái nhà tranh, đàn bò, ruộng mía, con đường đất đỏ, tiếng kẻng gọi đàn trong đêm, những trò chơi dân dã và tình làng nghĩa xóm chân chất.",
@@ -2808,7 +2881,8 @@ export const htxb = [
    "“Ngày ấy tôi không hiểu vì sao. Mãi sau này mới biết, vụ mía năm đó của má chỉ còn thu được phân nửa. Tôi với mấy đứa bạn lượm những trái ổi non rụng đầy gốc rồi chia nhau ăn. Đứa nào cũng cười vì được ‘ăn miễn phí’. Chỉ có người lớn chẳng ai nhặt lấy một trái. Họ cứ đứng nhìn về những vườn mía ngoài triền đồi. Ngày ấy, chúng tôi chỉ thấy những trái ổi. Người lớn thì thấy cả một mùa mía đã mất.”",
    "“Lúc ấy tôi thật sự tin rằng má thích ăn khoai hơn ăn cơm. Sau này lớn lên… tôi mới hiểu.”"
   ],
-  "reviews": []
+  "reviews": [],
+  "topic": "V"
  },
  {
   "slug": "binh-an-khong-den-tu-long-tin",
@@ -2824,7 +2898,7 @@ export const htxb = [
   "isbn": "978-632-03-2295-4",
   "month": 10,
   "year": 2026,
-  "cover": "https://lh3.googleusercontent.com/d/1TD7qr_f6JvbTHXJVAXxkmiO_2ctc_4N-=w600",
+  "cover": "/img/htxb/binh-an-khong-den-tu-long-tin.webp",
   "sample": "https://drive.google.com/file/d/1w3kvrOO3lG4ER-ghHLA0cpjWK_NJPbyd/view",
   "desc": [
    "Bình an không đến từ lòng tin là cuốn sách đan xen giữa trải nghiệm cá nhân của một doanh nhân và góc nhìn của một tiến sĩ tâm lý học ứng dụng. Từ những va đập rất thật trên thương trường - niềm tin bị đặt nhầm chỗ, mối quan hệ tưởng bền chặt rồi rạn nứt, khủng hoảng truyền thông - tác giả nhận ra: bình an không đến từ việc tin rằng sẽ không ai phản bội mình, mà đến từ việc bản thân vẫn đủ vững vàng ngay cả khi điều ấy xảy ra.",
@@ -2852,7 +2926,8 @@ export const htxb = [
    "“Bạn sẽ học cách phân biệt lòng tốt với sự dễ dãi. Bạn sẽ học cách phân biệt từ bi với dung túng. Bạn sẽ học cách phân biệt tin tưởng với trao quyền vô điều kiện.”",
    "“Ánh sáng lớn nhất không bao giờ đến từ việc chờ người khác thay đổi hay chờ thế giới công nhận mình đúng. Nó đến từ khoảnh khắc bạn cầm ngọn đuốc ấy lên và tự soi vào tâm mình.”"
   ],
-  "reviews": []
+  "reviews": [],
+  "topic": "T"
  },
  {
   "slug": "mot-doi-chua-ke",
@@ -2868,7 +2943,7 @@ export const htxb = [
   "isbn": "978-632-02-1564-5",
   "month": 10,
   "year": 2026,
-  "cover": "https://lh3.googleusercontent.com/d/1Tvx5rcfKwFpeTBo0k-1JLpzbEzjRQ5vb=w600",
+  "cover": "/img/htxb/mot-doi-chua-ke.webp",
   "sample": "https://drive.google.com/file/d/195dj7Ouj4zT38GIZ8-m2uWVSVeeNiDm5/view",
   "desc": [
    "Một đời chưa kể là câu chuyện về một người đàn ông đã dành gần cả cuộc đời để cố trở thành người tốt hơn thế hệ trước mình. Qua lời kể của người con gái út, cuốn sách không phải để kết tội một người cha tồi, cũng không dùng nghèo khó hay tuổi thơ bất hạnh để bào chữa cho những tổn thương đã gây ra. Đây là hành trình hiểu - hiểu rằng cha mẹ không bắt đầu cuộc đời họ từ ngày chúng ta được sinh ra. Họ lớn lên trong một căn nhà khác, dưới bàn tay của những người lớn khác, rồi mang theo vào gia đình mình cả những điều tốt đẹp lẫn những điều chưa bao giờ được gọi tên.",
@@ -2895,7 +2970,8 @@ export const htxb = [
    "“Không phải ba thương cháu nhiều hơn thương con. Chỉ là đến lúc ấy, ba mới học được cách thương. Và khi ba học được, chúng tôi đã lớn.”",
    "“Tôi viết cho người con từng tổn thương. Cho người vợ từng im lặng. Và cho cả những người cha — bởi trước khi làm cha, họ cũng từng là những đứa trẻ.”"
   ],
-  "reviews": []
+  "reviews": [],
+  "topic": "V"
  },
  {
   "slug": "su-ky-ceo-group",
@@ -2911,7 +2987,7 @@ export const htxb = [
   "isbn": "978-632-02-1582-9",
   "month": 10,
   "year": 2026,
-  "cover": "https://lh3.googleusercontent.com/d/15nGhdPzNsY0ngICP6urnbgaNfG9PVIJ9=w600",
+  "cover": "/img/htxb/su-ky-ceo-group.webp",
   "sample": "https://drive.google.com/file/d/1uzCEsdSNO2Fk6isggYvtiov3JaOBnpM-/view",
   "desc": [
    "Cuốn sách tái hiện toàn bộ hành trình 25 năm hình thành, bứt phá và phát triển của Tập đoàn CEO (CEO Group). Tác phẩm bắt đầu bằng Phần Mở đầu điểm lại 25 dấu mốc lịch sử, hệ sinh thái và bản sắc thương hiệu qua các thời kỳ. Phần I ghi lại 25 câu chuyện kể mang tính hồi ký của Nhà sáng lập, chia sẻ chân thực về những ngày đầu khởi nghiệp, các quyết định bước ngoặt, bài học quản trị và cả những thử thách, biến cố đã trải qua. Phần II đi sâu vào quá trình kiến tạo hệ sinh thái đa ngành của tập đoàn gồm các thương hiệu trụ cột như CEOHomes, CEOOffice, Sonasea, CEOCons, CEOZone và CEOEdu. Phần III và IV khắc họa văn hóa doanh nghiệp, trách nhiệm xã hội, 10 nguyên tắc quản trị cốt lõi, cùng nền móng tài sản, uy tín và sự ghi nhận của Nhà nước sau một tư thế 25 năm. Cuối cùng, Phần V và Phần kết tập hợp góc nhìn của các đối tác, nhân viên, cựu nhân viên đồng hành, đồng thời mở ra định hướng “Khát vọng 2045” hướng tới sự phát triển bền vững."
@@ -2935,7 +3011,8 @@ export const htxb = [
   "quotes": [
    "THÔNG TIN KHÁC VỀ TÁC GIẢ/TÁC PHẨM [các thông tin, sự kiện thú vị, gây sốc/ tò mò/ lôi cuốn… độc giả - nếu có]"
   ],
-  "reviews": []
+  "reviews": [],
+  "topic": "K"
  },
  {
   "slug": "vung-buoc-len-duong",
@@ -2951,7 +3028,7 @@ export const htxb = [
   "isbn": "978-632-02-1502-7",
   "month": 10,
   "year": 2026,
-  "cover": "https://lh3.googleusercontent.com/d/1HoMlO9f_lpiYQuv4alqw_Pr47UeWH4xg=w600",
+  "cover": "/img/htxb/vung-buoc-len-duong.webp",
   "sample": "https://drive.google.com/file/d/1tpxTiB68JSvGDTiZIAzIDe-NYYm1MMrK/view",
   "desc": [
    "Vững bước lên đường là cẩm nang hướng dẫn hành hương đến các thánh tích Phật giáo của Dzongsar Jamyang Khyentse – bậc thầy Phật giáo Tây Tạng nổi tiếng với cách trình bày sâu sắc, thực tế và đầy chất hài hước. Cuốn sách không chỉ giới thiệu lịch sử và ý nghĩa của các thánh tích quan trọng như Lâm-tỳ-ni, Bồ-đề Đạo-tràng, Vườn Lộc Uyển (Sarnath) và Câu-thi-na, mà còn chỉ ra cách biến mỗi chuyến hành hương thành cơ hội tích lũy công đức, thanh tịnh tâm thức và nuôi dưỡng bồ-đề tâm.",
@@ -2979,7 +3056,8 @@ export const htxb = [
    "“Đừng mang đôi bốt đó đi!” bức tượng ra lệnh. “Hãy để chúng ở nguyên vị trí cũ. Chúng được Ben xứ Kongpo gửi gắm cho ta đó!”",
    "“Hỡi vị hành giả Đại Bồ-tát, Sứ mệnh lợi lạc chúng sinh của Ngài tại Mông Cổ đã hoàn thành. Giờ đây Ngài phải mau chóng quay trở lại Ngũ Đài Sơn. — Văn Thù”"
   ],
-  "reviews": []
+  "reviews": [],
+  "topic": "D"
  },
  {
   "slug": "tu-duy-quan-tri-truong-mam-non-thanh-cong",
@@ -2995,7 +3073,7 @@ export const htxb = [
   "isbn": "978-632-640-133-2",
   "month": null,
   "year": null,
-  "cover": "https://lh3.googleusercontent.com/d/1d_ajmJp_LGldbHd4PVrs4cdW1IO4rbOe=w600",
+  "cover": "/img/htxb/tu-duy-quan-tri-truong-mam-non-thanh-cong.webp",
   "sample": "https://drive.google.com/file/d/1XelcPF2wWQSdi9UkhKrsR40FYRKIsGGo/view",
   "desc": [
    "Tư duy quản trị trường mầm non thành công là cẩm nang quản trị thực chiến được đúc kết từ hơn 10 năm trực tiếp vận hành, tư vấn và đồng hành cùng hàng nghìn cơ sở giáo dục mầm non trên khắp cả nước của đội ngũ chuyên gia Qibi Academy. Tác phẩm giải quyết triệt để nghịch lý phổ biến của các nhà sáng lập trường mầm non tư thục: xuất phát điểm bằng tình yêu trẻ và sự tận tâm với nghề, nhưng lại loay hoay, kiệt sức, thậm chí rơi vào khủng hoảng dòng tiền khi vận hành trường bằng cảm tính và kinh nghiệm cá nhân.",
@@ -3025,7 +3103,8 @@ export const htxb = [
    "3.  “Tình yêu giúp chúng ta bắt đầu một ngôi trường, nhưng chỉ có tư duy quản trị mới giúp ngôi trường ấy phát triển.”",
    "4.  “Đừng đầu tư nhiều hơn cho việc được biết đến. Hãy đầu tư nhiều hơn để trở nên đáng được lựa chọn.”"
   ],
-  "reviews": []
+  "reviews": [],
+  "topic": "G"
  },
  {
   "slug": "co-mot-lop-nguoi-nhu-the",
@@ -3041,7 +3120,7 @@ export const htxb = [
   "isbn": "978-632-02-1128-9",
   "month": 11,
   "year": 2026,
-  "cover": "https://lh3.googleusercontent.com/d/1Rk0b8W0qRvvsclG2uhKzrM0BlSm03Gyq=w600",
+  "cover": "/img/htxb/co-mot-lop-nguoi-nhu-the.webp",
   "sample": "https://drive.google.com/file/d/1qDQMV1G4CQ5JCtb02LVhO2KCzS_shZYt/view",
   "desc": [
    "Có một lớp người như thế! là cuốn hồi ký chân thực, giàu cảm xúc của GS.TS. Vũ Trọng Hồng - nhà khoa học đầu ngành thủy lợi, nguyên Thứ trưởng Bộ Thủy lợi, nguyên Thứ trưởng Bộ Nông nghiệp và Phát triển nông thôn. Tác phẩm tái hiện hành trình trưởng thành đầy gian khổ nhưng kiêu hãnh của một cậu bé Hà Nội tản cư lên vùng trung du Phú Thọ từ đêm Toàn quốc kháng chiến 19/12/1946, để rồi từng bước vượt qua đói nghèo, bom đạn, trở thành chiến sĩ phục vụ chiến dịch Điện Biên Phủ, cán bộ kỹ thuật, giảng viên đại học, nghiên cứu sinh tại Liên Xô và nhà lãnh đạo cấp cao của ngành nông nghiệp - thủy lợi Việt Nam.",
@@ -3071,7 +3150,8 @@ export const htxb = [
    "3.  “Dù kháng chiến gian khổ, ác liệt đến đâu. Dù thân phận mẹ con mình trôi giạt đến đâu, chúng ta vẫn phải tìm cách để sống!”",
    "4.  “Trên mặt trận, biết bao nhiêu công việc thầm lặng, không ai có thể đếm được. Và cũng không ai mong được người khác nhắc lại, bởi mục tiêu cuối cùng là chiến thắng và được sống trở về.”"
   ],
-  "reviews": []
+  "reviews": [],
+  "topic": "V"
  },
  {
   "slug": "luc-nham-bao-menh-thuat",
@@ -3087,7 +3167,7 @@ export const htxb = [
   "isbn": "978-632-02-1705-2",
   "month": 11,
   "year": 2026,
-  "cover": "https://lh3.googleusercontent.com/d/18BAhveqUchOwVIMTil28y9HNREx-tNqC=w600",
+  "cover": "/img/htxb/luc-nham-bao-menh-thuat.webp",
   "sample": "https://drive.google.com/file/d/1pp3HNGeldYfIfwo4zyZjjealP9sTCF6H/view",
   "desc": [
    "Lục Nhâm Bảo Mệnh Thuật là cuốn cẩm nang thực hành thuật Thiên Y (“Trò chơi Sức Khỏe”) do Đông y sĩ Trần Tấn Phước (Thầy lang Phước) đúc kết và hệ thống hóa dựa trên nền tảng Thiên văn Y học Phương Đông (Ngũ Vận Lục Khí) kết hợp với phép tính Lục Nhâm Tiểu Độn. Thay vì tiếp cận theo lối điều trị y khoa phức tạp, cuốn sách mở ra một nghệ thuật cân bằng năng lượng tự nhiên ngay trên 5 ngón tay - đơn giản, ít tốn kém và ai cũng có thể tự thực hiện như một “trò chơi” chăm sóc sức khỏe chủ động hằng ngày.",
@@ -3118,7 +3198,8 @@ export const htxb = [
    "“15% tuy là rất nhỏ, nhưng đôi khi, thiếu từng đó lại quyết định tới kết quả cuối cùng. Cho nên, đừng coi thường 15% của Thiên Y, cũng đừng xem trọng như biện pháp thay thế. Cách tốt nhất là: Trong lúc sử dụng Y học chính thống, hãy kết hợp thêm Thiên Y.”",
    "“Trước khi cầm cuốn sách này, có lẽ năm ngón tay chỉ là những đường nét quen thuộc. Giờ đây, chúng đã trở thành một bản đồ vận khí sống động - nơi Lục Nhâm, Lục Khí, Ngũ Vận, Ngũ Hành giao thoa.”"
   ],
-  "reviews": []
+  "reviews": [],
+  "topic": "S"
  },
  {
   "slug": "tinh-toan-nhu-cau-hoach-dinh-bao-hiem-va-huu-tri",
@@ -3134,7 +3215,7 @@ export const htxb = [
   "isbn": "978-632-640-247-6",
   "month": 11,
   "year": 2026,
-  "cover": "https://lh3.googleusercontent.com/d/1lB4OE4-8kiY4Lq7gQzbo-G9Zo9gZjsQl=w600",
+  "cover": "/img/htxb/tinh-toan-nhu-cau-hoach-dinh-bao-hiem-va-huu-tri.webp",
   "sample": "https://drive.google.com/file/d/19HU1QcgVlHLffvk1SHVkyjVy-ITIpixR/view",
   "desc": [
    "Tính toán nhu cầu, hoạch định bảo hiểm và hưu trí của TS. Nguyễn Thành Hưng là cuốn cẩm nang thực hành chuyên sâu giúp chuyển dịch tư duy nghề nghiệp của người làm bảo hiểm từ “đại lý bán sản phẩm” sang “Chuyên viên Hoạch định Tài chính Cá nhân dựa trên nhu cầu” (Needs-based Consultant). Thay vì chạy theo những chiêu thức chốt hợp đồng bằng mọi giá, cuốn sách cung cấp bộ khung lý thuyết kinh tế học, tài chính hành vi và toán học bảo hiểm chuẩn mực quốc tế để người tư vấn cùng khách hàng lượng hóa chính xác “khoảng trống tài chính” của từng gia đình.",
@@ -3161,7 +3242,8 @@ export const htxb = [
    "“Nếu một tư vấn viên đề xuất giải pháp khi chưa phân tích nhu cầu thì giống như một bác sĩ kê đơn điều trị mà không biết gì về các triệu chứng của bệnh nhân.”",
    "“Bảo hiểm sinh mạng không sinh ra để cạnh tranh tỷ suất sinh lời với đất đai hay ngân hàng, mà sinh ra để làm chiếc móng giữ vững dòng tiền, bảo vệ mạng sống và thu nhập của người trụ cột khỏi rủi ro.”"
   ],
-  "reviews": []
+  "reviews": [],
+  "topic": "F"
  },
  {
   "slug": "nuoi-day-con-bang-su-thau-hieu",
@@ -3177,7 +3259,7 @@ export const htxb = [
   "isbn": "978-632-05-2404-4",
   "month": 12,
   "year": 2026,
-  "cover": "https://lh3.googleusercontent.com/d/1Xn0rrrJmJgBjSR-LGWj9oIFBpCHN1ENZ=w600",
+  "cover": "/img/htxb/nuoi-day-con-bang-su-thau-hieu.webp",
   "sample": "https://drive.google.com/file/d/1jNbM_IIiBFDpz-VxeQaLcMepB4XZL_77/view",
   "desc": [
    "Nuôi dạy con bằng sự thấu hiểu là cẩm nang đồng hành thiết thực dành cho các bậc cha mẹ có con trong độ tuổi vàng 0–6 tuổi, được đúc kết từ hơn 10 năm kinh nghiệm trực tiếp làm việc tại hệ thống giáo dục mầm non (Kita) ở Đức của chuyên gia Nguyễn Thị Bích Nguyệt (Erzieherin). Thay vì đưa ra một công thức nuôi con cứng nhắc hay khuôn mẫu hoàn hảo, cuốn sách giúp cha mẹ thay đổi góc nhìn: đằng sau mỗi tiếng khóc, cơn ăn vạ hay hành vi “bướng bỉnh” của trẻ luôn là một thông điệp và nhu cầu chính đáng đang chờ được người lớn lắng nghe.",
@@ -3207,7 +3289,8 @@ export const htxb = [
    "3.  “Với trẻ nhỏ, chơi không phải là khoảng thời gian nghỉ ngơi sau khi học. Chơi chính là cách trẻ học.”",
    "4.  “Giúp trẻ không phải là làm thay trẻ tất cả, mà là tạo điều kiện để trẻ tự làm trong khả năng của mình.”"
   ],
-  "reviews": []
+  "reviews": [],
+  "topic": "S"
  },
  {
   "slug": "the-gioi-vi-sao",
@@ -3223,7 +3306,7 @@ export const htxb = [
   "isbn": "978-632-00-7699-4",
   "month": 12,
   "year": 2026,
-  "cover": "https://lh3.googleusercontent.com/d/15V-GmKWZMVloEFoIpeGTKrIYU7Ay2VcS=w600",
+  "cover": "/img/htxb/the-gioi-vi-sao.webp",
   "sample": "https://drive.google.com/file/d/10h3o8RrEGuvTiVv-6kCGRTON_nkjP-XR/view",
   "desc": [
    "Thế giới Vì Sao của tác giả Nguyễn Văn Hiệp (KBSU ONE) không phải là một cuốn sách đưa ra những lời khuyên sáo rỗng hay một bộ đáp án mẫu có sẵn cho mọi vấn đề. Tác phẩm được thiết kế như một bản đồ tự vấn và thực hành dài hạn gồm 1.323 câu hỏi “Vì sao”, trải rộng qua 12 không gian sống cốt lõi của con người - từ nội tâm, thói quen hằng ngày, bản lĩnh vượt qua nghịch cảnh, giao tiếp, nhân cách, đến nghệ thuật lãnh đạo đội ngũ, kiến tạo thịnh vượng, phụng sự di sản và sự tỉnh thức của một đời người.",
@@ -3252,7 +3335,8 @@ export const htxb = [
    "3.  “Một điều chỉ thật sự thuộc về ta khi nó đi qua cách ta học, việc ta làm, đời sống ta giữ và giá trị ta có thể trao lại.”",
    "4.  “Người trồng cây không kéo cây lên để cây lớn nhanh hơn. Người dẫn đường không bước thay đôi chân của người đang đi.”"
   ],
-  "reviews": []
+  "reviews": [],
+  "topic": "P"
  },
  {
   "slug": "thu-thi-cung-me",
@@ -3268,7 +3352,7 @@ export const htxb = [
   "isbn": "978-632-05-2567-6",
   "month": 12,
   "year": 2026,
-  "cover": "https://lh3.googleusercontent.com/d/1KUbB6Owa4e-rXs5QnS3i7fxmNZfehjkI=w600",
+  "cover": "/img/htxb/thu-thi-cung-me.webp",
   "sample": "https://drive.google.com/file/d/1JuywyuhzMbqktAElvXHNxqX7p5W656Tx/view",
   "desc": [
    "Thủ thỉ cùng mẹ (Cuốn 1 thuộc bộ sách Một tuổi thơ song ngữ) là cuốn cẩm nang tinh thần ấm áp của tác giả Nguyễn Thị Thu Nương (Mẹ Bí Ngô), đồng hành cùng người mẹ từ khoảnh khắc nhìn thấy chiếc que thử thai hai vạch cho đến ngày em bé tròn một tuổi. Không đặt nặng áp lực dạy con học sớm hay đòi hỏi phát âm chuẩn mực, tác phẩm xuất phát từ một triết lý dịu dàng: tiếng Việt là gốc rễ, là ngôi nhà yêu thương, còn tiếng Anh chỉ là một ô cửa sổ mở thêm để mẹ thủ thỉ với con và vỗ về chính tâm hồn mình.",
@@ -3297,7 +3381,8 @@ export const htxb = [
    "3.  “Một tuổi thơ song ngữ không bắt đầu từ những tấm thẻ học. Mà bắt đầu từ một người mẹ trò chuyện với con.”",
    "4.  “Tấm gương phản chiếu một dáng hình mới. Trái tim vẫn nhận ra đó là mình.”"
   ],
-  "reviews": []
+  "reviews": [],
+  "topic": "S"
  },
  {
   "slug": "khoi-nghiep-thuc-chien",
@@ -3313,7 +3398,7 @@ export const htxb = [
   "isbn": "978-632-02-0770-1",
   "month": null,
   "year": null,
-  "cover": "https://lh3.googleusercontent.com/d/1LHiVNDODgCxIDdrlGKCMqhhCbKD40Rl6=w600",
+  "cover": "/img/htxb/khoi-nghiep-thuc-chien.webp",
   "sample": "https://drive.google.com/file/d/10uOTqPEHjHYJ-XrUbjo3CRRWkRdNF7cr/view",
   "desc": [
    "Khởi nghiệp thực chiến là cuốn sách cung cấp những kiến thức nền tảng về khởi nghiệp dưới góc nhìn của một người vừa làm công tác giảng dạy, vừa trực tiếp xây dựng và vận hành doanh nghiệp trong nhiều năm. Thay vì tập trung vào các câu chuyện truyền cảm hứng hay những mô hình khởi nghiệp công nghệ quy mô lớn, cuốn sách hướng đến việc giúp người đọc hiểu rõ các bước cần thiết để biến một ý tưởng kinh doanh thành một doanh nghiệp hoạt động thực tế.",
@@ -3347,7 +3432,8 @@ export const htxb = [
    "“Khởi nghiệp không phải là con đường làm giàu nhanh chóng, mà là một quá trình dài hạn đòi hỏi sự kiên trì, kỷ luật và tinh thần học hỏi liên tục.”"
   ],
   "quotes": [],
-  "reviews": []
+  "reviews": [],
+  "topic": "K"
  },
  {
   "slug": "binh-luan-luat-bao-ve-du-lieu-ca-nhan",
@@ -3407,7 +3493,8 @@ export const htxb = [
    "Nội dung liên quan đồng thời đến pháp luật, quản trị doanh nghiệp, an ninh mạng, công nghệ thông tin và bảo vệ quyền riêng tư. Điều này giúp cuốn sách không chỉ phục vụ giới luật học mà còn có khả năng tiếp cận nhóm độc giả làm công tác quản lý, vận hành và tuân thủ tại doanh nghiệp."
   ],
   "quotes": [],
-  "reviews": []
+  "reviews": [],
+  "topic": "F"
  },
  {
   "slug": "bui",
@@ -3423,7 +3510,7 @@ export const htxb = [
   "isbn": "978-632-639-016-2",
   "month": null,
   "year": null,
-  "cover": "https://lh3.googleusercontent.com/d/15QfQWIve7qkNN8aJ79zqYikS3zni1n6x=w600",
+  "cover": "/img/htxb/bui.webp",
   "sample": "https://drive.google.com/file/d/1WDYju0orDao7KkbCWnkTc-tJjMJVDaEt/view",
   "desc": [
    "Bụi là tập thơ gồm nhiều bài thơ ngắn, được chia thành ba phần: Bờ ruộng, Lề đường và Và một nơi nào đó… khác. Thông qua những lát cắt đời sống, tác giả tái hiện sự chuyển dịch từ không gian làng quê đến đô thị, rồi mở rộng sang những không gian xa lạ, có phần siêu thực, nơi ký ức, hiện thực và trí tưởng tượng đan xen.",
@@ -3446,7 +3533,8 @@ export const htxb = [
   "bio": [],
   "highlights": [],
   "quotes": [],
-  "reviews": []
+  "reviews": [],
+  "topic": "V"
  },
  {
   "slug": "chap-tay-dung-thang",
@@ -3462,7 +3550,7 @@ export const htxb = [
   "isbn": "978-632-02-1673-4",
   "month": null,
   "year": null,
-  "cover": "https://lh3.googleusercontent.com/d/1zbY80A7Tw4IVaABdMRxTyLEFTekXfMlx=w600",
+  "cover": "/img/htxb/chap-tay-dung-thang.webp",
   "sample": "https://drive.google.com/file/d/1aqOewxAynrnj-xMp7wOS9dAH5x3cpaF4/view",
   "desc": [
    "Chắp tay & Đứng thẳng bàn về tư duy quản trị và vận hành ngành F&B (dịch vụ ẩm thực và đồ uống), với trọng tâm là xây dựng một hệ thống có khả năng hoạt động ổn định, duy trì chất lượng dịch vụ và phát triển bền vững, thay vì phụ thuộc vào năng lực của một vài cá nhân.",
@@ -3504,7 +3592,8 @@ export const htxb = [
    "Lợi nhuận không chỉ đến từ việc tăng doanh thu mà còn từ việc nhận diện và loại bỏ những điểm thất thoát."
   ],
   "quotes": [],
-  "reviews": []
+  "reviews": [],
+  "topic": "K"
  },
  {
   "slug": "cong-thuc-ao-dai-ly-vuong",
@@ -3520,7 +3609,7 @@ export const htxb = [
   "isbn": "978-632-02-0892-0",
   "month": null,
   "year": null,
-  "cover": "https://lh3.googleusercontent.com/d/1mhMJedwoS1xUsjcovtKHggZuFcTEDI3g=w600",
+  "cover": "/img/htxb/cong-thuc-ao-dai-ly-vuong.webp",
   "sample": "https://drive.google.com/file/d/1LaTrN2WFXf9Ev45rgu-gbsReUo557lsZ/view",
   "desc": [
    "Công thức Áo dài ly vuông không chỉ là một giáo trình chuyên môn về kỹ thuật cắt may, mà còn là hành trình ghi lại dấu ấn sáng tạo của NTK Đỗ Trịnh Hoài Nam trong gần 40 năm gắn bó với tà áo dài Việt. Phần mở đầu của cuốn sách giới thiệu những bộ sưu tập Áo dài ly vuông tiêu biểu do tác giả thiết kế, từng xuất hiện tại nhiều chương trình nghệ thuật, tuần lễ thời trang và sự kiện văn hóa – ngoại giao trọng đại trong nước và quốc tế. Qua đó, độc giả có cơ hội nhìn lại quá trình hình thành và phát triển của phong cách Áo dài ly vuông, đồng thời cảm nhận cách những nguyên lý kỹ thuật được chuyển hóa thành các thiết kế mang giá trị thẩm mỹ và bản sắc văn hóa. Tiếp nối phần dẫn nhập là hệ thống kiến thức được trình bày bài bản, từ tư duy thiết kế, phương pháp lấy số đo, dựng rập, xử lý đường ly, cắt may, hoàn thiện sản phẩm đến kiểm soát chất lượng. Với cách kết hợp giữa câu chuyện nghề, hình ảnh các tác phẩm tiêu biểu và hướng dẫn thực hành chi tiết, cuốn sách vừa truyền cảm hứng về giá trị của áo dài Việt, vừa cung cấp một hệ thống công thức có tính ứng dụng cao dành cho người học, người làm nghề và những ai mong muốn gìn giữ, phát triển di sản áo dài bằng tri thức.",
@@ -3587,7 +3676,8 @@ export const htxb = [
   "reviews": [
    "Ngay từ khi ra mắt, Công thức Áo dài ly vuông đã nhận được sự quan tâm của giới văn hóa, thời trang và đào tạo nghề. Nhiều cơ quan báo chí đánh giá đây là công trình tiên phong trong việc hệ thống hóa kỹ thuật cắt may áo dài thành một tài liệu chuyên môn, góp phần chuẩn hóa tri thức nghề và mở ra hướng tiếp cận mới cho công tác đào tạo, bảo tồn và phát triển giá trị của áo dài Việt Nam.",
    "(Báo Văn Hóa, VietnamPlus, Tạp chí Mỹ thuật, 24h)"
-  ]
+  ],
+  "topic": "D"
  },
  {
   "slug": "fast-start",
@@ -3603,7 +3693,7 @@ export const htxb = [
   "isbn": "978-632-630-792-4",
   "month": null,
   "year": null,
-  "cover": "https://lh3.googleusercontent.com/d/140nw3CPjodvHK806oq-YhZYO_VtDhWak=w600",
+  "cover": "/img/htxb/fast-start.webp",
   "sample": "https://drive.google.com/file/d/1DjZAPxhONvBJJHV8SQbLoub41pQl1_gv/view",
   "desc": [
    "FAST Start – Bẫy thành công là một tiểu thuyết kinh doanh xoay quanh hành trình chuyển đổi của Bình Lê – một doanh nhân bất động sản tại TP. Hồ Chí Minh. Bình là mẫu doanh nhân có năng lực cá nhân mạnh: giỏi bán hàng, có quan hệ rộng, am hiểu thị trường và có khả năng trực tiếp tạo ra doanh thu. Tuy nhiên, chính những thế mạnh đó lại trở thành giới hạn khi doanh nghiệp phát triển đến một quy mô nhất định.",
@@ -3644,7 +3734,8 @@ export const htxb = [
    "3. Hệ thống được đặt đối lập với “chủ nghĩa anh hùng”"
   ],
   "quotes": [],
-  "reviews": []
+  "reviews": [],
+  "topic": "K"
  },
  {
   "slug": "gia-nhu-toi-biet-som-hon-ve-thue-va-ke-toan",
@@ -3660,7 +3751,7 @@ export const htxb = [
   "isbn": "978-632-630-683-5",
   "month": null,
   "year": null,
-  "cover": "https://lh3.googleusercontent.com/d/1mAjihlH0_79C54jGLO7G01Noa5UpGktX=w600",
+  "cover": "/img/htxb/gia-nhu-toi-biet-som-hon-ve-thue-va-ke-toan.webp",
   "sample": "https://drive.google.com/file/d/1kHlFzNx6T3qgUe2pYXGSivdM61sGZMsk/view",
   "desc": [
    "Giá như tôi biết sớm hơn về thuế và kế toán không phải là một cuốn sách dạy nghiệp vụ kế toán hay hướng dẫn kê khai thuế. Ẩn sau chủ đề thuế và kế toán, tác giả thực chất đang bàn về một vấn đề lớn hơn: năng lực quản trị của người chủ doanh nghiệp. Qua gần hai mươi chương sách, tác giả cho rằng phần lớn những khoản truy thu, xử phạt hay khủng hoảng tài chính của doanh nghiệp vừa và nhỏ không bắt nguồn từ hành vi cố ý vi phạm, mà xuất phát từ những nhận thức sai kéo dài trong quá trình điều hành. Người chủ thường tập trung vào bán hàng, tăng trưởng doanh thu và giao toàn bộ công việc kế toán cho nhân viên hoặc đơn vị dịch vụ, trong khi lại thiếu hiểu biết về các con số phản ánh sức khỏe thực sự của doanh nghiệp. Chính khoảng trống trong tư duy quản trị ấy khiến nhiều rủi ro âm thầm tích lũy cho đến khi bùng phát thành những tổn thất lớn.",
@@ -3684,7 +3775,8 @@ export const htxb = [
    "Ngoài ra, tác giả còn lựa chọn cấu trúc đi từ nhận thức đến hành động. Cuốn sách không bắt đầu bằng các quy định pháp luật mà đi từ việc thay đổi tư duy, sau đó mới giải thích các quy trình, chỉ ra những sai lầm phổ biến và cuối cùng là hướng người đọc tới tư duy quản trị. Đây là cấu trúc hợp lý đối với một cuốn sách dành cho doanh nhân vì giúp người đọc hiểu \"vì sao\" trước khi biết \"làm thế nào\"."
   ],
   "quotes": [],
-  "reviews": []
+  "reviews": [],
+  "topic": "F"
  },
  {
   "slug": "ky-luat-de-tu-do",
@@ -3700,7 +3792,7 @@ export const htxb = [
   "isbn": "978-632-02-1157-9",
   "month": null,
   "year": null,
-  "cover": "https://lh3.googleusercontent.com/d/1JOjFMOjpwgsE79k_8ZtCTjhbOlLq_yw2=w600",
+  "cover": "/img/htxb/ky-luat-de-tu-do.webp",
   "sample": "https://drive.google.com/file/d/1Mim9rJHuTm0LHHO-DzGyL9tpYp2npjCC/view",
   "desc": [
    "Cuốn sách hướng dẫn người đọc xây dựng một cuộc sống kỷ luật từ những hành động nhỏ nhất, với mục tiêu cuối cùng là đạt được sự tự do trong sức khỏe, công việc, tài chính và tinh thần.",
@@ -3738,7 +3830,8 @@ export const htxb = [
    "Kết hợp giữa trải nghiệm thực tế và kiến thức hiện đại: Cuốn sách lồng ghép nhiều ví dụ từ chính tác giả, các doanh nhân, vận động viên và những khái niệm như Dopamine, hình thành thói quen, quản trị thời gian... để giải thích hành vi con người một cách dễ hiểu."
   ],
   "quotes": [],
-  "reviews": []
+  "reviews": [],
+  "topic": "P"
  },
  {
   "slug": "ky-luat-doc-sach",
@@ -3754,7 +3847,7 @@ export const htxb = [
   "isbn": "978-632-630-669-9",
   "month": null,
   "year": null,
-  "cover": "https://lh3.googleusercontent.com/d/17BuMtSmTXF4B20yNNjLmmVxoSHqTMk6O=w600",
+  "cover": "/img/htxb/ky-luat-doc-sach.webp",
   "sample": "https://drive.google.com/file/d/1eNAQJqHJGMgA8SDoIvGZ0JEd0DkSKr2V/view",
   "desc": [
    "Kỷ luật đọc sách không đơn thuần là một cuốn sách khuyến khích mọi người đọc nhiều hơn, mà là một cẩm nang hướng dẫn cách xây dựng hệ thống đọc sách hiệu quả, duy trì kỷ luật đọc mỗi ngày và biến tri thức thành kết quả trong công việc cũng như cuộc sống. Cuốn sách được xây dựng từ chính trải nghiệm của tác giả khi sáng lập cộng đồng Siêu Kỷ Luật 365, nơi mọi người duy trì thói quen đọc sách liên tục mỗi ngày.",
@@ -3794,11 +3887,12 @@ export const htxb = [
    "So với nhiều cuốn sách về văn hóa đọc hoặc phương pháp đọc sách, bản thảo có một số điểm nổi bật:"
   ],
   "quotes": [],
-  "reviews": []
+  "reviews": [],
+  "topic": "P"
  },
  {
   "slug": "lich-su-trung-dong",
-  "title": "Lich su Trung Dong",
+  "title": "Lịch sử Trung Đông",
   "sub": "2000 năm trở lại đây",
   "author": "Bernard Lewis - Nguyễn Thọ Nhân dịch",
   "translator": "",
@@ -3810,7 +3904,7 @@ export const htxb = [
   "isbn": "978-604-340-108-0",
   "month": null,
   "year": null,
-  "cover": "https://lh3.googleusercontent.com/d/1i7uAIYS4EDjPvDzHSmCcf4mQSO73uqe0=w600",
+  "cover": "/img/htxb/lich-su-trung-dong.webp",
   "sample": "",
   "desc": [
    "Cuốn Lịch sử Trung Đông 2.000 năm trở lại đây của Bernard Lewis là một tác phẩm đáng giá, cung cấp cái nhìn sâu sắc về lịch sử phức tạp và giàu bản sắc của khu vực Trung Đông. Tác giả, một nhà sử học và Đông phương học nổi tiếng, đã không tuân theo trình tự thời gian thông thường mà chọn cách tiếp cận theo chủ đề, từ những thay đổi và thách thức đến các cuộc chiến mà Trung Đông đã chứng kiến. Bernard Lewis đã sử dụng kiến thức uyên bác của mình để vẽ nên một bức tranh toàn cảnh về nền văn minh Hồi giáo, từ sự thâm nhập của nền văn minh Tây phương đến cách mà các dân tộc Hồi giáo tiếp nhận và phản ứng với những tiến bộ kỹ thuật và tư tưởng từ thế giới Cơ đốc. Cuốn sách không chỉ là một công cụ học thuật cho các nhà nghiên cứu mà còn là nguồn thông tin quý giá cho bất kỳ ai quan tâm đến lịch sử và văn minh Trung Đông. Nó cung cấp một cái nhìn đa chiều, giúp độc giả hiểu rõ hơn về quá khứ và hiện tại của khu vực này, cũng như những ảnh hưởng của nó đối với các sự kiện thế giới hiện nay.",
@@ -3835,12 +3929,13 @@ export const htxb = [
    "“Sự kiện lớn thứ hai là việc dời trọng tâm của đế quốc La Mã từ Tây sang Đông, từ thành phố Roma (La Mã) sang Constantinople, thành phố mà Constantine lập ra để làm kinh đô của mình. Sau khi Hoàng đế Theodosius qua đời, đế quốc lại tách làm hai phần do hai người con của ông trị vì, một đế quốc Tây phương thủ đô là Roma và một đế quốc Đông phương có thủ đô ở Constantinople. Trong khoảng thời gian tương đối ngắn, đế quốc Tây phương chịu nhiều cuộc xâm lăng của quân man di và bị tiêu diệt. Đế quốc Đông phương khắc phục được mọi khó khăn và tồn tại thêm khoảng 1.000 năm nữa.”",
    "“Sự kiện thứ hai đáng chú ý là việc xuất hiện trên sân khấu lịch sử hòn đảo Tiran nhỏ bé, còn được gọi là Yotabe, nằm ở phía Nam bán đảo Sinai ngay chính giữa eo biển cùng tên Tiran. Trên đảo này hình như có một cộng đồng dân cư từ xưa đã theo nghề buôn bán vãng lai. Sử sách có chép rằng, năm 473 nhiều tù trưởng của đảo này đến thăm Constantinople, có người được xem là bạn, có người được xem là thù của đế quốc. Đôi khi dân cư đảo này được mô tả là người Do Thái nhưng người ta không biết đây là những người Do Thái đến định cư từ trước, những người mới quy theo đạo Do Thái hay những người Do Thái mới đến từ Judaea. Dân trên đảo chuyên buôn bán với phương Nam, nghĩa là dọc theo Biển Đỏ, ban đầu thì họ được độc lập và có xu hướng chống đế quốc By-dăng. Đến thế kỷ VI, khi thương mại trong vùng Biển Đỏ trở nên quan trọng, đế quốc By-dăng giành quyền kiểm soát ở đây và giao cho một vị vua Ghassan quản lý cho thuận tiện. Năm 525 cũng có một số sự kiện quan trọng. Mặc dù người Do Thái trên đảo Tiran-Yotabe bị chinh phục nhưng về phía Nam Biển Đỏ bắt đầu có người Do Thái sinh sống và vua Himyar cũng quy theo đạo Do Thái thành thử lần đầu tiên trên phần Tây Nam bán đảo Arập có một vương quốc Do Thái. Chắc chắn phải có sự phối hợp nào đó mà trên hai đầu Biển Đỏ cùng lúc bất ngờ xuất hiện hai cộng đồng Do Thái, cả hai cùng làm nghề buôn bán trên vùng Biển Đỏ, cả hai cùng theo một chính sách thân Ba Tư và chống By-dăng.”"
   ],
-  "reviews": []
+  "reviews": [],
+  "topic": "X"
  },
  {
   "slug": "21-9-thi-truong-viet-nam-duoc-nang-hang-con-doanh-nghiep-viet-thi-sao",
-  "title": "21/9: thị trường việt nam được “nâng hạng”, còn doanh nghiệp việt thì sao?",
-  "sub": "Chỉ còn vài ngày nữa, ngày 21/9/2026, quyết định nâng hạng thị trường chứng khoán Việt Nam của FTSE Russell chính thức có hiệu lực.",
+  "title": "Sóng cuối",
+  "sub": "",
   "author": "ThS. Nguyễn Thế Trung",
   "translator": "",
   "price": null,
@@ -3851,14 +3946,2694 @@ export const htxb = [
   "isbn": "",
   "month": null,
   "year": null,
-  "cover": "https://lh3.googleusercontent.com/d/1-PjErElT0u4Vxvj7z27WZsWpHOCmXgD0=w600",
+  "cover": "/img/htxb/21-9-thi-truong-viet-nam-duoc-nang-hang-con-doanh-nghiep-viet-thi-sao.webp",
   "sample": "https://drive.google.com/file/d/1xwYCz4XHdcHgt_t23czrq0_dj-7uochh/view",
   "desc": [],
   "readers": [],
   "bio": [],
   "highlights": [],
   "quotes": [],
-  "reviews": []
+  "reviews": [],
+  "topic": "F"
+ },
+ {
+  "slug": "lanh-dao-6-0",
+  "title": "Lãnh đạo 6.0",
+  "sub": "Tương lai đổi mới tổ chức và ngân hàng",
+  "author": "NCS Trần Văn Tuấn",
+  "translator": "",
+  "price": 420000,
+  "pages": "216",
+  "size": "13x20.5",
+  "form": "Bìa mềm tay gấp",
+  "nxb": "Công thương",
+  "isbn": "978-632-612-764-5",
+  "month": null,
+  "year": 2025,
+  "cover": "/img/htxb/lanh-dao-6-0.webp",
+  "sample": "https://drive.google.com/file/d/18fUb6rahJrkouLzQZDVDq-LO9fF6dJ3g/view",
+  "desc": [
+   "Lãnh đạo 6.0 - Tương lai đổi mới tổ chức và ngân hàng tập trung vào sự chuyển dịch của mô hình lãnh đạo trong bối cảnh kỷ nguyên số đầy biến động. Tác phẩm đi sâu vào khái niệm Lãnh đạo 6.0, một mô hình tiên tiến dựa trên bốn trụ cột cốt lõi và tư duy hệ sinh thái nhằm giúp các tổ chức, đặc biệt là trong lĩnh vực ngân hàng, thực hiện chuyển đổi thành công. Cuốn sách trình bày lộ trình chi tiết về số hóa dữ liệu, ứng dụng trí tuệ nhân tạo và xây dựng một môi trường làm việc sáng tạo, nơi lý thuyết, dữ liệu và trực giác hội tụ để tạo nên sức mạnh đột phá. Thông qua việc nhấn mạnh vai trò của nhà lãnh đạo như những người kiến tạo và dẫn dắt thay vì chỉ đơn thuần là người quản lý, cuốn sách truyền tải thông điệp mạnh mẽ về sự cần thiết của việc dám nghĩ, dám làm và dám thay đổi để kiến tạo tương lai cho tổ chức trong nền kinh tế số toàn cầu."
+  ],
+  "readers": [
+   "Các nhà điều hành cấp cao, quản lý cấp trung trong các tổ chức, doanh nghiệp, đặc biệt là trong lĩnh vực tài chính và ngân hàng.",
+   "Những người đang trực tiếp tham gia vào quá trình đổi mới tổ chức, ứng dụng công nghệ và dữ liệu vào vận hành.",
+   "Độc giả quan tâm đến các học thuyết lãnh đạo hiện đại và xu hướng phát triển của ngành ngân hàng trong tương lai."
+  ],
+  "bio": [
+   "NCS Trần Văn Tuấn hiện là Giám đốc Chi nhánh Khánh Hòa – Ngân hàng TMCP Hàng hải Việt Nam (MSB) và là nghiên cứu sinh Tiến sĩ Quản lý Kinh tế.",
+   "Với gần 20 năm gắn bó trong ngành ngân hàng, ông đã trải qua nhiều vị trí quản lý khác nhau, từ chuyên viên đến Giám đốc Chi nhánh, qua đó tích lũy được vốn kinh nghiệm phong phú và thực tiễn. Trên cương vị nhà quản lý, ông đã chứng kiến sự đổi thay mạnh mẽ của ngành tài chính – ngân hàng trong kỷ nguyên số và sự bùng nổ của trí tuệ nhân tạo, nơi mà tư duy hiện đại và khả năng thích ứng nhanh trở thành yếu tố then chốt để phát triển bền vững.",
+   "TS. Trần Trọng Thùy",
+   "Chuyên mảng: Phát triển tổ chức và mô hình hóa chiến lược.",
+   "Tác giả sách:",
+   "Lãnh đạo 6.0: Tương lai đổi mới tổ chức và ngân hàng",
+   "Sếp tốt sếp xấu",
+   "Hành vi tổ chức: Con người, công nghệ và sự thịnh vượng"
+  ],
+  "highlights": [],
+  "quotes": [],
+  "reviews": [
+   "THÔNG TIN KHÁC VỀ TÁC GIẢ/TÁC PHẨM [các thông tin, sự kiện thú vị, gây sốc/ tò mò/ lôi cuốn… độc giả - nếu có]",
+   "Cuốn sách tập trung giải quyết các bài toán đổi mới dành riêng cho ngành ngân hàng – một lĩnh vực đang đứng trước áp lực thay đổi rất lớn.",
+   "Giới thiệu các trụ cột và tư duy hệ sinh thái giúp nhà lãnh đạo thoát khỏi các tư duy quản lý truyền thống để thích nghi với kỷ nguyên AI.",
+   "Đề cao sức mạnh của dữ liệu và AI nhưng không phủ nhận vai trò của trực giác, cảm hứng và đạo đức của người lãnh đạo."
+  ],
+  "topic": "K"
+ },
+ {
+  "slug": "brand-flow-cham-chay-lan-toa",
+  "title": "Brand Flow – Chạm. Chảy. Lan tỏa",
+  "sub": "Tư duy của nước trong xây dựng thương hiệu",
+  "author": "Đặng Thị Hoài An",
+  "translator": "",
+  "price": 250000,
+  "pages": "264",
+  "size": "14.5x20.5",
+  "form": "Bìa cứng áo ôm",
+  "nxb": "Công Thương",
+  "isbn": "978-632-612-338-8",
+  "month": null,
+  "year": 2025,
+  "cover": "/img/htxb/brand-flow-cham-chay-lan-toa.webp",
+  "sample": "https://drive.google.com/file/d/1eBqghKA1B5UUuGFqDitBo0fIHADqE1yX/view",
+  "desc": [
+   "Cuốn sách Brand Flow của tác giả Đặng Thị Hoài An đề xuất một triết lý xây dựng thương hiệu mới, linh hoạt và bền vững, nhằm thay thế tư duy marketing truyền thống đã không còn phù hợp trong bối cảnh hiện đại. Triết lý này ví thương hiệu như nước, không cần \"gồng\" để nổi bật mà chỉ cần chảy đúng dòng để ở lại lâu.",
+   "Có 3 luận điểm đột phá từ cuốn sách Brand Flow",
+   "1. Chuyển từ \"Positioning\" (Định vị) sang \"Motion\" (Dẫn dắt cảm xúc)",
+   "Tư duy cũ: Định vị thương hiệu là tìm \"chỗ đứng\" trong tâm trí người tiêu dùng.",
+   "Brand Flow: Mục tiêu là giúp người tiêu dùng chuyển hóa cảm xúc để giải phóng khỏi những căng thẳng đời thường. Thương hiệu không chỉ bán sản phẩm, mà còn mang lại cảm giác nhẹ nhàng, được thấu hiểu.",
+   "1. Chuyển từ \"Insight\" (Thấu hiểu lý do) sang \"Tension\" (Giải phóng mâu thuẫn)",
+   "Tư duy cũ: Khai mở Insight ẩn sau hành vi mua hàng để thuyết phục khách hàng.",
+   "Brand Flow: Tập trung vào việc giải phóng Tension – những mâu thuẫn nội tâm, lo âu trong cuộc sống của khách hàng. Con người không tìm mua sản phẩm, họ tìm giải pháp để sống nhẹ nhàng hơn.",
+   "2. Chuyển từ \"Communication\" (Truyền thông) sang \"Connection\" (Kết nối)",
+   "Tư duy cũ: Thương hiệu là người nói, truyền tải thông điệp về mình.",
+   "Brand Flow: Khơi thông tâm tư để người tiêu dùng nói thay thương hiệu. Mối quan hệ giữa thương hiệu và khách hàng là một dòng chảy cảm xúc liên tục, không phải là những chiến dịch quảng cáo rời rạc.",
+   "Cuốn sách khẳng định rằng, trong một thế giới mà niềm tin không còn dễ dàng có được, Brand Flow mở ra một cách tiếp cận khác: ít xoay quanh chiến thắng, nhiều tập trung vào sự sống còn. Nó không hứa hẹn sự tăng trưởng thần tốc, mà tập trung vào việc nuôi dưỡng mối quan hệ bền chặt với khách hàng thông qua sự đồng hành và thấu cảm.",
+   "Brand Flow là một lời kêu gọi các thương hiệu hãy từ bỏ việc kiểm soát hành trình khách hàng để trở thành một người bạn đồng hành chân thật trong dòng chảy cuộc sống của họ."
+  ],
+  "readers": [
+   "Chuyên gia Marketing & Thương hiệu: Giám đốc marketing, quản lý thương hiệu và những người làm trong ngành đang tìm kiếm tư duy mới, khác biệt.",
+   "Chủ doanh nghiệp & Founder Start-up: Các nhà lãnh đạo muốn xây dựng một thương hiệu có chiều sâu, bền vững thay vì chạy theo các xu hướng ngắn hạn.",
+   "Những người quan tâm đến sáng tạo & kinh doanh: Sinh viên và người yêu thích tìm hiểu về sự giao thoa giữa kinh doanh, tâm lý học và sáng tạo."
+  ],
+  "bio": [
+   "Đặng Thị Hoài An là một chuyên gia marketing kỳ cựu, từng giữ các vị trí như Chief Marketing Officer (CMO) tại MoMo và M-Services Vietnam, Marketing Head tại Samsung và Shell, với hơn 14 năm kinh nghiệm trong lĩnh vực này. Chị cũng là Co-Founder của Young Marketers, một tổ chức tập trung vào phát triển thế hệ marketer trẻ."
+  ],
+  "highlights": [],
+  "quotes": [
+   "THÔNG TIN KHÁC VỀ TÁC GIẢ/TÁC PHẨM [các thông tin, sự kiện thú vị, gây sốc/ tò mò/ lôi cuốn… độc giả - nếu có]"
+  ],
+  "reviews": [],
+  "topic": "M"
+ },
+ {
+  "slug": "phi-long",
+  "title": "Phi Long",
+  "sub": "",
+  "author": "Vũ Khúc",
+  "translator": "",
+  "price": null,
+  "pages": "",
+  "size": "",
+  "form": "",
+  "nxb": "",
+  "isbn": "",
+  "month": null,
+  "year": 2025,
+  "cover": "/img/htxb/phi-long.webp",
+  "sample": "https://drive.google.com/file/d/1QeZkxz4h6hZTNm0FTP-56Gei89CVC4NK/view",
+  "desc": [
+   "\"Phi Long\" là tác phẩm hư cấu kể về cuộc đời của Nguyễn Việt Hoàng, một người đàn ông từ nghèo khó với tham vọng quyền lực cùng sự nhanh nhạy và liều lĩnh để trở thành ông trùm của một tổ chức tội phạm hùng mạnh. Hoàng thành lập công ty Phi Long, với vẻ ngoài là một doanh nghiệp đa ngành nghề và chấp pháp nghiêm túc, nhưng thực chất là vỏ bọc cho các hoạt động phi pháp. Hắn nổi tiếng tàn nhẫn và mưu mô, sẵn sàng sử dụng mọi thủ đoạn để đạt được mục đích, kể cả các biện pháp trái pháp luật.",
+   "Một nhân vật khác được đề cập đến là Trần Hào Nam, cánh tay đắc lực của Hoàng, người thay hắn thực hiện nhiều phi vụ đen tối.",
+   "Câu chuyện mở đầu với việc Sơn \"chó\" và đồng bọn từ Bắc vào Nam để hoạt động cho vay nặng lãi và đã bị một nhóm người lạ mặt đánh đập tàn bạo.  Sự việc này cho thấy sự tồn tại của một thế lực ngầm mạnh mẽ và có tổ chức tại thành phố Vĩnh An, mà sau này được tiết lộ chính là Phi Long của Hoàng.",
+   "\"Phi Long\" là một câu chuyện về tham vọng, quyền lực, tội ác và những mặt tối trong xã hội. Đây là tác phẩm văn học hư cấu, được viết dựa trên trí tưởng tượng thuần túy của tác giả. Truyện nhằm mục đích giải trí, mọi sự trùng hợp nếu có đều là ngẫu nhiên."
+  ],
+  "readers": [
+   "Người yêu thích thể loại trinh thám, hình sự: Tác phẩm chứa đựng các yếu tố tội phạm  và thế giới ngầm, hấp dẫn những độc giả thích khám phá những mặt tối trong tâm lý con người và xã hội..",
+   "Người quan tâm đến những câu chuyện về tham vọng và quyền lực: Tác phẩm tập trung vào hành trình của nhân vật chính từ nghèo khó đến khi trở thành ông trùm, khai thác sâu sắc về khát vọng quyền lực và những mặt trái của nó.",
+   "Người đọc muốn tìm kiếm sự giải trí."
+  ],
+  "bio": [
+   "Tác giả của các truyện gây tiếng vang về đề tài trinh thám và tội phạm như “Ngôi mộ bí ẩn”, “Ác quỷ”, “Tiếng khóc của đứa trẻ”… “Phi Long” là tác phẩm mới nhất của anh, với quy mô và sự dữ dội lớn hơn nhiều so với trước.",
+   "THÔNG TIN CƠ BẢN",
+   "Số trang: 300",
+   "Bìa: mềm tay gấp",
+   "Khổ sách: 14x20.5cm",
+   "Giá bìa: 160.000đ",
+   "Ngày phát hành dự kiến: 5/2025",
+   "ISBN: 978-632-617-054-2"
+  ],
+  "highlights": [
+   "Về chủ đề:",
+   "Chủ đề về thế giới ngầm, tội phạm có tổ chức và sự tha hóa của một bộ phận xã hội là một chủ đề mang tính thời sự, phản ánh một khía cạnh của xã hội hiện đại.",
+   "Tác phẩm khai thác sự đối lập giữa một doanh nghiệp hợp pháp và thế giới tội phạm ngầm, tạo ra sự hấp dẫn và kịch tính cho câu chuyện.",
+   "Về nội dung:",
+   "Nội dung được triển khai theo từng chương, dẫn dắt người đọc khám phá dần dần các bí mật và mối quan hệ phức tạp giữa các nhân vật.",
+   "Truyện không chỉ tập trung vào nhân vật chính mà còn phát triển các tuyến truyện phụ, mang đến cái nhìn đa chiều về thế giới tội phạm và những người liên quan.",
+   "Tác phẩm kết hợp yếu tố trinh thám (điều tra, tìm kiếm sự thật) và hành động (các pha đấu tranh, bạo lực), tạo nên sự lôi cuốn và hấp dẫn.",
+   "Tác phẩm đề cập đến sự hình thành và phát triển của một tổ chức tội phạm lớn mạnh, từ những bước đi đầu tiên đến khi trở thành một thế lực ngầm đáng gờm."
+  ],
+  "quotes": [
+   "“Sĩ đã chết. Cái chết của gã thật thảm hại. Cách đây ba năm, Hoàng đã giết gã trong một vụ phục kích do đích thân hắn lên kế hoạch cùng với sự trợ giúp đắc lực của Trần “tổng quản” và bộ ba thằng sát thủ Khánh “đen”, Long “cu”, Công “công”. Chúng khéo léo dàn cảnh cái chết của Sĩ như một vụ tai nạn giao thông. Chiếc xe của Sĩ bị ép tông vào vách núi và bốc cháy dữ dội. Hoàng đứng cách đó vài chục mét, bình tĩnh ngắm nhìn cảnh tượng thằng bạn thân thiết năm xưa bị đốt thành tro trong chiếc xe méo mó. Tiếng la hét của Sĩ bị vỏ xe giữ lại và gương mặt của gã chìm khuất trong ánh lửa đỏ rực nhưng Hoàng vẫn có thể cảm nhận được sự kinh hoàng toát lên từ cánh tay vẫy vùng và điều đó khiến cho hắn phấn khích. Hắn đã kiên nhẫn chờ đợi suốt bao nhiêu năm mới thực hiện được lời thề năm xưa. Hắn ngạo mạn đến mức thay vì bỏ trốn đã ở lại gọi xe cứu hỏa đến dập tắt đám cháy và sau đó còn giúp đưa thi thể của Sĩ về nhà trả cho gia đình. Bố mẹ Sĩ vẫn còn sống. Những người đã tận mắt chứng kiến hành động chặt đứt ngón tay út của hắn đều hiểu rằng đây là hành động báo thù và cứ căn cứ vào ánh mắt dữ dội của Hoàng thì rất có khả năng họ sẽ là đối tượng tiếp theo. Trong nỗi lo sợ và thiếu chứng cứ, họ chỉ có thể im lặng cúi đầu, chấp nhận lời giải thích khó tin rằng con trai của họ đã chết vì một giây bất cẩn”.",
+   "“Khánh “đen” gật đầu, gương mặt vẫn giữ được vẻ bình tĩnh mà trong bụng đã hơi hốt. Phi tang tám người cộng thêm thằng lái xe cho Cao Thế Khải đâu phải chuyện đùa? Cách thông thường là buộc đá vứt xuống sông hoặc tìm đại chỗ vắng nào đem chôn, cẩn thận nữa thì đốt, nhưng những cách thức thủ công ấy áp dụng với một người thì được, từng này người thì quá bằng lạy ông tôi ở bụi này. Dân mình có thói tò mò, cho dù đêm hay ngày, cho dù là bà bán nước hay ông xe ôm hễ thấy bọn nào khệ nệ chất lên xe mấy cái bao tải trông có vẻ khả nghi cũng lập tức giương con mắt tinh như cú ra quan sát cho kỳ hết. Thời đại bây giờ, điện thoại thông minh phổ cập đến tận thôn bản, người nào cũng nhăm nhăm cái camera giơ lên để ghi lại các khoảnh khắc giật gân. Sau đó thì bắt đầu phát tán và đồn nhau, chuyện từ người này đến tai người kia, mỗi lúc lại được thêu dệt hoặc bổ sung thêm chút thông tin, cuối cùng cả thành phố thậm chí cả nước đều biết. Chính vì thế mà Khánh “đen” không dám mang những thi thể này ra ngoài quán bar. Bắt buộc phải xử lý ở ngay bên trong”.",
+   "“Nam bỗng cảm thấy sợ hãi. Gã là một kẻ máu lạnh nhưng điều đó không có nghĩa rằng gã không biết sợ. Hoàng là người duy nhất trên đời có sức áp chế đủ mạnh để khiến cho gã phải mất bình tĩnh. Hơn nưa gã nhận thức được rằng mình đã chạy trong mê cung mà Hoàng vẽ ra như kẻ mù lòa. Gã đã bị Hoàng dắt mũi. Gã đã tung hết sức để tấn công và triệt hạ một kẻ thù tưởng tượng trong khi kẻ thù chính vẫn đang ngấm ngầm theo dõi gã từ phía sau”"
+  ],
+  "reviews": [],
+  "topic": "V"
+ },
+ {
+  "slug": "hanh-trinh-volvo",
+  "title": "Hành trình Volvo",
+  "sub": "Gần một thế kỷ đặt con người làm trung tâm",
+  "author": "Dong Anh Pham",
+  "translator": "",
+  "price": 198000,
+  "pages": "248",
+  "size": "14x20.5",
+  "form": "Ruột đen trắng, bìa mềm tay gấp màng co",
+  "nxb": "Công Thương",
+  "isbn": "978-632-612-496-5",
+  "month": null,
+  "year": 2025,
+  "cover": "/img/htxb/hanh-trinh-volvo.webp",
+  "sample": "https://drive.google.com/file/d/1nt9rE5pAhTTn71LZFllgdFyxWZQjw1w9/view",
+  "desc": [
+   "Hành trình Volvo là cuốn sách đầu tiên tại Việt Nam tái hiện đầy đủ và sâu sắc lịch sử gần 100 năm của Volvo – thương hiệu ô tô đến từ Thụy Điển, được mệnh danh là biểu tượng của sự an toàn, bền bỉ và nhân văn.",
+   "Khác với những cuốn sách thiên về kỹ thuật hay doanh số, Hành trình Volvo đưa người đọc bước vào câu chuyện thương hiệu qua lăng kính văn hóa, triết lý và những giá trị nhân sinh. Từ chiếc Jakob ra đời năm 1927 đến dòng SUV điện EX90 hiện đại, hành trình này khắc họa sự kiên định của Volvo với triết lý: “Xe hơi là để phục vụ con người, và con người luôn là trung tâm của mọi thiết kế, đổi mới và công nghệ”.",
+   "Cuốn sách gồm 10 chương, dẫn dắt người đọc từ khởi nguyên của Volvo, câu chuyện phát minh dây đai an toàn 3 điểm, những mẫu xe biểu tượng, triết lý thiết kế Scandinavia, đến định hướng tương lai với mục tiêu xe điện hoàn toàn. Xen giữa những mốc lịch sử là các câu chuyện đầy tính nhân văn: về những kỹ sư lặng thầm, những gia đình được bảo vệ sau tai nạn, và những quyết định “đặt con người lên trên lợi nhuận” làm nên di sản đạo đức của thương hiệu.",
+   "Điểm đặc biệt của cuốn sách là sự kết hợp giữa bức tranh toàn cảnh lịch sử với những lát cắt đời thực: người lái, cộng đồng, những thử nghiệm va chạm, những triết lý quản trị và trách nhiệm xã hội. Người đọc không chỉ thấy một hãng xe, mà còn thấy cách một doanh nghiệp Bắc Âu nhỏ bé đã trở thành biểu tượng toàn cầu về sự an toàn, bền vững và nhân bản."
+  ],
+  "readers": [
+   "Người yêu thích và sở hữu xe Volvo, muốn tìm hiểu sâu về lịch sử và tinh thần thương hiệu.",
+   "Những ai theo đuổi phong cách sống “Quiet Luxury” – kín đáo, tinh tế và bền vững.",
+   "Doanh nhân, nhà lãnh đạo, nhà quản trị quan tâm đến câu chuyện thương hiệu gắn liền với đạo đức kinh doanh và phát triển bền vững.",
+   "Người yêu mến văn hóa, thiết kế và triết lý Bắc Âu, đặc biệt là phong cách Scandinavia.",
+   "Các độc giả trẻ đang tìm kiếm một lối sống nhân văn, trung thực và có chiều sâu giữa thế giới biến động."
+  ],
+  "bio": [
+   "Dong Anh Pham không phải là kỹ sư cơ khí, cũng không là nhà sưu tầm xe. Anh không làm việc cho bất kỳ hãng ô tô nào. Nhưng anh có một tình yêu sâu sắc với thương hiệu Volvo. Viết cuốn sách này là cách anh lưu lại những hiểu biết, cảm xúc và góc nhìn của mình dành cho một thương hiệu ô tô mà anh tin rằng đang đi đúng hướng trong một thế giới đầy biến động"
+  ],
+  "highlights": [],
+  "quotes": [
+   "“Volvo là hãng xe đầu tiên trên thế giới phát minh và tặng miễn phí dây đai an toàn ba điểm – một thiết bị nhỏ đã cứu sống hàng triệu người. Điều khiến thế giới thật sự kính trọng không chỉ nằm ở phát minh, mà ở quyết định sau đó: công khai thiết kế để mọi hãng xe đều có thể sử dụng, với một lý do đơn giản nhưng sâu sắc: Không ai nên chết vì một công nghệ an toàn bị giữ lại chỉ để kiếm lời.”",
+   "“Từ chiếc xe đầu tiên mang tên Jakob xuất xưởng năm 1927 đến những mẫu SUV điện hiện đại như EX90 ngày nay, hành trình của Volvo là minh chứng cho triết lý kiên định: Xe hơi là để phục vụ con người. Và con người luôn là trung tâm của mọi thiết kế, đổi mới và công nghệ.”",
+   "“Volvo chưa bao giờ là hãng xe dẫn đầu về doanh số. Nhưng họ luôn được gọi tên đầu tiên mỗi khi có cuộc khảo sát: Bạn cảm thấy an toàn nhất trong chiếc xe nào? Trong một thế giới xe hơi nơi tốc độ và thiết kế bóng bẩy thường lấn át giá trị cốt lõi, chiến thắng thầm lặng ấy vang dội hơn mọi bảng xếp hạng.”",
+   "“Trong ngành công nghiệp ô tô – nơi quảng cáo thường lấn át thực tế – Volvo chọn cách để hành động tự lên tiếng. Không có khẩu hiệu hoa mỹ, không cần chiến dịch phô trương, họ chỉ lặng lẽ làm đúng, đều và lâu dài. Chính sự kiên định ấy đã biến Volvo thành thương hiệu mà cả thế giới tin tưởng.”"
+  ],
+  "reviews": [],
+  "topic": "K"
+ },
+ {
+  "slug": "ngo",
+  "title": "Ngộ",
+  "sub": "Một người ngố ngộ đôi điều – From nonsense to sense",
+  "author": "Lâm Bảo Ngọc",
+  "translator": "",
+  "price": 188000,
+  "pages": "212",
+  "size": "16x16",
+  "form": "Bìa mềm tay gấp",
+  "nxb": "Thế giới",
+  "isbn": "978-632-02-0104-4",
+  "month": null,
+  "year": 2025,
+  "cover": "",
+  "sample": "https://drive.google.com/file/d/1TVBRTCs8ZJ302k9rZ700SQZbvRbHPVk5/view",
+  "desc": [
+   "Ngộ là tập hợp những chiêm nghiệm nhẹ nhàng nhưng sâu sắc về cuộc sống, mời gọi độc giả sống chậm lại để cảm nhận thế giới qua những lát cắt đời thường nhất. Thông qua giọng văn dí dỏm và chân thật, tác giả dẫn dắt người đọc đi qua hành trình của việc “học” không nằm trong những triết lý cao siêu mà len lỏi ngay trong một buổi lang thang công viên hay khoảnh khắc đứng trước thảm hoa dại, từ đó nhận ra vẻ đẹp diệu kỳ của cuộc đời vốn thường bị lãng quên. Xuyên suốt tác phẩm là những bài học về sự chấp nhận bản thân bao gồm cả mặt sáng lẫn mặt tối, việc ưu tiên yêu thương chính mình như một nền tảng để trao đi tình cảm trọn vẹn cho người khác và triết lý trân trọng những điều không hoàn hảo theo tinh thần Wabi-Sabi. Đặc biệt, chương “Sống trọn” và phần về “Thời gian” được coi là linh hồn của cuốn sách, nơi thời gian không được đo bằng phút giây mà bằng sự hiện diện chân thành và sợi dây kết nối tâm tưởng. Cuối cùng, tác phẩm khẳng định rằng sống chính là một học phần quý giá nhất, nơi mỗi sự “ngộ” ra điều mới đều đánh dấu bước trưởng thành của tâm hồn trên hành trình rèn luyện tính người giữa thời đại công nghệ đầy biến động."
+  ],
+  "readers": [
+   "Những người muốn “sống chậm” để chữa lành tâm hồn và cảm nhận giá trị của những khoảnh khắc hiện tại.",
+   "Người đang trên hành trình khám phá bản thân, học cách yêu thương chính mình và chấp nhận những khuyết điểm cá nhân.",
+   "Người yêu thích phong cách viết nhẹ nhàng, thi vị nhưng mang đậm tư duy phản biện và chiều sâu nhân sinh.",
+   "Những người quan tâm đến việc kết nối giữa các thế hệ và nuôi dưỡng lòng nhân ái."
+  ],
+  "bio": [],
+  "highlights": [
+   "Tác phẩm khẳng định việc học không chỉ ở sách vở mà nằm ở sự quan sát tỉ mỉ những điều giản dị, giúp con người hiểu mình và hiểu người hơn.",
+   "Nội dung lồng ghép khéo léo các tư tưởng phương Tây (như Carl Jung, Brené Brown) và triết lý phương Đông (như Wabi-Sabi) để giải quyết các vấn đề tâm lý hiện đại.",
+   "Trong kỷ nguyên số, cuốn sách nhấn mạnh vào “tính người” – năng lực yêu thương và thấu cảm mà máy móc không thể thay thế được.",
+   "Cuốn sách đưa ra khái niệm độc đáo về việc thấu hiểu bản thân từ bên trong thay vì chỉ chú trọng vào vẻ bề ngoài, giúp xây dựng sự tự tin bền vững.",
+   "Những cuộc hội thoại với nhân vật K mang lại sự trong trẻo, ngây ngô nhưng đầy thức tỉnh về sự sống, cái chết và tình yêu."
+  ],
+  "quotes": [
+   "“Hy vọng ở đâu nhỉ?”",
+   "Có phải bạn cũng từng bỏ quên một món đồ và quay lại tìm? Với mình, chuyện bỏ quên chiếc dù vàng không chỉ là thói quen hay quên, mà còn gợi lên một điều gì đó sâu xa hơn. Khi tìm lại được chiếc ô nằm ở góc đường, mình không chỉ thở phào nhẹ nhõm mà còn cảm nhận được sự hiện diện của hy vọng – một cảm giác rằng, trong cuộc sống, luôn có điều gì đó đáng để ta quay lại và tìm kiếm.",
+   "Lần quay lại ấy khiến mình tự hỏi: Tại sao mình chọn quay lại?",
+   "Liệu đó chỉ là vì tiếc một món đồ, hay phản ánh một điều lớn hơn?"
+  ],
+  "reviews": [],
+  "topic": "T"
+ },
+ {
+  "slug": "bi-mat-tu-disc",
+  "title": "Bí mật từ DISC",
+  "sub": "Gia tăng doanh số phòng tập GroupX",
+  "author": "Thạc sĩ Nguyễn Đình Hiếu",
+  "translator": "",
+  "price": 299000,
+  "pages": "384",
+  "size": "14x20.5",
+  "form": "Bìa mềm, tay gấp",
+  "nxb": "Thế Giới",
+  "isbn": "978-632-02-0366-6",
+  "month": null,
+  "year": 2025,
+  "cover": "/img/htxb/bi-mat-tu-disc.webp",
+  "sample": "https://drive.google.com/file/d/1Z7BWm7FMmvoSBlzA6v1ecaiAaM1sUpwx/view",
+  "desc": [
+   "Cuốn sách được xây dựng dựa trên mô hình DISC và cách ứng dụng mô hình này trong môi trường phòng tập GroupX. Ở phần mở đầu, cuốn sách giới thiệu nền tảng của DISC, bốn nhóm tính cách đặc trưng và lý do mô hình này đặc biệt phù hợp với ngành GroupX – nơi hành vi, năng lượng và tương tác được thể hiện rất rõ trong lớp học. Sau đó, tác giả dẫn người đọc đi qua chương về nhận diện tính cách thông qua hành vi, giọng nói và cách phản ứng, giúp huấn luyện viên có khả năng quan sát và thấu hiểu học viên ngay từ những giây phút đầu tiên.",
+   "Những chương tiếp theo đào sâu vào ngôn ngữ cơ thể – bao gồm cử chỉ tay, dáng đi và tư thế – cho phép nhận diện từng nhóm tính cách trong môi trường phòng tập. Mỗi nhóm DISC được mô tả cụ thể thông qua hành vi trong lớp học, thái độ khi đối diện thử thách và cách họ tương tác với huấn luyện viên cũng như với bạn tập. Từ đó, tác giả hướng dẫn cách điều chỉnh phong cách huấn luyện theo từng nhóm, nhấn mạnh rằng một huấn luyện viên hiệu quả phải biết điều chỉnh chính mình trước khi có thể dẫn dắt người khác.",
+   "Phần giữa cuốn sách tập trung vào ứng dụng DISC trong việc duy trì năng lượng lớp học, xử lý các tình huống khó, tăng trải nghiệm học viên và đặc biệt là nâng cao doanh số phòng tập. Tác giả giải thích cách tiếp cận phù hợp cho từng nhóm tính cách trong việc bán gói tập, gia hạn, upsell hay chăm sóc học viên, giúp huấn luyện viên không chỉ giỏi chuyên môn mà còn phát triển mạnh về kỹ năng giao tiếp và kinh doanh. Cuối cùng, cuốn sách mở ra con đường xây dựng thương hiệu cá nhân cho huấn luyện viên GroupX, dựa trên sự thấu hiểu con người và khả năng kết nối sâu sắc."
+  ],
+  "readers": [
+   "Cuốn sách được viết cho những huấn luyện viên GroupX mong muốn phát triển sự nghiệp bền vững, nâng tầm năng lực dẫn dắt, cải thiện kỹ năng giao tiếp và xây dựng ảnh hưởng trong nghề. Bên cạnh đó, nội dung cũng phù hợp với các huấn luyện viên cá nhân, chủ phòng tập, quản lý trung tâm thể hình hoặc bất kỳ ai muốn hiểu rõ hơn về hành vi con người để cải thiện hiệu quả làm việc với nhóm."
+  ],
+  "bio": [
+   "Tác giả Nguyễn Đình Hiếu là nhà đào tạo Huấn luyện viên GroupX và là chuyên gia ứng dụng DISC trong huấn luyện. Với nền tảng giảng viên đại học và nhiều năm kinh nghiệm xây dựng hệ thống đào tạo Cardio & Step tại Việt Nam, anh đã giúp hàng trăm huấn luyện viên nâng cấp cả chuyên môn lẫn kỹ năng thấu hiểu hành vi. Anh tin rằng DISC không phải để phân loại con người, mà là công cụ để kết nối, truyền cảm hứng và tạo ra sự thay đổi bền vững trong lớp học cũng như trong hành trình nghề nghiệp của mỗi huấn luyện viên."
+  ],
+  "highlights": [],
+  "quotes": [],
+  "reviews": [
+   "Nhìn chung, bản thảo có tính thực tiễn cao, được xây dựng mạch lạc và bám sát đặc thù nghề GroupX. Nội dung kết hợp hài hòa giữa hành vi học, thực hành huấn luyện và phát triển sự nghiệp, tạo nên một cuốn sách vừa có giá trị ứng dụng ngay, vừa truyền cảm hứng mạnh mẽ. Đây là một cuốn sách có tiềm năng trở thành tài liệu tham khảo quan trọng cho bất kỳ ai muốn nâng tầm nghề huấn luyện trong lĩnh vực GroupX."
+  ],
+  "topic": "M"
+ },
+ {
+  "slug": "thesis-writing-in-practice",
+  "title": "Thesis Writing in Practice",
+  "sub": "A Reflective Approach",
+  "author": "TS. Phạm Quang Huy",
+  "translator": "",
+  "price": 132000,
+  "pages": "120",
+  "size": "14x20.5",
+  "form": "ebook",
+  "nxb": "Công Thương",
+  "isbn": "978-632-612-320-3",
+  "month": null,
+  "year": 2025,
+  "cover": "/img/htxb/thesis-writing-in-practice.webp",
+  "sample": "https://drive.google.com/file/d/12aB-Uy_lQpIGctizoFCfqG7KYimddDkP/view",
+  "desc": [
+   "Thesis Writing in Practice là cuốn cẩm nang thực hành đầu tiên tại Việt Nam viết theo hướng phản tư, kết hợp giữa hướng dẫn học thuật bài bản và những chia sẻ cá nhân sâu sắc của hai tác giả – những giảng viên giàu kinh nghiệm và thấu hiểu người học.",
+   "Thay vì chỉ đưa ra cấu trúc mẫu hay công thức kỹ thuật, cuốn sách dẫn dắt người đọc qua toàn bộ hành trình viết luận văn như một quá trình trải nghiệm – với đầy đủ những bỡ ngỡ, lựa chọn, sai sót, chiêm nghiệm và trưởng thành. Mỗi chương đều được thiết kế vừa có tính hướng dẫn cụ thể (làm gì, viết gì, theo trình tự nào), vừa đặt ra những câu hỏi phản tư sâu sắc (tại sao chọn đề tài này, điều gì khiến giả thuyết trở nên có ý nghĩa, kết quả có thay đổi gì về cách nhìn nhận vấn đề…).",
+   "Điểm nổi bật của cuốn sách là cấu trúc rõ ràng theo mô hình 5 chương luận văn phổ biến trong ngành giáo dục, từ giới thiệu, tổng quan lý thuyết, phương pháp, kết quả – thảo luận đến kết luận, nhưng được trình bày bằng ngôn ngữ mạch lạc, gần gũi và có tính cá nhân hóa cao. Các phần như tiêu đề luận văn, tóm tắt, phụ lục, trích dẫn… cũng được hướng dẫn cụ thể kèm ví dụ minh họa thực tế, phù hợp với người học tại Việt Nam.",
+   "Cuốn sách đặc biệt phù hợp trong bối cảnh hiện nay, khi sinh viên thường làm luận văn theo khuôn mẫu có sẵn, thiếu tư duy phân tích và không hiểu rõ giá trị thật sự của nghiên cứu. Thay vì trở thành “người hoàn thành luận văn”, người học được khuyến khích trở thành “người hiểu luận văn của chính mình”.",
+   "Với cách tiếp cận cân bằng giữa học thuật và thực tiễn, giữa lý trí và trải nghiệm cá nhân, Thesis Writing in Practice không chỉ là tài liệu hướng dẫn, mà còn là người bạn đồng hành học thuật tin cậy, dành cho sinh viên, giảng viên và những ai đang thực sự nghiêm túc với hành trình nghiên cứu trong lĩnh vực giáo dục và khoa học xã hội."
+  ],
+  "readers": [
+   "Sinh viên đại học, cao học ngành giáo dục học, ngôn ngữ học, quản lý giáo dục, sư phạm",
+   "Giảng viên hướng dẫn luận văn, người làm đào tạo, nhà nghiên cứu giáo dục",
+   "Người đang chuẩn bị thực hiện luận văn, khóa luận hoặc nghiên cứu chuyên sâu",
+   "Các đơn vị đào tạo nội bộ, trung tâm học thuật và phát triển nghề nghiệp",
+   "Các nhà xuất bản, biên tập viên học thuật, hoặc bất cứ ai muốn hiểu sâu hơn về cấu trúc và tư duy nghiên cứu trong giáo dục hiện đại"
+  ],
+  "bio": [
+   "Tiến sĩ Phạm Quang Huy: Hiệu trưởng Trường Cao đẳng Cộng đồng Đồng Tháp, tốt nghiệp Đại học Cần Thơ (Cử nhân) và Đại học Hawai‘i tại Mānoa (Thạc sĩ và Tiến sĩ). Ông có chuyên môn và nhiều kinh nghiệm trong các lĩnh vực xây dựng chương trình đào tạo, phương pháp giảng dạy đổi mới, tích hợp công nghệ trong giáo dục nghề nghiệp và quản lý giáo dục.",
+   "Tiến sĩ Nguyễn Thị Thế Hà: Giảng viên Trường Cao đẳng Cộng đồng Đồng Tháp, tốt nghiệp Đại học Cần Thơ (Cử nhân), Đại học Hawai‘i tại Mānoa (Thạc sĩ) và Đại học Khoa học và Công nghệ Chaoyang (Đài Loan) (Tiến sĩ). Hướng nghiên cứu của bà tập trung vào công nghệ giáo dục, phát triển năng lực giáo viên và quản lý thông tin."
+  ],
+  "highlights": [],
+  "quotes": [
+   "“Chúng tôi đã học được rằng: không có một cách viết luận văn duy nhất. Nhưng có một điều không đổi – đó là mỗi luận văn tốt đều bắt đầu từ sự phản tư trung thực.”",
+   "“Một đề tài tốt không nằm ở chỗ nó ‘hay’, mà ở chỗ người viết có động lực thực sự để đi tới cùng với nó.”",
+   "“Phương pháp nghiên cứu không chỉ là công cụ, mà là cách để người viết chứng minh rằng mình nghiêm túc, có hệ thống và đáng tin cậy.”",
+   "THÔNG TIN KHÁC VỀ TÁC GIẢ/TÁC PHẨM [các thông tin, sự kiện thú vị, gây sốc/ tò mò/ lôi cuốn… độc giả - nếu có]"
+  ],
+  "reviews": [],
+  "topic": "G"
+ },
+ {
+  "slug": "augustine-s-laws",
+  "title": "Augustine’s Laws",
+  "sub": "",
+  "author": "Norman R. Augustine",
+  "translator": "",
+  "price": 499000,
+  "pages": "416",
+  "size": "16x24",
+  "form": "Bìa mềm tay gấp",
+  "nxb": "Công Thương",
+  "isbn": "978-632-612-748-5",
+  "month": null,
+  "year": 2025,
+  "cover": "/img/htxb/augustine-s-laws.webp",
+  "sample": "https://drive.google.com/file/d/1Jn1jjQkxxWTb9yH0XBojlzwTtC9Vu4dW/view",
+  "desc": [
+   "Augustine’s Laws – gồm 52 định luật – phần lớn được rút ra từ kinh nghiệm quản lý các dự án hàng không vũ trụ quy mô lớn của tác giả. Tuy nhiên, chúng được nhận định là có thể áp dụng rộng rãi và đã được trích dẫn khắp nơi. Tờ Wall Street Journal đã nhận xét: “Các định luật của Augustine ẩn chứa tính xác thực sâu sắc, có lúc tạo ra cảm giác rùng mình... Nhưng sau khi gấp sách lại, người đọc sẽ thấy vừa thích thú vì tài hóm hỉnh của tác giả, vừa lo sợ trước khả năng cao những định luật được ghi chép",
+   "cẩn thận kia là sự thật.”",
+   "Các định luật này đi kèm nhiều yếu tố hài hước – nhưng tất cả đều dựa trên thông tin thực tế, phần lớn dưới dạng đồ họa và bảng biểu. Một số định luật kết luận.",
+   "Chỉ cần tăng thêm đủ các tầng lớp quản lý là bạn đã có thể đảm bảo thảm họa sẽ xảy ra một cách có hệ thống, chứ không phải do tình cờ.",
+   "Việc vay tiền trở nên khó khăn nhất chính là vào thời điểm bạn thực sự cần nó.",
+   "Mọi nhiệm vụ đều cần thêm một phần ba thời gian so với ước tính ban đầu để hoàn thành.",
+   "Chỉ một phần mười số người tham gia dự án lại chịu trách nhiệm cho một phần ba tổng sản lượng."
+  ],
+  "readers": [
+   "Nhà quản trị và lãnh đạo doanh nghiệp: Những người đang điều hành các dự án lớn, phức tạp và cần hiểu về quản lý rủi ro, muốn tìm hiểu về các sai lầm kinh điển trong việc lập kế hoạch, dự báo ngân sách và quản lý nhân sự.",
+   "Các nhà hoạch định chính sách và kinh tế học, quan tâm đến cách các quy định chồng chéo có thể làm tê liệt tiến độ của một quốc gia hoặc tổ chức.",
+   "Sinh viên ngành quản trị kinh doanh, dùng làm tài liệu tham khảo để nhìn nhận các bài học quản trị dưới góc nhìn thực tế.",
+   "Người muốn tìm kiếm một cuốn sách về kinh doanh nhưng lại mang lại những tiếng cười sảng khoái (dù là cười ra nước mắt) trước những sự vô lý trong đời sống doanh nghiệp."
+  ],
+  "bio": [
+   "Norman R. Augustine (sinh ngày 27 tháng 7 năm 1935) là một doanh nhân hàng không vũ trụ của Hoa Kỳ. Ông từng giữ chức Thứ trưởng Lục quân Hoa Kỳ từ năm 1975 đến năm 1977. Trong lĩnh vực doanh nghiệp, ông nổi tiếng với vai trò chủ tịch kiêm giám đốc điều hành của Tập đoàn Lockheed Martin. Ngoài ra, ông còn là chủ tịch của Ủy ban Đánh giá kế hoạch chuyến bay vũ trụ có người lái của Hoa Kỳ.",
+   "Năm 1983, Augustine được bầu làm viện sĩ Viện Hàn lâm Kỹ thuật Quốc gia vì sự kết hợp sáng tạo giữa các kỹ năng của kỹ sư, nhà phân tích và nhà quản lý để hoàn thành các dự án kỹ thuật hàng không vũ trụ quan trọng.",
+   "THÔNG TIN KHÁC VỀ TÁC GIẢ/TÁC PHẨM [các thông tin, sự kiện thú vị, gây sốc/ tò mò/ lôi cuốn… độc giả - nếu có]",
+   "Các dự đoán được đưa ra bởi những định luật này đã trở thành sự thật trong suốt nhiều năm kể từ khi chúng ra đời. Ví dụ, dựa trên dữ liệu được thu thập cách đây 40 năm, một định luật đã dự đoán rằng vào năm 2015, toàn bộ trọng lượng của một máy bay quân sự sẽ được dành cho các thiết bị điện tử – điều này ngụ ý sẽ không có bất kỳ không gian nào cho phi công! Và thực tế đúng là vào năm 2015, máy bay không người lái đã trở nên tương đối phổ biến, đến mức ngày nay chúng có thể được dùng để giao thức ăn tận nhà."
+  ],
+  "highlights": [],
+  "quotes": [],
+  "reviews": [],
+  "topic": "K"
+ },
+ {
+  "slug": "khung-hoach-dinh-chien-luoc",
+  "title": "Khung hoạch định chiến lược",
+  "sub": "Bộ công cụ thiết yếu cho Hội đồng quản trị và Ban điều hành cấp cao",
+  "author": "Dr Trung Dinh",
+  "translator": "",
+  "price": null,
+  "pages": "",
+  "size": "",
+  "form": "",
+  "nxb": "",
+  "isbn": "",
+  "month": null,
+  "year": 2025,
+  "cover": "/img/htxb/khung-hoach-dinh-chien-luoc.webp",
+  "sample": "https://drive.google.com/file/d/14KFOZkrOO0QRi-YXsPw078f3gJ6k-1iD/view",
+  "desc": [
+   "Các khái niệm và phương pháp hoạch định chiến lược: Giới thiệu các khái niệm cơ bản về chiến lược và hoạch định chiến lược, cũng như các phương pháp tiếp cận khác nhau để xây dựng chiến lược.",
+   "Vai trò của HĐQT và BĐH: Phân định rõ vai trò và trách nhiệm của HĐQT và BĐH trong quá trình hoạch định chiến lược.",
+   "Các giai đoạn của quá trình hoạch định chiến lược: Trình bày chi tiết các giai đoạn của quá trình hoạch định chiến lược, từ khởi động, phân tích, thiết kế, phê duyệt, triển khai đến kiểm soát chiến lược.",
+   "Các công cụ và mô hình chiến lược: Giới thiệu và hướng dẫn sử dụng các công cụ và mô hình phân tích, thiết kế và kiểm soát chiến lược.",
+   "Thiết lập và vận hành dự án chiến lược: Cung cấp hướng dẫn về cách thiết lập và vận hành một dự án chiến lược hiệu quả.",
+   "Nhận diện và giải quyết các thách thức chiến lược: Cuốn sách giúp các nhà lãnh đạo doanh nghiệp nhận diện các thách thức chiến lược và tìm kiếm giải pháp phù hợp.",
+   "Sử dụng tài liệu chiến lược: Cuốn sách hướng dẫn cách hiểu và sử dụng các tài liệu chiến lược khác nhau, bao gồm các thành phần chiến lược cấp cao, chiến lược công ty, chiến lược kinh doanh và các chiến lược vận hành."
+  ],
+  "readers": [
+   "Hội đồng quản trị (HĐQT): Giúp các thành viên HĐQT hiểu rõ vai trò và trách nhiệm của mình trong quá trình hoạch định chiến lược của doanh nghiệp. Cung cấp kiến thức để HĐQT có thể giám sát, phê duyệt và định hướng chiến lược, đảm bảo chiến lược phù hợp với mục tiêu và giá trị dài hạn của tổ chức. Hỗ trợ HĐQT trong việc đánh giá và quản lý rủi ro chiến lược, cũng như đảm bảo tính minh bạch và trách nhiệm giải trình trong quản trị chiến lược.",
+   "Ban điều hành (BĐH) cấp cao: Trang bị cho BĐH các công cụ và phương pháp để phân tích môi trường kinh doanh, xác định cơ hội và thách thức, từ đó xây dựng các chiến lược cạnh tranh hiệu quả. Hướng dẫn BĐH cách thức triển khai và thực thi chiến lược, bao gồm thiết lập mục tiêu, phân bổ nguồn lực, xây dựng kế hoạch hành động và đo lường hiệu quả. Giúp BĐH nâng cao năng lực lãnh đạo chiến lược, tạo động lực cho nhân viên và xây dựng văn hóa tổ chức hỗ trợ thực hiện chiến lược.",
+   "Các lãnh đạo doanh nghiệp: Cung cấp kiến thức tổng quan về quản trị chiến lược, giúp các nhà lãnh đạo ở mọi cấp độ hiểu rõ tầm quan trọng của chiến lược đối với sự phát triển của doanh nghiệp. Trang bị cho họ tư duy chiến lược và kỹ năng phân tích, giải quyết vấn đề, ra quyết định để có thể đóng góp vào quá trình hoạch định và thực thi chiến lược. Giúp họ cập nhật những xu hướng và thay đổi mới nhất trong lĩnh vực quản trị chiến lược, từ đó nâng cao năng lực cạnh tranh và đảm bảo sự phát triển bền vững của doanh nghiệp."
+  ],
+  "bio": [
+   "Tiến sĩ Trung Dinh có bề dày kinh nghiệm làm việc tại nhiều tập đoàn đa quốc gia, bao gồm Ngân hàng UBS, Ngân hàng Credit Suisse, Tập đoàn Holcim Ltd. Trên cương vị doanh nhân, ông đã sáng lập một công ty du lịch, đồng sáng lập một quỹ đầu tư và một công ty sản xuất bao bì chuyên dụng. Trong lĩnh vực điều hành, ông từng được bổ nhiệm làm Giám đốc một khu công nghiệp và Giám đốc Khoa học tại một trường kinh doanh danh tiếng. Ở lĩnh vực tư vấn, ông đảm nhiệm vai trò cố vấn chiến lược cho nhiều ngành công nghiệp khác nhau.",
+   "Về giáo dục và đào tạo, Tiến sĩ Trung Dinh có hơn 25 năm kinh nghiệm. Năm 2006, ông thành lập Chương trình Thạc sĩ Tài chính – Ngân hàng từ Thụy Sĩ tại Việt Nam. Ông từng đảm nhiệm vai trò Giáo sư tại Đại học Khoa học Ứng dụng Tây Bắc Thụy Sĩ (FHNW), giảng dạy tại nhiều cơ sở đào tạo uy tín như Đại học RMIT (Úc), Solvay – ULB (Bỉ) và Viện Thành viên Hội đồng Quản trị Việt Nam (VIOD).",
+   "Trong lĩnh vực nghiên cứu, ông là thành viên của Trung tâm Quốc tế về Quản trị Công ty tại Thụy Sĩ (ICCG – International Center for Corporate Governance). Ông là tác giả của nhiều đầu sách, đồng thời tham gia biên dịch các tác phẩm chuyên sâu về Quản trị công ty, Quản trị nhân sự và Quản trị chiến lược.",
+   "Tiến sĩ Trung Dinh có bằng Tiến sĩ Kinh tế học từ Đại học St. Gallen, Thụy Sĩ.",
+   "THÔNG TIN CƠ BẢN",
+   "Số trang: 340",
+   "Bìa: mềm tay gấp",
+   "Khổ sách: 16x24cm"
+  ],
+  "highlights": [
+   "Tính hệ thống và toàn diện: Cung cấp một cái nhìn hệ thống và toàn diện về quản trị chiến lược, bao gồm tất cả các giai đoạn từ khởi động, phân tích, thiết kế, phê duyệt, triển khai đến kiểm soát chiến lược.",
+   "Cân bằng giữa lý thuyết và thực tiễn: Cuốn sách không chỉ trình bày các khái niệm và mô hình lý thuyết mà còn tập trung vào việc cung cấp các công cụ và hướng dẫn thực tế để triển khai chiến lược trong doanh nghiệp.",
+   "Đối tượng độc giả rõ ràng: Cuốn sách được viết dành riêng cho các nhà lãnh đạo doanh nghiệp, đặc biệt là HĐQT và BĐH cấp cao, với mục tiêu nâng cao năng lực quản trị chiến lược của họ.",
+   "Cấu trúc logic và dễ theo dõi: Nội dung sách được tổ chức theo các phần và chương, giúp độc giả dễ dàng tiếp cận và nắm bắt thông tin một cách có hệ thống.",
+   "Kết hợp tư duy phương Đông và phương Tây, tạo ra một cách tiếp cận độc đáo và sâu sắc."
+  ],
+  "quotes": [
+   "Mục lục:",
+   "Chương 1: Khái niệm hoạch định chiến lược",
+   "Chương 2: Vai trò HĐQT trong hoạch định chiến lược",
+   "Chương 3: Khởi động dự án chiến lược"
+  ],
+  "reviews": [],
+  "topic": "K"
+ },
+ {
+  "slug": "quan-tri-chien-luoc-thuc-chien",
+  "title": "Quản trị chiến lược thực chiến",
+  "sub": "",
+  "author": "TS Trần Quốc Việt",
+  "translator": "",
+  "price": 480000,
+  "pages": "580",
+  "size": "16x22.5",
+  "form": "Bìa mềm tay gấp",
+  "nxb": "Kinh tế quốc dân",
+  "isbn": "978-632-615-185-5",
+  "month": null,
+  "year": 2025,
+  "cover": "/img/htxb/quan-tri-chien-luoc-thuc-chien.webp",
+  "sample": "https://drive.google.com/file/d/1tgMpiF14z3_QRb88TVjjX9enRdT72MqE/view",
+  "desc": [
+   "Trong bối cảnh nền kinh tế thế giới liên tục biến đổi, cả cơ hội và thách thức không ngừng xuất hiện, để doanh nghiệp tồn tại và phát triển đi lên, những người làm lãnh đạo và quản lý cấp cao cần thiết am hiểu về quản trị chiến lược.",
+   "Với nhiều năm kinh nghiệm chinh chiến trên thương trường và bằng lối viết chân phương, TS Trần Quốc Việt đưa người đọc đi khám phá thế giới của quản trị chiến lược “thực chiến” qua nhiều chặng lý thuyết, công cụ và câu chuyện thực tế.",
+   "Tác giả dành hai chương đầu sách để giới thiệu lần lượt những khái niệm cơ bản như “chiến lược và tư duy chiến lược”, “tầm nhìn và mục tiêu”, “giá trị cốt lõi”, v.v. đi kèm ví dụ dễ hiểu. Bốn chương tiếp theo đi vào giới thiệu, phân tích và minh họa rất nhiều công cụ hữu ích cho doanh nghiệp và lãnh đạo doanh nghiệp trong việc xây dựng và thực thi chiến lược; có thể kể ra Mô hình Value Chain, Ma trận IFE và EFE, Mô hình PESTEL, Ma trận SWOT, Ma trận ANSOFF… Chương VII cũng là chương cuối cùng có thể được coi là phần mở rộng, nâng cao để người đọc tìm đáp án cho câu hỏi “Tại sao phải thay đổi?”, đồng thời suy ngẫm về việc phát triển bền vững để hướng tới tương lai.",
+   "Hướng dẫn cách sử dụng các công cụ AI để phân tích dữ liệu, dự báo xu hướng và xây dựng các kịch bản chiến lược nhanh chóng và chính xác hơn.",
+   "Hỗ trợ ra quyết định dựa trên dữ liệu, từ đó giúp nhà quản trị có cơ sở dữ liệu tin cậy để đưa ra các quyết định then chốt, giảm thiểu rủi ro từ cảm tính.",
+   "Hướng dẫn sử dụng các công cụ AI chuyên biệt cho từng bộ phận, giúp toàn bộ hệ thống vận hành trơn tru và hiệu quả hơn.",
+   "Giúp các doanh nghiệp Việt Nam không bị tụt hậu trong làn sóng công nghệ, biết cách biến AI thành một “trợ lý chiến lược” đắc lực để tạo lợi thế cạnh tranh khác biệt."
+  ],
+  "readers": [
+   "Cuốn sách được thiết kế dành cho những người đang nắm giữ vai trò lãnh đạo hoặc chuẩn bị bước vào con đường quản trị, cụ thể:",
+   "Chủ doanh nghiệp và CEO: Những người cần một cái nhìn tổng thể để chèo lái con thuyền doanh nghiệp một cách bền vững.",
+   "Các nhà quản lý cấp trung và cấp cao: Những người trực tiếp tham gia vào quá trình xây dựng và thực thi chiến lược tại các bộ phận.",
+   "Startup: Cần một khung tư duy chiến lược bài bản ngay từ đầu để tránh những sai lầm lãng phí nguồn lực.",
+   "Học viên MBA và sinh viên ngành Quản trị kinh doanh: Những người muốn tiếp cận kiến thức quản trị qua lăng kính thực hành thực tế thay vì chỉ dừng lại ở lý thuyết hàn lâm."
+  ],
+  "bio": [
+   "Sinh ra trên mảnh đất Quảng Trị đầy nắng và gió vào mùa hè đỏ lửa năm 1972, với ý chí vươn lên mạnh mẽ, ông đã vật lộn với cuộc sống mưu sinh từ lúc còn học tiểu học, làm đủ việc từ nhặt phế liệu chiến tranh đến bán nước chè nhưng luôn nung nấu một mơ ước cháy bỏng “lớn lên mình phải giàu”.",
+   "Là Tiến sĩ ngành Quản trị kinh doanh, ông đã có hơn 30 năm kinh nghiệm điều hành và dẫn dắt các công ty hàng đầu trong nhiều lĩnh vực như Biti’s, Kinh Đô, Mondelez Việt Nam, Ecopark,…. Hiện nay, ông còn đảm nhận vai trò là Viện trưởng Viện Nghiên cứu và Ứng dụng quản trị doanh nghiệp (IBS); Phó Chủ tịch Hiệp hội Marketing Việt Nam (VMA); Chuyên gia tư vấn chiến lược và điều hành công ty; Giảng viên thỉnh giảng của nhiều trường đại học uy tín, các chương trình MBA, CEO chuyên nghiệp và là chuyên gia nhiều năm của chương trình CEO Chìa khóa thành công (VTV1)."
+  ],
+  "highlights": [],
+  "quotes": [],
+  "reviews": [
+   "THÔNG TIN KHÁC VỀ TÁC GIẢ/TÁC PHẨM [các thông tin, sự kiện thú vị, gây sốc/ tò mò/ lôi cuốn… độc giả - nếu có]",
+   "Cuốn sách nổi bật với triết lý “thực chiến” – lấy thực hành làm trọng tâm để giải quyết các vấn đề thực tế của doanh nghiệp Việt Nam:",
+   "Nhấn mạnh tư duy chiến lược giúp nhà lãnh đạo thoát khỏi sự vụn vặt hằng ngày để tập trung vào những mục tiêu dài hạn và cốt lõi.",
+   "Hệ thống hóa các kiến thức quản trị chiến lược theo một lộ trình từ phân tích môi trường, xác định vị thế cạnh tranh đến thực thi và giám sát."
+  ],
+  "topic": "K"
+ },
+ {
+  "slug": "cam-nang-thoat-khoi-nicotine",
+  "title": "Cẩm nang thoát khỏi Nicotine",
+  "sub": "Hướng dẫn cai nghiện thuốc lá",
+  "author": "ThS.BS. Bùi Ngọc Minh",
+  "translator": "",
+  "price": 139000,
+  "pages": "140",
+  "size": "14*20.5",
+  "form": "Bìa mềm, tay gấp",
+  "nxb": "Thế Giới",
+  "isbn": "978-632-02-0070-2",
+  "month": 9,
+  "year": 2025,
+  "cover": "/img/htxb/cam-nang-thoat-khoi-nicotine.webp",
+  "sample": "https://drive.google.com/file/d/113vRHEh3kMKSlyCVK9utU3xNT8pOpaZP/view",
+  "desc": [
+   "Cẩm nang thoát khỏi Nicotine là cuốn sách thực hành giúp người đọc thoát khỏi sự phụ thuộc vào thuốc lá và các sản phẩm chứa nicotine. Bằng kiến thức y khoa chuẩn xác kết hợp kinh nghiệm tư vấn cai nghiện, bác sĩ Bùi Ngọc Minh chỉ ra cách nicotine tác động lên não bộ, hình thành sự lệ thuộc, đồng thời hướng dẫn chiến lược cụ thể để từng bước vượt qua: từ nhận diện động lực, thiết lập kế hoạch, xử lý triệu chứng cai, cho đến duy trì lối sống lành mạnh sau khi bỏ thuốc. Cuốn sách cũng gợi ý nhiều công cụ hỗ trợ như dinh dưỡng, vận động, phương pháp thư giãn, cùng sự hỗ trợ của gia đình và cộng đồng. Khác với những lời kêu gọi “hãy bỏ thuốc” chung chung, cuốn sách này giống như một người đồng hành, cung cấp từng bước cụ thể, dễ áp dụng. Đây là tài liệu cần thiết không chỉ cho người đang hút thuốc mà còn cho cả những người muốn bảo vệ sức khỏe bản thân và những người xung quanh.",
+   "Cuốn sách này sẽ  giúp bạn từ người chưa từng có ý định cai nghiện thuốc lá trở thành người muốn cai nghiện thuốc lá, từ người có quyết tâm cai nghiện thuốc lá thấp trở thành người có quyết tâm cai nghiện thuốc lá cao hơn và từ người có quyết tâm cai nghiện thuốc lá cao sẽ dễ dàng cai nghiện thành công."
+  ],
+  "readers": [
+   "Người đang hút thuốc lá, thuốc lá điện tử hoặc các sản phẩm chứa nicotine, mong muốn cai bỏ nhưng chưa biết bắt đầu từ đâu.",
+   "Gia đình, bạn bè của người hút thuốc, muốn hỗ trợ và đồng hành cùng họ.",
+   "Các tổ chức, doanh nghiệp quan tâm đến sức khỏe nhân viên, xây dựng môi trường làm việc không khói thuốc.",
+   "Bạn trẻ có nguy cơ hoặc mới tiếp xúc nicotine, cần kiến thức khoa học để phòng ngừa sớm."
+  ],
+  "bio": [
+   "Tốt nghiệp Đại học Y Dược Huế năm 2013. Công tác tại Bệnh viện chuyên khoa Lao và bệnh Phổi tuyến tỉnh.",
+   "Với trải nghiệm từng lệ thuộc nicotine và thành công thoát khỏi nó, anh thấu hiểu những khó khăn mà người hút thuốc phải vượt qua.",
+   "Tâm huyết với sự nghiệp giúp càng nhiều người cai nghiện thuốc lá thành công càng tốt.",
+   "Email liên hệ: bsminh.zerosmoke@gmail.com"
+  ],
+  "highlights": [],
+  "quotes": [
+   "1. cuốn sách này sẽ  giúp bạn từ người chưa từng có ý định cai nghiện thuốc lá trở thành người muốn cai nghiện thuốc lá, từ người có quyết tâm cai nghiện thuốc lá thấp trở thành người có quyết tâm cai nghiện thuốc lá cao hơn và từ người có quyết tâm cai nghiện thuốc lá cao sẽ dễ dàng cai nghiện thành công.",
+   "2. Theo Tổ chức Y tế Thế giới, bệnh phổi tắc nghẽn mạn tính (COPD) là nguyên nhân gây tử vong đứng thứ 3 toàn cầu, chỉ sau bệnh tim thiếu máu cục bộ và đột quỵ (2). Hút thuốc lá là nguyên nhân hàng đầu gây ra COPD và căn bệnh này ngày càng trở nên phổ biến, góp phần tạo nên gánh nặng y tế nghiêm trọng ở nhiều quốc gia (3). Việt Nam được ghi nhận là nước có tỷ lệ mắc COPD cao nhất trong khu vực châu Á-Thái Bình Dương.",
+   "3. “Cơn thèm thuốc lá giống như một con sóng bất ngờ ập đến và cuộn trào. Nhưng bạn đừng dao động, đó chỉ là một tín hiệu, không phải mệnh lệnh. Hãy quan sát cơn thèm thuốc như cách người lái thuyền nhìn con sóng – không phải để đối đầu, mà để chủ động lèo lái vượt qua. Ham muốn hút thuốc lá không phải là điều gì quá ghê gớm đến mức có thể nhấn chìm bạn.”",
+   "4. Một buổi sáng không còn bị thúc ép bởi ý nghĩ “phải làm một điếu cho tỉnh người”. Dòng chảy của một ngày không bị gián đoạn bởi những cơn thèm thuốc bất chợt. Bạn không còn phải “tranh thủ một điếu” trước mỗi việc quan trọng. Không còn những khoảnh khắc bồn chồn, đứng ngồi không yên vì cơn thèm kéo đến giữa lúc công việc đang dở dang. Bạn không còn là nô lệ của chất gây nghiện, không còn phụ thuộc vào nó để tìm kiếm niềm vui và sự thoải mái."
+  ],
+  "reviews": [],
+  "topic": "S"
+ },
+ {
+  "slug": "chien-luoc-doanh-nghiep-dan-dau",
+  "title": "Chiến lược doanh nghiệp dẫn đầu",
+  "sub": "",
+  "author": "Phi Hồng Huy",
+  "translator": "",
+  "price": null,
+  "pages": "",
+  "size": "",
+  "form": "",
+  "nxb": "",
+  "isbn": "",
+  "month": null,
+  "year": 2025,
+  "cover": "/img/htxb/chien-luoc-doanh-nghiep-dan-dau.webp",
+  "sample": "https://drive.google.com/file/d/1TIEaya8pJWSTFqMccjY-5VF7K5C0YU1z/view",
+  "desc": [
+   "Thu hút thêm nhiều khách hàng tiềm năng, tăng tỷ lệ chuyển đổi và tối đa hóa doanh số.",
+   "Tăng giá trị trung bình mỗi đơn hàng, xây dựng lòng trung thành và duy trì sự quay lại của khách hàng.",
+   "Tối ưu hóa chi phí vận hành, từ đó gia tăng lợi nhuận mà không phải đánh đổi chất lượng.",
+   "Đào tạo nhân sự thực chiến và hiệu quả để cùng tham gia vào những game mà tất cả người chơi đều nhận được lợi ích xứng đáng.",
+   "Theo dõi toàn bộ các hoạt động vận hành, các chỉ số quan trọng để quản lý doanh nghiệp hiệu quả mà không cần trực tiếp tham gia mọi hoạt động."
+  ],
+  "readers": [
+   "Tất cả các doanh nghiệp nhỏ và vừa nói chung và những người hoạt động trong ngành mobile nói riêng;",
+   "Những người đang tìm kiếm con đường để tối ưu hóa hoạt động, gia tăng lợi nhuận và dẫn dắt doanh nghiệp lên vị trí hàng đầu trong lĩnh vực của mình;",
+   "Một chủ shop nhỏ, một người mới khởi nghiệp, một nhà quản lý đang tìm kiếm hướng đi."
+  ],
+  "bio": [
+   "Ông Phi Hồng Huy là Founder Hồng Chi Mobile, Co-founder Công ty cổ phần công nghệ Enger Việt Nam; nguyên Giám đốc Vùng của BNI Lào Cai, chủ tịch nhiệm kỳ 1 của Jovia Chapter thuộc BNI vùng Hà Nội 6.",
+   "Cho tới nay, ông Phi Hồng Huy sở hữu bốn kênh truyền thông với hơn 15.000 lượt theo dõi ở nhiều lĩnh vực khác nhau; là admin kênh tin tức Lào Cai 24h và Lào Cai Entertainment trên Facebook. Đặc biệt, ông sở hữu kênh TikTok Huy Siêu Lướt với khoảng 200.000 lượt theo dõi cùng vô số video thu hút hơn một triệu lượt xem.",
+   "Có 19 năm kinh nghiệm hoạt động trong ngành mobile với rất nhiều chuyến đi thực tế khắp Việt Nam, ông hiện đang là cố vấn về chiến lược kinh doanh và vận hành doanh nghiệp cho hơn 100 shop điện thoại trên cả nước.",
+   "Sách cùng tác giả:",
+   "Từ điển chiến lược trong ngành mobile",
+   "Làm sếp hay làm hết!",
+   "THÔNG TIN CƠ BẢN",
+   "Số trang: 268"
+  ],
+  "highlights": [
+   "Tác giả là người có kinh nghiệm dày dặn, đặc biệt là kinh nghiệm thực chiến.",
+   "Cấu trúc sách giản dị, dễ hiểu cho cả người mới.",
+   "Có hệ thống minh họa bằng hình ảnh, bảng biểu, sơ đồ và cả video (thông qua QR code)."
+  ],
+  "quotes": [
+   "1. Hãy cẩn thận trong việc sử dụng trang cá nhân của mình để marketing, vì đó có thể sẽ là một con dao hai lưỡi. Ở mặt tích cực, nó sẽ mang đến cho bạn một tệp khách hàng mới tiềm năng, thường xuyên sử dụng sản phẩm của bạn. Ở chiều ngược lại, Facebook cũng có thể sẽ lấy đi toàn bộ uy tín, hình ảnh bạn đã dày công gây dựng chỉ vì một lỗi rất nhỏ.",
+   "2. “Uy tín không khó xây dựng nhưng dễ mất vì tiểu tiết.”",
+   "3. “Hành trình khách hàng bắt đầu từ cái nhìn đầu tiên. Đừng để một chi tiết nhỏ làm mất cơ hội tạo dấu ấn uy tín.”",
+   "4. “Sự từ chối của khách hàng không phải dấu chấm hết. Đó là cơ hội để tạo dấu ấn, gieo niềm tin và biến họ thành khách hàng trung thành trong tương lai.”"
+  ],
+  "reviews": [],
+  "topic": "K"
+ },
+ {
+  "slug": "tang-truong-phi-tuyen-tinh",
+  "title": "Tăng trưởng phi tuyến tính",
+  "sub": "Sự trỗi dậy của Geely",
+  "author": "Xiaobo Wu, Jian Du, Sihan Li",
+  "translator": "",
+  "price": null,
+  "pages": "",
+  "size": "",
+  "form": "",
+  "nxb": "",
+  "isbn": "",
+  "month": 8,
+  "year": 2025,
+  "cover": "/img/htxb/tang-truong-phi-tuyen-tinh.webp",
+  "sample": "https://drive.google.com/file/d/1j_JiPXHYuoLM6LNSR8oLL5Cx6sj7HNSd/view",
+  "desc": [
+   "Tăng trưởng phi tuyến tính tái hiện câu chuyện Geely – tập đoàn ô tô tư nhân Trung Quốc – từ vị thế kẻ đi sau yếu thế vươn lên thành một trong những tên tuổi lớn toàn cầu. Điểm mấu chốt nằm ở việc Geely không đi theo con đường phát triển tuyến tính truyền thống, mà chọn chiến lược phi tuyến tính: mua lại Volvo, Proton, Lotus, đồng thời khai thác triệt để đổi mới thứ cấp và khả năng học hỏi tổ chức. Cuốn sách chỉ ra cách Geely vừa thiết lập trạng thái cân bằng để phát triển, vừa chủ động phá vỡ nó để tạo cú hích mới. Thông qua hàng loạt ví dụ thực tế, tác giả lý giải cách Geely vượt qua khác biệt văn hóa, xây dựng văn hóa doanh nghiệp độc lập, và khẳng định vị thế trong Fortune Global 500. Đây là một tài liệu quý cho những ai muốn hiểu rõ cơ chế bứt phá, khai thác lợi thế người đi sau, và biến thách thức toàn cầu thành cơ hội phát triển."
+  ],
+  "readers": [
+   "Cuốn sách này phù hợp với:",
+   "Doanh nhân, nhà sáng lập và lãnh đạo doanh nghiệp đang tìm kiếm mô hình phát triển đột phá, không đi theo lộ trình tuần tự quen thuộc.",
+   "Nhà quản trị tại các thị trường mới nổi mong muốn mở rộng ra toàn cầu thông qua M&A, liên doanh hoặc hợp tác chiến lược.",
+   "Sinh viên, học giả trong lĩnh vực quản trị kinh doanh, kinh tế quốc tế quan tâm đến chiến lược tăng trưởng của doanh nghiệp Trung Quốc và các nước mới nổi.",
+   "Những ai quan tâm đến case study Geely – thương vụ mua lại Volvo và hành trình trở thành tập đoàn ô tô toàn cầu."
+  ],
+  "bio": [
+   "Giáo sư tại Trường Quản trị, Đại học Chiết Giang, chuyên gia về quản trị đổi mới, đã đề xuất lý thuyết “secondary innovation” (đổi mới thứ cấp) và lãnh đạo nhiều nghiên cứu cấp quốc gia Trung Quốc.",
+   "Jian Du",
+   "Cộng tác viên lâu năm với Xiaobo Wu, tham gia các nghiên cứu thực tiễn về doanh nghiệp Trung Quốc, chủ yếu về phân tích chính sách đổi mới và mạng lưới sản xuất toàn cầu.",
+   "Sihan Li",
+   "Nghiên cứu viên trẻ dưới hướng dẫn của Xiaobo Wu, tập trung vào phân tích dữ liệu tổ chức và văn hóa doanh nghiệp, góp phần vào việc phân tích các khía cạnh nhân sự, chất lượng và văn hóa trong sách.",
+   "THÔNG TIN CƠ BẢN",
+   "Số trang: 472",
+   "Bìa mềm tay gấp"
+  ],
+  "highlights": [
+   "Đưa ra mô hình “tăng trưởng phi tuyến tính” – một chiến lược mang tính đột phá, thay thế cho lộ trình tuần tự.",
+   "Phân tích sâu case study Geely với thương vụ mua lại Volvo, Proton, Lotus, giúp người đọc nắm rõ cách doanh nghiệp mới nổi vươn ra toàn cầu.",
+   "Nêu bật nguyên lý “học toàn diện nhưng không lệ thuộc”: tiếp thu tinh hoa, nhưng tùy biến để phù hợp mục tiêu riêng.",
+   "Cung cấp bài học thực tiễn trong xử lý khác biệt văn hóa, quản trị nhân sự, đồng sáng tạo trong M&A quốc tế.",
+   "Truyền cảm hứng cho doanh nghiệp thị trường mới nổi: dù xuất phát điểm thấp, vẫn có thể bứt phá khi dám chọn con đường khác biệt."
+  ],
+  "quotes": [
+   "Geely là một đứa trẻ sơ sinh của ngành ô tô thế kỷ 21. Nó được sinh ra trong một gia đình không mấy khá giả, không có xuất thân hào nhoáng, không có nền tảng để dựa vào, giấy khai sinh cũng trắc trở, luôn bị xem thường. Làm sao chúng tôi có thể trưởng thành một cách lành mạnh trong một môi trường khắc nghiệt đến vậy? Chúng tôi chỉ có thể hiểu rõ chính mình, cắm đầu làm việc, khiêm cung học hỏi, nỗ lực không ngừng, dồn toàn bộ tâm huyết theo một định hướng, để hoàn thành một đại sự.",
+   "― Lý Thư Phúc",
+   "Ba bài học quan trọng cho Geely. Thứ nhất, nó thay đổi tư duy làm xe của Geely: chất lượng cao không chỉ đạt được thông qua sản xuất mà còn phải thông qua thiết kế và phát triển. Thứ hai, trong sản xuất ô tô, cần tuân thủ tiêu chuẩn cao và yêu cầu nghiêm ngặt, chứ không phải cố gắng tiết kiệm từng đồng. Và thứ ba, công nghệ cốt lõi nhất định phải do mình làm chủ, nếu không sẽ luôn bị người khác kiềm chế.”",
+   "Nguồn nhân lực là cốt lõi, và là yếu tố không thể thiếu cho thành công dài hạn của doanh nghiệp. Sự phát triển của ngành ô tô cần có sự hậu thuẫn từ một dòng chảy liên tục của những nhân tài xuất chúng."
+  ],
+  "reviews": [
+   "Đây là một cuốn sách phân tích sâu và hay. Tăng trưởng phi tuyến tính là một công trình nghiên cứu giàu tính thực tiễn, kết hợp nhuần nhuyễn giữa lý thuyết và case study Geely. Sách làm rõ cách một doanh nghiệp thị trường mới nổi có thể vượt qua hạn chế nguồn lực, tận dụng lợi thế người đi sau và bứt phá toàn cầu. Điểm mạnh nhất là sự cụ thể, giàu ví dụ, dễ áp dụng cho cả giới học thuật lẫn doanh nhân. Đây là cuốn sách hữu ích cho những ai muốn tìm kiếm chiến lược khác biệt để dẫn dắt doanh nghiệp trong kỷ nguyên cạnh tranh toàn cầu."
+  ],
+  "topic": "K"
+ },
+ {
+  "slug": "hieu-de-chon",
+  "title": "Hiểu để chọn",
+  "sub": "Cùng thế hệ trẻ khám phá nghề Du lịch",
+  "author": "Nguyễn Thị Huyền Trang",
+  "translator": "",
+  "price": null,
+  "pages": "",
+  "size": "",
+  "form": "",
+  "nxb": "",
+  "isbn": "",
+  "month": 5,
+  "year": 2025,
+  "cover": "/img/htxb/hieu-de-chon.webp",
+  "sample": "https://drive.google.com/file/d/1Tb6DToigLyhEEpFSnhrtC2qcGEUzcs50/view",
+  "desc": [
+   "✔Học sinh, sinh viên hiểu đúng ngành, chọn đúng lối đi để không “đứt gánh giữa đường”.",
+   "✔Phụ huynh gỡ bỏ định kiến, đồng hành cùng con trên hành trình nghề nghiệp mà không áp đặt.",
+   "✔Người trẻ đang đi làm tìm lại cảm hứng và hướng phát triển bền vững trong ngành.",
+   "Ngành du lịch không chỉ là nghề, mà còn là cánh cửa mở ra thế giới và cơ hội chinh phục thu nhập xứng đáng. Nhưng thành công chỉ đến với ai biết rõ mình đi đâu và cần chuẩn bị gì ngay từ hôm nay!",
+   "III. ĐIỂM ĐẶC BIỆT CỦA SÁCH",
+   "1. Cung cấp các thông tin rõ ràng và đúng về các ngành nghề của du lịch",
+   "2. Giải tỏa nỗi lo “chọn sai nghề” bằng sự thật nghề",
+   "Sách không tô hồng ngành dịch vụ – du lịch, cũng không bi quan hóa, mà cho thấy một cách làm nghề “có mồ hôi – có giọt nước mắt – nhưng cũng có lý do để bước tiếp”. Chính sự thẳng thắn ấy lại là điều người trẻ đang cần: hiểu đúng để không chọn sai.",
+   "3.  Không áp đặt – chỉ dẫn đường",
+   "Tác giả không đưa ra câu trả lời thay người đọc. Thay vào đó, sách đóng vai trò như một “người đồng hành” – gợi mở các câu hỏi đúng, giúp người trẻ đối thoại với chính mình. Đây là điểm hay hiếm thấy trong nhiều sách hướng nghiệp hiện nay – nơi thường chỉ có “lời khuyên nhanh”.",
+   "4. Đọc được cả bằng mắt của phụ huynh",
+   "Một điểm độc đáo của sách là: không chỉ viết cho người trẻ, mà còn dành cho phụ huynh. Qua những phân tích ngắn gọn nhưng sắc sảo, cha mẹ có thể hiểu được vì sao con chọn nghề ấy, con đang vật lộn với điều gì – từ đó thay đổi cách đồng hành."
+  ],
+  "readers": [
+   "Học sinh - sinh viên đang phân vân chọn ngành, đặc biệt quan tâm đến lĩnh vực du lịch – dịch vụ.",
+   "Người trẻ (18-30 tuổi) đang cân nhắc lại lựa chọn nghề nghiệp, hoặc muốn tìm hiểu bản chất công việc trước khi gắn bó lâu dài.",
+   "Phụ huynh muốn hiểu rõ hơn hành trình nghề nghiệp của con trong ngành dịch vụ để có thể đồng hành đúng cách.",
+   "Nhà giáo – tư vấn hướng nghiệp, người làm nhân sự, người đào tạo nội bộ… cần ví dụ thực tiễn để truyền cảm hứng hoặc tư vấn định hướng nghề cho người trẻ."
+  ],
+  "bio": [
+   "Nguyễn Thị Huyền Trang có gần 20 năm kinh nghiệm trong ngành du lịch, từng đảm nhiệm vai trò quản lý khách sạn, giảng dạy và tư vấn chiến lược cho các doanh nghiệp kinh doanh lưu trú.",
+   "Kinh nghiệm kết hợp giữa thực tiễn và đào tạo giúp tác giả có cái nhìn toàn diện về nghề. Cuốn sách được viết như một tài liệu định hướng, nhằm hỗ trợ phụ huynh và thế hệ trẻ hiểu đúng về ngành du lịch trước khi đưa ra lựa chọn nghề nghiệp phù hợp.",
+   "THÔNG TIN CƠ BẢN",
+   "Số trang: 296",
+   "Bìa mềm tay gấp",
+   "Khổ sách: 14x20.5",
+   "Giá: 195.000Đ",
+   "ISBN: 978-604-409-241-6"
+  ],
+  "highlights": [],
+  "quotes": [
+   "“Mục tiêu của cuốn sách là giúp bạn chọn trong hiểu biết, thay vì chọn vì nghe theo số đông hay vì kỳ vọng không rõ ràng.”",
+   "“Cuốn sách không tô hồng ngành nghề, cũng không đóng vai trò truyền cảm hứng một cách sáo rỗng. Nó đơn giản là tập hợp những quan sát và trải nghiệm thực tế, để nếu bạn cần một góc nhìn khác, bạn có thể tìm thấy ở đây. Nếu bạn muốn soi chiếu lại hành trình đã qua, muốn điều chỉnh bước đi, hoặc chỉ đơn giản cần xác nhận rằng mình vẫn đi đúng hướng thì cuốn sách này có thể là một người bạn đồng hành đáng tin cậy.”",
+   "“Dù bạn đang ở vị trí nào trong hành trình nghề nghiệp, điều cuốn sách hướng đến vẫn là một điểm chung: giúp người đọc ra quyết định một cách vững vàng hơn. Không phải dựa vào cảm hứng nhất thời, mà dựa vào hiểu biết rõ ràng, thực tế ngành nghề, và cả khả năng nhìn nhận bản thân một cách nghiêm túc.”",
+   "“Làm cha mẹ trong thời đại này, đôi khi chính là người đi bên cạnh, giữ bước chân vừa đủ chậm để lắng nghe, vừa đủ gần để chia sẻ, và vừa đủ xa để con tự bước đi trên con đường của riêng mình.”"
+  ],
+  "reviews": [],
+  "topic": "G"
+ },
+ {
+  "slug": "leaders-create-leaders",
+  "title": "Leaders Create Leaders",
+  "sub": "Bring out the best in others, by bringing out the best in you",
+  "author": "Warren Eng",
+  "translator": "",
+  "price": 580000,
+  "pages": "220",
+  "size": "15x23",
+  "form": "Bìa cứng áo ôm",
+  "nxb": "Thế giới",
+  "isbn": "978-632-02-0357-4",
+  "month": null,
+  "year": 2025,
+  "cover": "/img/htxb/leaders-create-leaders.webp",
+  "sample": "https://drive.google.com/file/d/13vtK7D2kPB_1_jsQZ70cJvCVwuF3shvC/view",
+  "desc": [
+   "Leaders Create Leaders là một cuốn sách quản trị và phát triển bản thân xoay quanh triết lý cốt lõi rằng sứ mệnh cao cả nhất của một nhà lãnh đạo không phải là tạo ra những người đi theo, mà là tạo ra những thế hệ lãnh đạo kế cận. Tác phẩm dẫn dắt người đọc đi qua một lộ trình chuyển hóa nội tâm sâu sắc với thông điệp: để khơi dậy những điều tốt đẹp nhất ở người khác, trước tiên bạn phải khai phá và làm chủ được phiên bản tốt nhất của chính mình. Xuyên suốt các chương sách, tác giả sử dụng những hình tượng ẩn dụ sống động như “điệu nhảy lãnh đạo” hay “hành trình của người hùng” để giải mã các rào cản tâm lý và cung cấp những công cụ thực chiến như bốn trụ cột lãnh đạo và năm giai đoạn trưởng thành. Cuốn sách khẳng định rằng lãnh đạo không chỉ là một vị trí công tác mà là một sự lựa chọn về lối sống và thái độ, nơi sự thấu cảm, tầm nhìn và khả năng truyền cảm hứng được kết hợp để xây dựng những tổ chức bền vững và nhân văn."
+  ],
+  "readers": [
+   "Những người đang dẫn dắt đội ngũ và muốn nâng tầm phong cách lãnh đạo từ “kiểm soát” sang “truyền cảm hứng” và “trao quyền”.",
+   "Các cá nhân đang trong lộ trình phát triển sự nghiệp, muốn xây dựng nền tảng tư duy và kỹ năng quản trị bản thân bài bản.",
+   "Những người chịu trách nhiệm xây dựng văn hóa học tập và lộ trình phát triển tài năng trong tổ chức.",
+   "Bất kỳ ai quan tâm đến việc phát triển trí tuệ cảm xúc, khả năng gây ảnh hưởng tích cực và tìm kiếm ý nghĩa trong công việc cũng như cuộc sống."
+  ],
+  "bio": [
+   "Nhà sáng lập và CEO của Leaders Create Leaders."
+  ],
+  "highlights": [
+   "Triết lý “Lãnh đạo tự thân”: Cuốn sách tạo ra sự khác biệt khi dành một phần lớn nội dung để hướng dẫn độc giả cách lãnh đạo chính mình. Tác giả tin rằng sự yếu kém trong quản lý đội ngũ thường bắt nguồn từ việc nhà lãnh đạo chưa hiểu rõ giá trị và nỗi sợ của bản thân.",
+   "Thay vì chỉ nói lý thuyết suông, bản thảo cung cấp các mô hình cụ thể như: Bốn trụ cột của Lãnh đạo, Năm giai đoạn tăng trưởng, Ba câu hỏi thần kỳ.",
+   "Ứng dụng đưa cấu trúc kể chuyện kinh điển này vào môi trường công sở giúp các nhà lãnh đạo thấu hiểu những giai đoạn thăng trầm mà nhân viên phải trải qua, từ đó có sự hỗ trợ kịp thời và nhân văn hơn.",
+   "Nội dung còn có các phần bài tập giúp người đọc chuyển hóa kiến thức thành hành động ngay lập tức.",
+   "Tác giả khéo léo lồng ghép sự quyết liệt, logic của quản trị hiện đại phương Tây với sự tĩnh lặng, thấu cảm của triết lý phương Đông."
+  ],
+  "quotes": [
+   "THÔNG TIN KHÁC VỀ TÁC GIẢ/TÁC PHẨM [các thông tin, sự kiện thú vị, gây sốc/ tò mò/ lôi cuốn… độc giả - nếu có]"
+  ],
+  "reviews": [],
+  "topic": "K"
+ },
+ {
+  "slug": "dogme-2-0-day-hoc-a-ra-the",
+  "title": "Dogme 2.0 – Dạy học: À… Ra thế!",
+  "sub": "Hành trình “buông”… để dạy trong kỷ nguyên mạng lưới AI",
+  "author": "Nguyễn Nhật Quang",
+  "translator": "",
+  "price": 163000,
+  "pages": "152",
+  "size": "14x20.5",
+  "form": "Bìa mềm tay gấp, màng co",
+  "nxb": "Thế Giới",
+  "isbn": "978-632-604-709-7",
+  "month": null,
+  "year": 2025,
+  "cover": "/img/htxb/dogme-2-0-day-hoc-a-ra-the.webp",
+  "sample": "https://drive.google.com/file/d/1XZ73cIh8aV-LfFhRbIfEYUpONTlZLZSd/view",
+  "desc": [
+   "Dogme 2.0 là lời tâm tình, là bản tuyên ngôn trầm lặng nhưng quyết liệt của một người thầy đã từng “dạy như một cỗ máy” nhưng chọn bước ra khỏi vai diễn để tìm về bản chất chân thực nhất của việc dạy học: giao tiếp, kết nối và sự hiện diện con người.",
+   "Lấy cảm hứng từ phong trào làm phim Dogme 95 của Đan Mạch và triết lý giáo dục “Dogme ELT” của Scott Thornbury, Nguyễn Nhật Quang đã đi từ một lớp học rập khuôn – đầy giáo án, băng đĩa và slide – đến một không gian học tập sống động, nơi học trò được nói, được đặt câu hỏi, được tò mò, và người thầy được “biến mất” đúng lúc để sự học tự khởi sinh.",
+   "Cuốn sách mở ra hành trình cá nhân sâu sắc, với những khúc quanh đau đáu: từ kiệt sức nghề giáo đến khoảnh khắc “à… ra thế!” đầu tiên khi một học sinh giơ tay hỏi ngoài kịch bản; từ triết lý giáo dục đến ứng dụng công nghệ, từ hội thoại thực đến ngôn ngữ hiện khởi. Không áp đặt, không dạy lý thuyết suông, Dogme 2.0 là một lớp học mở, không giáo án nhưng đầy tính người – nơi người thầy vừa là “người làm vườn”, vừa là người thắp lại ánh sáng trong ánh mắt học trò.",
+   "Cuốn sách đặc biệt phù hợp trong thời đại mà AI, ChatGPT và các công cụ công nghệ đang dần thay thế vai trò truyền đạt kiến thức của người thầy. Khi học sinh có thể tra Google trong 5 giây để biết nghĩa một từ tiếng Anh, hay dùng ChatGPT để viết một bài luận chỉ trong vài phút, thì người thầy không thể chỉ là “máy phát kiến thức” nữa. Dogme 2.0 không đưa ra công thức chống lại công nghệ, mà chỉ ra một con đường mới: người thầy cần quay trở lại với bản chất nhân văn của việc dạy – biết lắng nghe, đặt câu hỏi, kết nối, đồng hành và kiến tạo trải nghiệm học tập mang tính cá nhân và có ý nghĩa. Trong một thế giới đầy dữ liệu, điều còn thiếu chính là sự thấu cảm, sự hiện diện và năng lực dẫn dắt tư duy – những điều mà chỉ con người mới có thể mang lại.",
+   "Đây không chỉ là một cuốn sách về phương pháp giảng dạy. Đó là một hành trình chuyển hóa – từ mỏi mệt đến tỉnh thức, từ áp lực đến giải phóng, từ “người truyền đạt” trở thành “người đồng hành”. Một cuốn sách nhẹ nhàng nhưng mạnh mẽ, viết cho những người đang tìm lại chính mình giữa cơn xoáy thay đổi của nghề dạy trong kỷ nguyên số."
+  ],
+  "readers": [
+   "  Cuốn sách thu hút sự chú ý của các giáo viên, giảng viên, quản lý giáo dục ở mọi cấp học,  người làm đào tạo nội bộ, người xây dựng chương trình học",
+   "  Sinh viên sư phạm, nghiên cứu viên ngành giáo dục, ngôn ngữ học ứng dụng",
+   "  Các phụ huynh muốn hiểu sâu hơn về việc học thực sự diễn ra như thế nào trong thời đại số",
+   "  Những ai từng bị “đánh gục” bởi mô hình giáo dục cũ và đang tìm lại ý nghĩa công việc"
+  ],
+  "bio": [
+   "Nguyễn Nhật Quang (MA, MBA, PhDc) là Giám đốc Trung tâm Ngoại ngữ & Công nghệ Thông tin, Trường Đại học Quốc tế Sài Gòn. Anh tốt nghiệp thủ khoa tại Đại học Curtin (Úc) và Đại học Fresenius (Đức), nổi bật với tư duy học thuật sắc sảo và tâm huyết trong giáo dục ngôn ngữ, tư duy phản biện và hợp tác quốc tế.",
+   "Anh từng đảm nhiệm vai trò Trưởng khoa Ngoại ngữ và Hợp tác Quốc tế tại Nova College, đồng thời là Điều phối viên Công bằng học thuật tại Hiệp hội Giảng dạy Tiếng Anh Quốc tế (International TESOL Association). Các nghiên cứu của anh tập trung vào Giải cấu trúc trong Giáo dục Ngôn ngữ, các mô hình giáo dục Phản tư – Khai phóng, với trọng tâm là tích hợp công nghệ trong giảng dạy. Là thành viên hội đồng biên tập và phản biện cho các tạp chí học thuật hàng đầu như TESL-EJ, TESOL Journal, CALL và JALTCALL, anh đóng góp tích cực vào việc thúc đẩy công bằng và đổi mới diễn ngôn trong giáo dục toàn cầu.",
+   "Anh từng nhận Giải thưởng Nhà nghiên cứu Xuất sắc của năm – International Luminary Award (2022), Bằng khen của Thủ tướng Chính phủ và Huy hiệu TP. HCM, khẳng định vị thế học giả tiên phong trong đổi mới giáo dục thông qua nghiên cứu, lãnh đạo và học tập suốt đời."
+  ],
+  "highlights": [],
+  "quotes": [
+   "“Tôi từng dạy như người máy. Không lên, không xuống, không sai giáo án. Và rồi, một câu hỏi ngoài kịch bản đã làm tôi khựng lại. Tôi chọn không trả lời. Và ánh sáng trong mắt học trò vụt tắt.”",
+   "“Tôi không còn là người truyền đạt nữa… Mục tiêu tối thượng của tôi là tạo điều kiện để ngôn ngữ đích thực bật ra từ chính nhu cầu giao tiếp của học sinh.”",
+   "“Tôi đã từng nghĩ phải ‘hoàn thành giáo án’ mới là trách nhiệm. Nhưng giờ tôi biết: trách nhiệm thật sự là không đánh mất khoảnh khắc học tập đích thực.”",
+   "“Có thể nói Internet chính là đồng minh tuyệt vời của Dogme. Triết lý ‘không cần sách giáo khoa’ của Dogme trở nên khả thi hơn bao giờ hết khi tài nguyên học tập có ở khắp nơi, miễn phí và đa dạng. Tại sao phải gò ép học sinh vào một cuốn sách cứng nhắc, khi ta có thể linh hoạt sử dụng một video trên YouTube, một bài báo trên mạng, hay một bài đăng trên blog mà học sinh quan tâm?.”"
+  ],
+  "reviews": [
+   "“Lần đầu đọc cuốn sách này, tôi không chỉ thấy một công trình về phương pháp dạy và học, mà còn là một lời mời gọi tỉnh thức cho mọi giáo viên. Hãy tin vào sức mạnh của con người trong giao tiếp, hãy để ngôn ngữ được sinh ra từ đối thoại chân thật. Cuốn sách không áp đặt mô hình mà mở ra một không gian tự do để người dạy và người học cùng kiến tạo ý nghĩa. Dogme ở đây không còn là lý thuyết, mà là một cách sống, một triết lý sâu sắc về giáo dục.”",
+   "Tiến sĩ Đoàn Thị Huệ Dung",
+   "Trưởng khoa Ngoại ngữ, Trường Đại học Quốc tế Sài Gòn",
+   "Nguyên Chủ tịch Hội Nghiên cứu Giảng dạy Tiếng Anh Thành phố Hồ Chí Minh (TESOL-HCMC)"
+  ],
+  "topic": "G"
+ },
+ {
+  "slug": "kien-tao-van-hoa-tinh-gon",
+  "title": "Kiến tạo văn hóa tinh gọn",
+  "sub": "Creating a Lean Culture",
+  "author": "David Mann",
+  "translator": "",
+  "price": null,
+  "pages": "",
+  "size": "",
+  "form": "",
+  "nxb": "",
+  "isbn": "",
+  "month": null,
+  "year": 2025,
+  "cover": "/img/htxb/kien-tao-van-hoa-tinh-gon.webp",
+  "sample": "https://drive.google.com/file/d/1wv1RAUFQ-zy5weOC5tMJlc5I7KHpff2X/view",
+  "desc": [
+   "Tầm quan trọng của văn hóa Lean: Cuốn sách nhấn mạnh rằng để Lean thực sự thành công, tổ chức cần xây dựng một nền văn hóa hỗ trợ các nguyên tắc và thực hành Lean. Văn hóa Lean không chỉ là việc áp dụng các công cụ Lean, mà còn là việc thay đổi tư duy và hành vi của mọi người trong tổ chức.",
+   "Các công cụ để xây dựng văn hóa Lean: Cung cấp nhiều công cụ và phương pháp để xây dựng văn hóa Lean, bao gồm: Lãnh đạo Lean (Vai trò của lãnh đạo trong việc thúc đẩy và duy trì văn hóa Lean); Giao tiếp và đào tạo (Tầm quan trọng của việc truyền đạt các nguyên tắc Lean và đào tạo nhân viên về các công cụ Lean); Hệ thống quản lý hằng ngày (Sử dụng các hệ thống quản lý hằng ngày để theo dõi tiến độ và giải quyết vấn đề); Cải tiến liên tục (Xây dựng một văn hóa cải tiến liên tục, nơi mọi người luôn tìm kiếm các cách để cải thiện quy trình).",
+   "Duy trì văn hóa Lean: Thảo luận về các thách thức trong việc duy trì văn hóa Lean và cung cấp các chiến lược để vượt qua những thách thức này. Đồng thời nhấn mạnh rằng việc duy trì văn hóa Lean là một quá trình liên tục đòi hỏi sự cam kết và nỗ lực từ mọi người trong tổ chức."
+  ],
+  "readers": [
+   "Các nhà quản lý và lãnh đạo doanh nghiệp:",
+   "Người muốn áp dụng phương pháp Lean để nâng cao hiệu quả hoạt động của tổ chức.",
+   "Người quan tâm đến việc xây dựng văn hóa doanh nghiệp tích cực và bền vững.",
+   "Người muốn tìm hiểu các công cụ và phương pháp để duy trì sự cải tiến liên tục trong tổ chức.",
+   "Các chuyên gia về Lean và cải tiến quy trình:",
+   "Người muốn nâng cao kiến thức và kỹ năng về Lean.",
+   "Người muốn tìm hiểu các phương pháp thực tiễn để triển khai Lean thành công.",
+   "Người muốn cập nhật các xu hướng và công cụ Lean mới nhất."
+  ],
+  "bio": [
+   "Giám đốc Công ty tư vấn Lean David Mann",
+   "Giảng viên chương trình Khoa học Quản lý tại Trường Kinh doanh Fisher – Đại học Bang Ohio (Mỹ).",
+   "Ông là nhà tâm lý học tổ chức và nhận bằng Tiến sĩ tại Đại học Michigan.",
+   "Ông có kinh nghiệm giảng dạy và huấn luyện về chuyển đổi Lean trong nhiều lĩnh vực, từ sản xuất, quy trình kinh doanh của doanh nghiệp, đến các tổ chức y tế.",
+   "Ông là thành viên ban giám khảo Giải thưởng Shingo cho Mạng lưới Lean của Honda; thành viên của Ban Cố vấn Chuyển đổi Lean của Hệ thống Y tế Saint Mary (Michigan)…",
+   "Cuốn sách Kiến tạo văn hóa tinh gọn của ông đoạt Giải thưởng Shingo và được dịch ra nhiều thứ tiếng với hơn 100.000 bản đã phát hành.",
+   "THÔNG TIN CƠ BẢN",
+   "Số trang: 448"
+  ],
+  "highlights": [
+   "Tập trung vào văn hóa Lean: Cuốn sách không chỉ hướng dẫn cách áp dụng các công cụ Lean, mà còn nhấn mạnh tầm quan trọng của việc xây dựng một văn hóa doanh nghiệp hỗ trợ các nguyên tắc Lean. Đây là điểm khác biệt so với nhiều cuốn sách khác về Lean, thường chỉ tập trung vào các công cụ và kỹ thuật.",
+   "Cung cấp các công cụ và phương pháp thực tiễn: Cuốn sách cung cấp nhiều công cụ và phương pháp cụ thể để xây dựng và duy trì văn hóa Lean, bao gồm: vai trò lãnh đạo Lean; giao tiếp và đào tạo hiệu quả; hệ thống quản lý hằng ngày; cải tiến liên tục. Các công cụ và phương pháp này được trình bày rõ ràng và dễ áp dụng.",
+   "Cập nhật các xu hướng và công cụ Lean mới nhất.",
+   "Nội dung bao gồm các nghiên cứu điển hình và ví dụ thực tế để minh họa các khái niệm Lean.",
+   "Tính ứng dụng cao, phù hợp với nhiều đối tượng khác nhau, từ các nhà quản lý và lãnh đạo doanh nghiệp đến các chuyên gia về Lean và cải tiến quy trình.",
+   "Các nguyên tắc và công cụ được trình bày trong cuốn sách có thể được áp dụng trong nhiều ngành nghề và lĩnh vực khác nhau.",
+   "Nhấn mạnh vào việc làm thế nào để duy trì một văn hóa Lean trong thời gian dài và nêu ra những khó khăn và cách thức để vượt qua những khó khăn đó."
+  ],
+  "quotes": [
+   "Mục lục:",
+   "01. HỆ THỐNG QUẢN LÝ LEAN LÀ GÌ? CÁC YẾU TỐ CHÍNH CỦA QUẢN LÝ LEAN",
+   "Chương 1 Mảnh ghép còn thiếu trong Lean: hệ thống quản lý",
+   "Chương 2 Các yếu tố chính của hệ thống quản lý Lean"
+  ],
+  "reviews": [],
+  "topic": "K"
+ },
+ {
+  "slug": "quan-tri-doanh-nghiep-vua-va-nho",
+  "title": "Quản trị doanh nghiệp vừa và nhỏ",
+  "sub": "Chiến lược phát triển bền vững",
+  "author": "",
+  "translator": "",
+  "price": null,
+  "pages": "",
+  "size": "",
+  "form": "",
+  "nxb": "",
+  "isbn": "",
+  "month": null,
+  "year": 2025,
+  "cover": "/img/htxb/quan-tri-doanh-nghiep-vua-va-nho.webp",
+  "sample": "https://drive.google.com/file/d/19C9PjFMm3gwyC6UY-DAB5LirR2ArvhMA/view",
+  "desc": [
+   "Trong bối cảnh nền kinh tế Việt Nam không ngừng phát triển, doanh nghiệp vừa và nhỏ ngày càng đóng vai trò quan trọng, tạo công ăn việc làm và thúc đẩy đổi mới sáng tạo. Tuy nhiên, quy mô nhỏ cũng kéo theo những hạn chế như thiếu vốn, thiếu kinh nghiệm quản lý và khó khăn trong cạnh tranh. Hiểu rõ điều này, tác giả Lê Đình Hiền – một doanh nhân đi lên từ hai bàn tay trắng, đã biên soạn cuốn sách này nhằm cung cấp những kiến thức nền tảng và giải pháp thực tiễn giúp doanh nghiệp vượt qua thách thức.",
+   "Cuốn sách không chỉ dừng lại ở lý thuyết mà còn mang đến những kinh nghiệm thực chiến, giúp người đọc dễ dàng áp dụng vào thực tế. Tác giả tập trung vào các chiến lược quản trị tài chính, nhân sự, vận hành và tiếp thị, đồng thời giới thiệu những mô hình quản trị hiệu quả trong thời đại số. Đặc biệt, cuốn sách nhấn mạnh vào việc ứng dụng công nghệ để nâng cao năng lực cạnh tranh, giúp doanh nghiệp tối ưu hóa hoạt động và phát triển bền vững.",
+   "Với cách trình bày logic, rõ ràng và những bài học thực tiễn, cuốn sách này sẽ là hành trang không thể thiếu cho bất kỳ ai đang hoặc chuẩn bị bước vào con đường khởi nghiệp."
+  ],
+  "readers": [
+   "Cuốn sách hướng đến nhiều đối tượng độc giả khác nhau, đặc biệt là những người quan tâm đến kinh doanh, khởi nghiệp và quản trị doanh nghiệp. Dưới đây là những nhóm độc giả chính:",
+   "Các chủ doanh nghiệp vừa và nhỏ mong muốn cải thiện kỹ năng quản lý và phát triển doanh nghiệp.",
+   "Những người khởi nghiệp cần định hướng và chiến lược để tránh sai lầm phổ biến.",
+   "Sinh viên ngành kinh tế, quản trị kinh doanh muốn học hỏi từ những kinh nghiệm thực tiễn.",
+   "Nhà đầu tư, chuyên gia tư vấn doanh nghiệp đang tìm kiếm góc nhìn về thị trường DNVVN."
+  ],
+  "bio": [],
+  "highlights": [
+   "Cuốn sách mang tính thực tiễn cao, không chỉ đưa ra lý thuyết quản trị mà còn chia sẻ những trải nghiệm thực tế từ chính hành trình kinh doanh của tác giả.",
+   "Tích hợp chiến lược truyền thống với các phương pháp quản trị hiện đại, đặc biệt là ứng dụng công nghệ và trí tuệ nhân tạo (AI) vào quản lý doanh nghiệp.",
+   "Hướng đến doanh nghiệp vừa và nhỏ – nhóm doanh nghiệp chiếm tỷ lệ lớn trong nền kinh tế nhưng thường thiếu kiến thức bài bản về quản trị.",
+   "Cung cấp lộ trình cụ thể, bài bản, dễ áp dụng cho những người khởi nghiệp, giúp họ tránh được những sai lầm phổ biến."
+  ],
+  "quotes": [
+   "\"Doanh nghiệp vừa và nhỏ, dù có quy mô khiêm tốn nhưng đã và đang đóng vai trò then chốt trong nền kinh tế hiện đại.\"",
+   "\"Những thách thức này không chỉ ảnh hưởng đến hiệu suất hoạt động mà còn tác động đến khả năng mở rộng và duy trì sự phát triển bền vững.\"",
+   "\"Nếu biết tận dụng cơ hội, khai thác hiệu quả nguồn lực sẵn có và áp dụng các chiến lược quản trị hiệu quả, doanh nghiệp vừa và nhỏ không chỉ có thể tồn tại mà còn vươn lên mạnh mẽ, tạo dấu ấn riêng trên thị trường.\"",
+   "\"Cuốn cẩm nang này vì thế không chỉ là một tài liệu tham khảo, mà thực sự là hành trang quý giá cho bất kỳ ai đang hoặc sẽ dấn thân vào con đường kinh doanh.\""
+  ],
+  "reviews": [
+   "Từ chính hành trình của mình, anh Lê Đình Hiền đã viết nên cuốn cẩm nang này – một công trình không chỉ chứa đựng kiến thức về quản trị doanh nghiệp mà còn là những trải nghiệm thực tế quý báu, được đúc kết qua bao năm tháng lăn lộn trên thương trường. Đây là cuốn sách dành cho tất cả những ai muốn khởi nghiệp, muốn bước chân vào con đường kinh doanh dù chưa từng qua bất cứ trường lớp đào tạo chính quy nào về quản trị. Ở đây, người đọc sẽ tìm thấy một khuôn mẫu rõ ràng, một lộ trình cụ thể với từng bước đi, từng kỹ năng, từng kỹ thuật cần thiết để hình thành, vận hành và phát triển một doanh nghiệp bền vững.",
+   "Nguyễn Cảnh Bình",
+   "Chủ tịch Alpha Books",
+   "Viện trưởng Viện Đào tạo Lãnh đạo ABG"
+  ],
+  "topic": "K"
+ },
+ {
+  "slug": "quan-tri-cong-ty-hien-dai",
+  "title": "Quản trị công ty hiện đại",
+  "sub": "99 bài học truyền cảm hứng cho HĐQT và BĐH cấp cao",
+  "author": "Dr. Toan Tran",
+  "translator": "",
+  "price": 275000,
+  "pages": "352",
+  "size": "14.5x20.5",
+  "form": "Bìa mềm tay gấp, màng co",
+  "nxb": "Công Thương",
+  "isbn": "978-632-612-479-8",
+  "month": null,
+  "year": 2025,
+  "cover": "/img/htxb/quan-tri-cong-ty-hien-dai.webp",
+  "sample": "https://drive.google.com/file/d/1fP_zO8eulo0k-Q_PgKqryAvbqmT8eXdY/view",
+  "desc": [
+   "Quản Trị Công Ty Hiện Đại: 99 Bài Học Truyền Cảm Hứng được biên soạn dựa trên cuốn sách New Corporate Governance của Giáo sư Martin Hilb, Giám đốc Điều hành Trung tâm Quản trị Doanh nghiệp Quốc tế (ICCG), Thụy Sĩ, đã được xuất bản bằng 10 ngôn ngữ dựa trên kinh nghiệm quốc tế của Giáo sư trong thực tiễn hoạt động HĐQT, nghiên cứu và giảng dạy.",
+   "Các tác giả chọn phong cách hành văn bình dị, dễ hiểu nhưng vẫn giữ nguyên chiều sâu học thuật. Mỗi mô hình, mỗi nguyên tắc trong sách đều được gắn với câu chuyện, ví dụ và so sánh cụ thể, giúp độc giả không chỉ “hiểu” mà còn “cảm nhận” để có thể “hành động”. Những thách thức ở tầm quốc tế được soi chiếu vào bối cảnh địa phương, để mỗi trang sách không chỉ nói về lý thuyết, mà còn là lời giải cho những đề tài và vấn đề hằng ngày của doanh nghiệp tại Việt Nam.",
+   "Nội dung sách được chia thành bốn phần theo “mô hình KISS đảo ngược” của Giáo sư Hilb: Situational (thuận theo hoàn cảnh), Strategic (hướng theo chiến lược), Integrated (luôn giữ đồng bộ) và Keep it Controlled (luôn luôn kiểm soát)."
+  ],
+  "readers": [
+   "Các thành viên Hội đồng Quản trị: Những người được xem là “bộ não chiến lược” của doanh nghiệp và chịu trách nhiệm định hướng và kiểm soát hoạt động của công ty.",
+   "Các doanh nhân và nhà quản lý cấp cao: Cuốn sách giúp họ nâng tầm tổ chức và áp dụng kiến thức quản trị vào thực tiễn."
+  ],
+  "bio": [
+   "Chuyên gia trong lĩnh vực Ngân hàng Đầu tư, Ngân hàng Tư nhân, Quản lý Quỹ, Hoạch định Thừa kế, Quản lý Tài sản và Văn phòng Gia đình ở châu Âu, Mỹ và châu Á, đồng thời là giảng viên tại nhiều trường đại học về Tài chính và Quản trị Công ty.",
+   "Dr. Trung Dinh",
+   "Chuyên gia cố vấn và giảng viên trong lĩnh vực Quản trị Công ty và Hoạch định Chiến lược với hơn 25 kinh nghiêm làm việc tại châu Âu và châu Á cùng các tập đoàn đa quốc gia, công ty niêm yết và doanh nghiệp gia đình.",
+   "Cả hai tác giả là cộng sự danh mục của Trung tâm Quản trị Doanh nghiệp Quốc tế (ICCG), Thụy Sĩ."
+  ],
+  "highlights": [],
+  "quotes": [
+   "99 bài học – Sao không là 100 cho tròn?",
+   "Chuyện kể rằng ở một làng chài ven biển xa xôi, có một ông lão đánh cá tên là Lão Dương Cơ. Ông không phải là người đánh bắt được nhiều cá nhất làng, cũng không phải là người có thuyền to hay lưới dày. Nhưng dân chài quanh vùng ai cũng nể ông bởi vì ông có “99 cách câu cá”.",
+   "Một hôm, có nhà báo trẻ từ thành phố tìm tới làng. Anh nghe đồn về Lão Dương Cơ và nhất quyết tìm gặp để phỏng vấn. Trong buổi trò chuyện bên bến nước, anh nhà báo hỏi:",
+   "Thưa lão, người ta nói lão biết tận 99 cách để câu cá, sao không làm tròn luôn thành 100 cho đẹp?"
+  ],
+  "reviews": [
+   "“Không chỉ đơn thuần là xuất bản một cuốn sách trên toàn thế giới bằng nhiều ngôn ngữ khác nhau, mà còn, khi cần thiết, điều chỉnh ngôn ngữ và cách diễn đạt cho phù hợp với văn hóa từng quốc gia, từ đó giúp tác phẩm trở nên dễ hiểu hơn với đối tượng độc giả rộng rãi.”",
+   "Giáo sư Martin Hilb",
+   "Giám đốc Điều hành Trung tâm Quản trị Doanh nghiệp Quốc tế (ICCG), Thụy Sĩ",
+   "“Cuốn sách là sự kết hợp hiếm có giữa chiều sâu học thuật và tính ứng dụng thực tiễn, khai mở một mô hình KISS đảo ngược độc đáo, phù hợp bối cảnh Việt Nam. Các tác giả dẫn dắt bằng văn phong mạch lạc, gần gũi nhưng vẫn thấm đẫm tư duy chiến lược, giúp độc giả vừa nắm vững khung lý thuyết, vừa nhìn thấy cách triển khai trong đời sống doanh nghiệp. Đây không chỉ là tài liệu tham khảo cho lãnh đạo, mà còn là kim chỉ nam cho những ai khát khao kiến tạo giá trị bền vững, nâng tầm tổ chức và truyền cảm hứng cho cộng đồng.”"
+  ],
+  "topic": "K"
+ },
+ {
+  "slug": "tu-duy-moi-trong-quan-tri",
+  "title": "Tư duy mới trong quản trị",
+  "sub": "Từ đổi mới đến bứt phá và phát triển bền vững",
+  "author": "MBA Tưởng Thanh Sơn",
+  "translator": "",
+  "price": null,
+  "pages": "",
+  "size": "",
+  "form": "",
+  "nxb": "",
+  "isbn": "",
+  "month": null,
+  "year": 2025,
+  "cover": "/img/htxb/tu-duy-moi-trong-quan-tri.webp",
+  "sample": "https://drive.google.com/file/d/1EbzvoP3meG3GxCdo7_6KC4nR6d_-xJzq/view",
+  "desc": [
+   "Cuốn sách \"Tư duy mới trong quản trị\" tập trung vào việc thay đổi góc nhìn quản trị để doanh nghiệp có thể bứt phá và phát triển bền vững. Các tác giả hướng đến tư duy quản trị linh hoạt, đổi mới sáng tạo và ứng dụng thực tế, đặc biệt phù hợp với môi trường kinh doanh Việt Nam.",
+   "Tư duy quản trị hiện đại: Doanh nghiệp không chỉ cần có chiến lược dài hạn mà còn phải linh hoạt trong việc thích nghi với thay đổi của thị trường.",
+   "Mô hình 3P (People - Process - Performance): Xây dựng hệ thống quản trị bền vững dựa trên con người, quy trình và hiệu suất.",
+   "Tam giác 3R (Risk - Reality - Related): Cách doanh nghiệp đối mặt với rủi ro, phân tích bối cảnh và tối ưu các yếu tố liên quan để duy trì sự phát triển.",
+   "Chiến lược nâng cao năng suất và hiệu quả: Tối ưu hóa quy trình làm việc và quản trị tài nguyên để đạt hiệu suất cao nhất.",
+   "Phát triển văn hóa doanh nghiệp bền vững: Xây dựng môi trường làm việc tích cực, khuyến khích đổi mới sáng tạo.",
+   "Ứng dụng công nghệ trong quản trị: Chuyển đổi số và sử dụng công nghệ để nâng cao năng lực cạnh tranh."
+  ],
+  "readers": [
+   "Đây là một cuốn sách hữu ích dành cho các nhà lãnh đạo, quản lý và những ai muốn tìm hiểu về tư duy quản trị hiện đại, giúp doanh nghiệp phát triển mạnh mẽ trong bối cảnh kinh tế biến động.",
+   "Các doanh nghiệp SMEs muốn tối ưu hóa hoạt động và tăng hiệu quả."
+  ],
+  "bio": [
+   "Thạc sỹ Quản trị kinh doanh và Kỹ sư hóa Silicat.",
+   "Hơn 20 năm kinh nghiệm đồng hành cùng doanh nghiệp Việt trong vai trò tư vấn và người bạn đáng tin cậy, giúp định hình tư duy quản trị cho hàng trăm doanh nghiệp.",
+   "MBA Trần Nguyên Hà",
+   "Tư vấn trưởng NĂng suất Chất lượng, đã được chuyển giao công nghệ tư vấn quản lý từ các tổ chức quốc tế uy tín như JICA, Samsung, USAID-IPSC, RMIT và GIZ.",
+   "Hơn 12 năm giảng dạy tại các trường đại học và cao đẳng, chuyên gia thực chiến về giải pháp năng suất chất lượng.",
+   "Hành trình 10 năm đồng hành cùng 82 doanh nghiệp SMEs đã giúp ông tích lũy nhiều kinh nghiệm quý báu, được đúc kết trong cuốn sách này.",
+   "THÔNG TIN CƠ BẢN",
+   "Số trang: 164"
+  ],
+  "highlights": [
+   "Cuốn sách có một số điểm đặc biệt trong cách trình bày và triển khai nội dung:",
+   "🔹 Cách tiếp cận thực tế, dễ hiểu và trực quan",
+   "Sách không đi theo lối lý thuyết khô khan mà sử dụng nhiều ví dụ thực tiễn, câu chuyện doanh nghiệp để minh họa cho từng nguyên tắc quản trị.",
+   "Các khái niệm quản trị phức tạp được trình bày bằng ngôn ngữ dễ hiểu, có tính ứng dụng cao.",
+   "🔹 Sử dụng mô hình trực quan",
+   "Mô hình 3P (People - Process - Performance) và Tam giác 3R (Risk - Reality - Related) giúp doanh nghiệp có cách tiếp cận cụ thể để xây dựng hệ thống quản trị hiệu quả.",
+   "Các sơ đồ, bảng biểu và hình ảnh minh họa giúp người đọc dễ dàng nắm bắt và áp dụng kiến thức vào thực tế.",
+   "🔹 Phù hợp với thực tiễn doanh nghiệp Việt Nam"
+  ],
+  "quotes": [
+   "Nếu truyền thông về cuốn sách, bạn có thể nhấn mạnh:",
+   "📌 \"Từ xưởng cơ khí nhỏ đến thương hiệu xuất khẩu quốc tế - Câu chuyện của Công ty Tâm Giao\"",
+   "📌 \"Không có đổi mới tư duy, không thể thành công - Học cách quản trị từ một doanh nghiệp Việt\"",
+   "📌 \"Câu chuyện thực tế, bài học thiết thực - Cuốn sách dành cho mọi doanh nghiệp muốn bứt phá\""
+  ],
+  "reviews": [],
+  "topic": "K"
+ },
+ {
+  "slug": "thiet-ke-to-chuc-dua-tren-loi-kinh-doanh",
+  "title": "Thiết kế tổ chức dựa trên lõi kinh doanh",
+  "sub": "Công thức vàng để quản trị & vận hành doanh nghiệp hiệu quả",
+  "author": "Thạc sĩ Hoàng Trâm",
+  "translator": "",
+  "price": null,
+  "pages": "",
+  "size": "",
+  "form": "",
+  "nxb": "",
+  "isbn": "",
+  "month": null,
+  "year": 2025,
+  "cover": "/img/htxb/thiet-ke-to-chuc-dua-tren-loi-kinh-doanh.webp",
+  "sample": "https://drive.google.com/file/d/1jOy86gK2L6Yk6wFs4Cqa8yHIjlHHNF_i/view",
+  "desc": [
+   "Mỗi doanh nghiệp đều bắt đầu với những khát vọng lớn lao, nhưng không ít trong số đó bị chững lại hoặc thất bại vì thiếu một cấu trúc tổ chức phù hợp để thực hiện chiến lược, hoặc thiếu một hệ thống quản trị nhân sự bài bản để vận hành hiệu quả. Trong suốt gần hai thập kỷ đồng hành với các nhà lãnh đạo và quản lý, tôi đã chứng kiến nhiều câu chuyện thành công, nhưng cũng chứng kiến không ít thất bại của nhiều doanh nghiệp. Những câu hỏi như Làm thế nào để thiết kế một tổ chức vừa linh hoạt vừa hiệu quả? Làm thế nào để tối ưu hóa nguồn lực trong bối cảnh cạnh tranh khốc liệt và mang lại sự hài lòng cao nhất cho khách hàng? Làm thế nào để tổ chức, sắp xếp, bố trí, sử dụng, khai thác nguồn lực nhân sự thật sự hiệu quả? Làm thế nào để tất cả các hoạt động của doanh nghiệp được cấu trúc một cách trật tự, hiệu quả, tối ưu và gắn chặt với hiệu quả kinh doanh? luôn hiện hữu trong các cuộc đối thoại, các chương trình huấn luyện đào tạo và các dự án tư vấn, cố vấn đồng hành xây dựng hệ thống quản trị nhân sự cho doanh nghiệp hay tái cấu trúc doanh nghiệp. Chính từ những trăn trở này, cuốn sách Thiết kế tổ chức dựa trên lõi kinh doanh – Công thức vàng để quản trị và vận hành doanh nghiệp hiệu quả đã ra đời, mang theo mong muốn giúp các doanh nghiệp kinh doanh hiệu quả, khai thác & sử dụng các nguồn lực tối ưu và phát huy được các năng lực cốt lõi, gia tăng lợi thế cạnh tranh."
+  ],
+  "readers": [
+   "Lãnh đạo doanh nghiệp: Cung cấp những kiến thức và công cụ để xây dựng một tổ chức mạnh mẽ, linh hoạt và có khả năng thích ứng cao với những thay đổi của thị trường.",
+   "Quản lý cấp cao: Giúp hiểu rõ hơn về vai trò của thiết kế tổ chức trong việc đạt được các mục tiêu kinh doanh, đồng thời trang bị cho họ những kỹ năng để triển khai các thay đổi chiến lược và tối ưu hóa quy trình.",
+   "Chuyên gia tư vấn quản trị: Cung cấp những mô hình và phương pháp tiên tiến để nâng cao giá trị cho các dự án hỗ trợ doanh nghiệp.",
+   "Nhà quản lý nhân sự: Hướng dẫn chi tiết cách triển khai thiết kế tổ chức, xây dựng sơ đồ tổ chức bộ máy, thiết kế danh mục năng lực và hệ thống quy trình vận hành và các chỉ số KPI để đo lường đánh giá gắn với mô hình kinh doanh và hoạt động kinh doanh của doanh nghiệp."
+  ],
+  "bio": [
+   "Tên thật Nguyễn Thị Hoài Giang",
+   "Thạc sĩ Quản trị nhân lực.",
+   "Hơn 20 năm kinh nghiệm trong lĩnh vực Quản trị nhân sự & Phát triển tổ chức.",
+   "Chuyên gia trưởng/Giảng viên chính HRC Academy – đơn vị tiên phong trong lĩnh vực cung cấp các giải pháp quản trị nhân lực, hướng đến mục tiêu tối ưu hóa hiệu suất lao động cho doanh nghiệp, tổ chức và cộng đồng nhân sự.",
+   "Các doanh nghiệp từng đào tạo, tư vấn cố vấn: Vietnam Airline, Vinataba, Agridrone, Nippon Koei, Goldsun, Traphaco, BachkhoaAptech, Dingtea, Ames English...",
+   "THÔNG TIN CƠ BẢN",
+   "Số trang: 236",
+   "Bìa: mềm tay gấp"
+  ],
+  "highlights": [
+   "Tính thực tiễn và phù hợp với bối cảnh doanh nghiệp Việt Nam: Cuốn sách không chỉ dựa trên những lý thuyết kinh điển mà còn được đúc kết từ kinh nghiệm thực tế của tác giả trong gần hai thập kỷ đồng hành cùng các doanh nghiệp Việt Nam. Do đó, cuốn sách mang tính ứng dụng cao và phù hợp với đặc thù của môi trường kinh doanh tại Việt Nam.",
+   "Phương pháp thiết kế tổ chức dựa trên lõi kinh doanh: Đây là điểm khác biệt lớn nhất của cuốn sách. Tác giả nhấn mạnh rằng việc thiết kế tổ chức phải xuất phát từ hoạt động kinh doanh cốt lõi của doanh nghiệp, từ đó xây dựng hệ thống quản trị và vận hành phù hợp. Phương pháp này giúp doanh nghiệp tối ưu hóa nguồn lực, phát huy năng lực cốt lõi và gia tăng lợi thế cạnh tranh.",
+   "Tính toàn diện và hệ thống: Cuốn sách đề cập đến nhiều khía cạnh của thiết kế tổ chức, từ phân tích vấn đề, giới thiệu mô hình, đến hướng dẫn chi tiết phương pháp luận và cung cấp các công cụ hỗ trợ. Nội dung được trình bày một cách logic và có hệ thống, giúp người đọc dễ dàng tiếp thu và áp dụng.",
+   "Ngôn ngữ gần gũi và dễ hiểu: Mặc dù đề cập đến những vấn đề phức tạp trong quản trị doanh nghiệp, cuốn sách được viết bằng ngôn ngữ dễ hiểu, không sử dụng quá nhiều thuật ngữ chuyên môn.",
+   "Hệ thống biểu mẫu hỗ trợ: Phần Phụ lục của cuốn sách cung cấp một hệ thống biểu mẫu toàn diện, từ phân tích dòng chảy kinh doanh, lập kế hoạch tài chính, đến xây dựng chỉ số KPI và khung năng lực tổ chức. Đây là công cụ hữu ích giúp người đọc áp dụng các kiến thức trong sách vào thực tiễn."
+  ],
+  "quotes": [
+   "Mục lục:",
+   "CHƯƠNG 1: NỖI ĐAU CỦA DOANH NGHIỆP VIỆT –",
+   "THỰC TRẠNG VÀ GIẢI PHÁP",
+   "CHƯƠNG 2: MỘT SỐ MÔ HÌNH THIẾT KẾ TỔ CHỨC"
+  ],
+  "reviews": [],
+  "topic": "K"
+ },
+ {
+  "slug": "hanh-phuc-du-day",
+  "title": "Hạnh phúc đủ đầy",
+  "sub": "10 Nguyên tắc cho Cuộc Sống Giản Đơn mà đầy màu sắc",
+  "author": "Đặng Minh Tâm",
+  "translator": "",
+  "price": null,
+  "pages": "",
+  "size": "",
+  "form": "",
+  "nxb": "",
+  "isbn": "",
+  "month": 8,
+  "year": 2025,
+  "cover": "/img/htxb/hanh-phuc-du-day.webp",
+  "sample": "https://drive.google.com/file/d/1V_sledjLq1q9tvfB7q8i2XoilcxG12Af/view",
+  "desc": [
+   "Hạnh Phúc Đủ Đầy đưa ra 10 nguyên tắc giúp con người sống giản đơn mà vẫn tìm thấy sự trọn vẹn trong hạnh phúc. Không phải những triết lý xa vời, mỗi nguyên tắc đều được tác giả Đặng Minh Tâm rút ra từ trải nghiệm cá nhân, quan sát đời sống và sự thấu cảm với phụ nữ hiện đại. Nội dung gồm: Lập kế hoạch, Không có gì miễn phí, Cho đi điều mình muốn nhận lại, Luôn chân thành, Muốn làm thì tìm cách, Sự học bất tận, Ngừng đổ lỗi, Ngưng phán xét, Hiện tại là món quà vô giá, và Mọi thứ mình làm là cho chính mình. Mỗi chương không chỉ dừng ở phân tích, mà còn kèm theo ví dụ thực tế và gợi ý thực hành. Cuốn sách giống như một người bạn đồng hành, nhắc nhở ta yêu thương bản thân, biết ơn những điều giản dị và giữ tâm an trong guồng quay bận rộn. Đây là cuốn sách nhẹ nhàng, gần gũi, nhưng giàu tính ứng dụng cho bất kỳ ai muốn tìm sự đủ đầy từ chính mình."
+  ],
+  "readers": [
+   "Cuốn sách này phù hợp với:",
+   "Phụ nữ hiện đại từ 25-60 tuổi đang tìm kiếm sự cân bằng giữa công việc, gia đình và bản thân.",
+   "Người thường xuyên cảm thấy áp lực, mệt mỏi, cần công cụ thực hành để duy trì sự bình an và năng lượng tích cực.",
+   "Những ai quan tâm đến phát triển bản thân, sức khỏe tinh thần, hạnh phúc bền vững.",
+   "Độc giả yêu thích sách về lối sống giản đơn, tối giản nhưng vẫn muốn duy trì niềm vui và sự đủ đầy."
+  ],
+  "bio": [
+   "Đặng Minh Tâm, một phụ nữ ngoài 40 tuổi, không phải là chuyên gia tâm lý học chuyên nghiệp, nhưng có nền tảng quan sát sâu sắc, trải nghiệm cá nhân phong phú và sự thấu cảm mạnh mẽ với những áp lực tâm lý của phụ nữ hiện đại. Xuất phát từ mong muốn sẻ chia, tác giả đã chuyển hóa những trải nghiệm và bài học sống thành cuốn sách gần gũi, chân thành, dễ tạo đồng cảm với bạn đọc.",
+   "Tìm hiểu thông tin về tác giả và nhóm tại đây:",
+   "THÔNG TIN CƠ BẢN",
+   "Số trang: 180",
+   "Bìa mềm tay gấp",
+   "Khổ sách: 17x24  cm",
+   "Giá: 189.000đ",
+   "ISBN: 978-632-620-688-3"
+  ],
+  "highlights": [
+   "10 nguyên tắc rõ ràng, dễ nhớ, dễ áp dụng, thích hợp để soi chiếu và thực hành hằng ngày.",
+   "Giọng văn gần gũi, chân thành, như lời tâm sự từ một người chị, người bạn, dễ tạo sự đồng cảm với độc giả.",
+   "Không lý thuyết hàn lâm, mà dựa trên trải nghiệm thực tế và sự quan sát tinh tế.",
+   "Hướng đến giá trị bền vững: thay đổi từ nhận thức, nuôi dưỡng sự an yên nội tâm, thay vì chỉ tìm giải pháp tức thời.",
+   "Có thể ứng dụng trong nhiều bối cảnh: đời sống cá nhân, gia đình, môi trường công sở, và cả trong giáo dục con cái."
+  ],
+  "quotes": [
+   "“Không có gì là miễn phí. Mỗi lựa chọn đều đi kèm một cái giá. Nếu ta muốn có sức khỏe, ta phải trả giá bằng sự kiên trì tập luyện. Nếu ta muốn sự bình yên, ta phải học cách buông bỏ những điều không đáng. Hiểu được điều này, ta sẽ ngừng so đo và biết trân trọng hơn những giá trị mà mình đang có.”",
+   "“Hiện tại là món quà vô giá. Quá khứ chỉ để rút kinh nghiệm, tương lai còn chưa đến, chỉ có hiện tại mới thật sự thuộc về ta. Nếu không sống trọn vẹn từng khoảnh khắc, hạnh phúc sẽ luôn ở thì tương lai và ta mãi chạy theo mà không bao giờ chạm tới.”",
+   "“Ngừng đổ lỗi, ngưng phán xét. Thay vì chỉ trích người khác hay than phiền số phận, hãy tự hỏi mình có thể làm gì để cải thiện tình huống. Khi ta tập trung vào giải pháp thay vì đổ lỗi, cuộc sống sẽ trở nên nhẹ nhàng và chủ động hơn nhiều.”",
+   "“Mọi thứ mình làm là cho chính mình. Yêu thương bản thân không phải là ích kỷ, mà là nền tảng để yêu thương người khác. Khi ta biết chăm sóc và tôn trọng mình, ta sẽ lan tỏa được năng lượng tích cực đến gia đình và những người xung quanh.”"
+  ],
+  "reviews": [
+   "Hạnh Phúc Đủ Đầy là một cuốn sách gần gũi, dễ đọc, giàu tính thực hành. Không hàn lâm, không sáo rỗng, mà chạm đến những điều giản dị nhất trong đời sống: kế hoạch, sự chân thành, học hỏi, buông bỏ, trân trọng hiện tại. Điểm mạnh nhất là giọng văn chân tình, có khả năng tạo đồng cảm mạnh với độc giả nữ. Đây là một tác phẩm phù hợp để đọc, để tặng, và để đồng hành trong hành trình hướng đến hạnh phúc bền vững.",
+   "Có thể ghép bộ cùng: Phiên bản tôi tốt nhất (Giang Đinh)"
+  ],
+  "topic": "T"
+ },
+ {
+  "slug": "ao-tuong",
+  "title": "Ảo tưởng",
+  "sub": "Khi những tổn thương tinh thần là",
+  "author": "Mỹ Như",
+  "translator": "",
+  "price": null,
+  "pages": "",
+  "size": "",
+  "form": "",
+  "nxb": "",
+  "isbn": "",
+  "month": 8,
+  "year": 2025,
+  "cover": "/img/htxb/ao-tuong.webp",
+  "sample": "https://drive.google.com/file/d/1B2suEG8y31NdvbqDcdn7JiVehTwk_pvl/view",
+  "desc": [
+   "Ảo tưởng mở ra một hành trình chiêm nghiệm về bản chất của con người và thế giới. Tác giả Mỹ Như chỉ ra rằng: ta thường lầm tưởng nhận thức của mình chính là sự thật, trong khi tất cả chỉ là “bóng trên vách hang” – ảo tưởng do tâm trí dựng lên. Sách được chia thành hai phần: Phần I phân tích khái niệm ảo tưởng, mục đích của nó, sự vận hành vô tận trong đời sống và mối quan hệ với khoái lạc – khổ đau. Phần II hé mở “Bốn sự thật”: (1) Con người ảo tưởng, (2) Thế giới ảo tưởng, (3) Cảm xúc và khổ đau là ảo tưởng, (4) Khi không ảo tưởng, tâm trí tự an yên. Bằng cách dẫn giải triết học, tâm lý học và cả những ẩn dụ dân gian, tác giả giúp người đọc nhìn ra nguồn gốc của cảm xúc tiêu cực và sự trói buộc trong đời sống. Thông điệp cốt lõi: nhận ra ảo tưởng, buông bỏ sự bám víu, con người sẽ sống trong an lạc và tự do. Đây là cuốn sách dành cho bất cứ ai muốn nhìn sâu vào chính mình để thấu hiểu và chuyển hóa khổ đau."
+  ],
+  "readers": [
+   "Cuốn sách này phù hợp với:",
+   "Người trẻ (18-40 tuổi) đang tìm kiếm sự bình an nội tâm giữa nhịp sống hiện đại nhiều áp lực.",
+   "Người thường xuyên bị cuốn vào vòng xoáy cảm xúc, mong muốn thoát khỏi khổ đau tinh thần.",
+   "Những ai yêu thích triết lý sống, Phật học, tâm lý học và các tư tưởng khai phóng.",
+   "Người hành thiền, quan tâm đến chánh niệm và sự thật bản chất của đời sống."
+  ],
+  "bio": [
+   "Mỹ Như là bút danh của một người từng lạc lối trong những giấc mộng của bản thân, từng cố gắng đi tìm câu trả lời ở bên ngoài, để rồi quay về bên trong và nhận ra: mọi điều ta thấy chỉ là phản chiếu từ tâm trí mình.",
+   "Không phải là chuyên gia, Mỹ Như chỉ viết như một người bạn đồng hành – cùng bạn đi qua những lớp màn ảo tưởng, để sống thật với chính mình.",
+   "THÔNG TIN CƠ BẢN",
+   "Số trang: 128",
+   "Bìa mềm tay gấp",
+   "Khổ sách: 12x18  cm",
+   "Giá: 79.000đ",
+   "ISBN: 978-632-620-687-6"
+  ],
+  "highlights": [
+   "Kết hợp hài hòa triết lý Đông – Tây: từ Plato, Freud, Pascal đến Phật học.",
+   "Giọng văn chân thành, dẫn dắt bằng câu chuyện và ẩn dụ giàu hình ảnh, giúp khái niệm trừu tượng trở nên gần gũi.",
+   "Không chỉ lý thuyết mà có nhiều “bài tập vận dụng” để độc giả quan sát chính mình.",
+   "Tác phẩm vừa mang tính triết học, vừa như một cẩm nang thực hành tâm linh – tâm lý.",
+   "Giá trị bền vững: khơi mở con đường sống tỉnh thức, buông bỏ ảo tưởng để đạt an yên."
+  ],
+  "quotes": [
+   "“Ảo tưởng là sự nhận thức sai lệch về thực tại và tin rằng sự nhận thức này chính là thực tại. Chúng ta cũng giống như những người trong hang của Plato – luôn sống trong nhận thức sai lệch, hay nói cách khác là sống trong ảo tưởng của chính mình – mà không hề biết đến hình hài thật sự của thế giới xung quanh.”",
+   "“Người ta đã ảo tưởng về bạn, vậy mà bạn lại tưởng là thật, rồi buồn – vui – thương – ghét theo cái ảo tưởng đó. Thậm chí, bạn còn bận tâm tìm cách khiến người ta thay đổi suy nghĩ về mình. Làm như vậy chẳng khác nào nấu cát mà mong thành cơm.”",
+   "“Khoái lạc và khổ đau như hai mặt của một đồng xu. Chúng ta mong được hưởng khoái lạc, nhưng khi không đủ điều kiện thỏa mãn, tâm liền sinh bất mãn, khó chịu, buồn phiền. Thật ra, ngay từ đầu, bạn đã luôn yêu cái ảo tưởng về một người, chứ không phải chính con người thật sự của họ.”",
+   "“Chúng ta không phải người giấy, chúng ta là những người đang vẽ nên người giấy! Khi hình nhân giấy bị hủy hoại, con người mới nhận ra bản thân vốn vẫn trọn vẹn, chưa từng thiếu thốn. Cũng vậy, khi buông bỏ ảo tưởng, chúng ta mới chạm vào bản tâm vốn đầy đủ.”"
+  ],
+  "reviews": [],
+  "topic": "T"
+ },
+ {
+  "slug": "lam-chu-ai-trong-giao-duc",
+  "title": "Làm chủ AI trong giáo dục",
+  "sub": "Từ lý thuyết đến thực hành",
+  "author": "Vũ Xuân Hùng",
+  "translator": "",
+  "price": 239000,
+  "pages": "408",
+  "size": "16x24",
+  "form": "Bìa mềm, tay gấp",
+  "nxb": "Công Thương",
+  "isbn": "978-632-612-834-5",
+  "month": 12,
+  "year": 2025,
+  "cover": "/img/htxb/lam-chu-ai-trong-giao-duc.webp",
+  "sample": "https://drive.google.com/file/d/1PxOeyGBRVhTcw5KGy1fvHcz6QejkoObn/view",
+  "desc": [
+   "Làm chủ AI trong giáo dục – Từ Lý thuyết đến Thực hành là một công trình nghiên cứu – ứng dụng chuyên sâu, được biên soạn nhằm đáp ứng nhu cầu cấp thiết của ngành giáo dục trong bối cảnh trí tuệ nhân tạo, đặc biệt là AI tạo sinh, đang tác động mạnh mẽ đến phương pháp dạy học, quản lý và nghiên cứu. Cuốn sách không chỉ giúp người đọc hiểu bản chất, lịch sử, hệ sinh thái và các xu hướng phát triển của AI, mà quan trọng hơn là chỉ ra cách con người có thể làm chủ, ứng dụng và định hướng AI một cách có trách nhiệm trong giáo dục.",
+   "Sách được cấu trúc thành hai phần lớn. Phần thứ nhất tập trung xây dựng nền tảng lý luận, giúp người đọc nhận diện rõ vai trò của AI trong giáo dục hiện đại, các mô hình dạy học mới dựa trên AI, cũng như yêu cầu về năng lực AI đối với nhà giáo, nhà quản lý và người học theo các khuyến nghị quốc tế, đặc biệt là của UNESCO. Trong đó, mô hình “Dạy học dựa trên AI” (AI-Based Teaching Model – AIBTeM) được trình bày như một khung tiếp cận trung tâm, làm rõ mối quan hệ mới giữa người thầy, người học và trợ lý AI trong quá trình giáo dục.",
+   "Phần thứ hai mang tính thực hành rõ nét, giới thiệu có hệ thống các nhóm công cụ AI tạo sinh phổ biến; hướng dẫn kỹ năng viết câu lệnh (prompt) – một năng lực then chốt trong kỷ nguyên AI; đồng thời cung cấp hướng dẫn chi tiết sử dụng các nền tảng như Google Gemini và Google AI Studio. Điểm nhấn của phần này là hệ thống kịch bản ứng dụng AI được thiết kế riêng cho từng nhóm đối tượng: nhà giáo ở các cấp học, nhà quản lý giáo dục từ vi mô đến vĩ mô, và người học. Ngoài ra, sách còn đề cập đến các ứng dụng nâng cao như xây dựng chatbot/trợ lý AI tùy chỉnh và ứng dụng AI trong dạy – học ngoại ngữ.",
+   "Với cách tiếp cận cân bằng giữa lý thuyết nền tảng và hướng dẫn thực hành cụ thể, cuốn sách đóng vai trò như một cẩm nang giúp người đọc không chỉ “biết AI”, mà có thể “dùng AI”, “hiểu AI” và “định vị vai trò con người” trong hệ sinh thái giáo dục đang chuyển đổi mạnh mẽ.",
+   "Cuốn sách thuộc chủ đề Giáo dục – Công nghệ – Chuyển đổi số."
+  ],
+  "readers": [
+   "Cuốn sách phù hợp với nhiều nhóm độc giả trong lĩnh vực giáo dục và đào tạo.",
+   "Đối với đội ngũ nhà giáo (giáo viên phổ thông, giáo dục nghề nghiệp, giảng viên đại học), sách cung cấp nền tảng tư duy và các kịch bản ứng dụng AI trực tiếp vào soạn giảng, tổ chức dạy học và đánh giá.",
+   "Đối với nhà quản lý giáo dục các cấp, sách là tài liệu tham khảo giúp xây dựng chiến lược, mô hình triển khai AI, cũng như ứng dụng AI trong quản trị, điều hành và hoạch định chính sách.",
+   "Đối với người học (học sinh, sinh viên, học viên), sách hỗ trợ hình thành năng lực AI, nâng cao hiệu quả tự học, nghiên cứu và học ngoại ngữ.",
+   "Ngoài ra, các nhà nghiên cứu, chuyên gia quan tâm đến AI trong giáo dục có thể sử dụng cuốn sách như một tài liệu tổng quan kết hợp lý luận và thực tiễn."
+  ],
+  "bio": [
+   "Vũ Xuân Hùng là Nhà giáo Ưu tú, Tiến sĩ, có nhiều năm kinh nghiệm trong lĩnh vực giáo dục, đào tạo và nghiên cứu khoa học. Ông tập trung nghiên cứu các vấn đề về đổi mới giáo dục, năng lực số và ứng dụng công nghệ, đặc biệt là trí tuệ nhân tạo trong dạy học và quản lý giáo dục."
+  ],
+  "highlights": [],
+  "quotes": [
+   "“AI không học thay người học, nhưng người học biết sử dụng AI đúng cách sẽ đi xa hơn rất nhiều so với người chỉ học theo lối cũ.”",
+   "“Trong mọi trường hợp, con người vẫn là trung tâm của giáo dục; chính con người quyết định AI phục vụ cho điều thiện, cho tri thức và cho nhân loại.”",
+   "“AI có thể tối ưu hóa lộ trình tri thức, nhưng chỉ nhà giáo dục mới có thể thắp lên ngọn lửa đam mê và bồi đắp nhân cách cho người học.”",
+   "“Ứng dụng AI thành công hay không phụ thuộc phần lớn vào năng lực, tư duy và sự sáng tạo của chính con người.”"
+  ],
+  "reviews": [],
+  "topic": "G"
+ },
+ {
+  "slug": "dat-thuong",
+  "title": "Đất thường",
+  "sub": "Một cuốn sách về bình thường chia sẻ những điều bình thường về đất, môi giới & nghề đầu tư",
+  "author": "Sơn Trà",
+  "translator": "",
+  "price": 160000,
+  "pages": "116",
+  "size": "13*20.5",
+  "form": "Bìa mềm, tay gấp",
+  "nxb": "Thế giới",
+  "isbn": "978-632-604-524-6",
+  "month": null,
+  "year": 2025,
+  "cover": "/img/htxb/dat-thuong.webp",
+  "sample": "https://drive.google.com/file/d/1Qpm9Loz1xe6Fn2PzTCAL5_7Q1Svf6BEl/view",
+  "desc": [
+   "Đất Thường là một cẩm nang toàn diện về đất đai, nghề môi giới và đầu tư bất động sản tại Việt Nam. Sách được chia thành ba phần chính: \"Các khái niệm chung\" bao gồm giải thích về giấy chứng nhận quyền sử dụng đất, phân biệt trích lục và trích đo, mục đích sử dụng đất, quy hoạch, kế hoạch sử dụng đất, các phương pháp định giá, và phân loại nguồn đất trên thị trường; \"Đầu tư\" tập trung vào cơ cấu tư duy đầu tư đất đai với các yếu tố như thanh khoản và lợi nhuận; và \"Nghề môi giới\" cung cấp thông tin về định nghĩa, điều kiện pháp lý, quy trình kinh doanh, cách nhận sản phẩm, bán bất động sản, cũng như hướng dẫn kiểm tra và bảo vệ giao dịch. Ngoài ra, văn bản còn đề cập đến các quy định và thủ tục hành chính liên quan đến cấp và cấp lại chứng chỉ hành nghề môi giới bất động sản theo các nghị định hiện hành."
+  ],
+  "readers": [
+   "Nhà đầu tư bất động sản (mới và có kinh nghiệm):",
+   "Nhà đầu tư mới: Sẽ được cung cấp kiến thức nền tảng về cách tiếp cận thị trường, các loại hình đất, cách định giá sơ bộ, giúp họ tránh được những sai lầm phổ biến ban đầu.",
+   "Nhà đầu tư có kinh nghiệm: Có thể tìm thấy những góc nhìn mới về tư duy đầu tư, hoặc củng cố kiến thức về các quy định pháp lý, quy hoạch để tối ưu hóa chiến lược của mình.",
+   "Môi giới bất động sản (chưa có kinh nghiệm và đã có kinh nghiệm):",
+   "Người muốn bắt đầu nghề môi giới: Sẽ tìm thấy lộ trình rõ ràng để gia nhập ngành, từ việc hiểu về nghề, các quy định pháp luật cần tuân thủ, đến cách tìm kiếm và giao dịch sản phẩm.",
+   "Môi giới đã có kinh nghiệm: Có thể sử dụng sách để hệ thống hóa kiến thức, cập nhật các quy định pháp lý mới và nâng cao kỹ năng chuyên môn trong việc bảo vệ giao dịch, làm việc với giấy tờ.",
+   "Người dân/Cá nhân có nhu cầu mua, bán hoặc tìm hiểu về đất đai.",
+   "Sinh viên hoặc những người quan tâm đến ngành bất động sản: Cuốn sách có thể dùng làm tài liệu tham khảo bổ trợ cho sinh viên các ngành liên quan đến bất động sản, quản lý đất đai, kinh tế. Nó cung cấp cái nhìn tổng quan và thực tiễn về thị trường, bổ sung cho kiến thức lý thuyết trên ghế nhà trường."
+  ],
+  "bio": [],
+  "highlights": [],
+  "quotes": [
+   "Tại Việt Nam đất đai là sở hữu toàn dân do nhà nước thống nhất quản lý. Nhà nước trao quyền sử dụng đất cho người sử dụng đất nên gọi là “Giấy Chứng Nhận Quyền Sử Dụng Đất Quyền Sở Hữu Tài Sản Gắn Liền Với Đất”. – Chương 1.",
+   "Xem giấy chứng nhận quyền sử dụng đất ta sẽ nắm được các thông tin chi tiết về thửa đất bao gồm: Tên người hoặc tổ chức sử dụng đất, số tờ số thửa, mục đích sử dụng đất, diện tích, tình trạng sở hữu chung hay riêng, các lưu ý và hạn chế nếu có. Xem được họa đồ thể hiện hình dạng đất, kích thước các cạnh, hướng đất quay về hướng nào (thể hiện hướng tại góc phải trên cùng của giấy chứng nhận), các nội dung biến động của thửa đất từ thời điểm cấp giấy chứng nhận, ví dụ như sang tên, thế chấp, thay đổi mục đích sử dụng. – Chương 1.",
+   "Có một số trường hợp khi giao dịch đất đai chưa có/không có hoặc bị mất sổ, sổ bị mờ nhòe thì người bán có thể đưa cho người mua xem bản trích lục hoặc trích đo của thửa đất. Ta phân biệt sự khác nhau của trích lục và trích đo như sau... – Chương 1.",
+   "THÔNG TIN KHÁC VỀ TÁC GIẢ/TÁC PHẨM [các thông tin, sự kiện thú vị, gây sốc/ tò mò/ lôi cuốn… độc giả - nếu có]"
+  ],
+  "reviews": [],
+  "topic": "F"
+ },
+ {
+  "slug": "huong-dan-thuc-chien-de-chinh-phuc-google-certified-trainer-toan-cau",
+  "title": "Hướng dẫn thực chiến để chinh phục Google Certified Trainer toàn cầu",
+  "sub": "",
+  "author": "ThS. Đặng Thanh Minh - MBA Dương Hoàng Thanh Giang",
+  "translator": "",
+  "price": 186000,
+  "pages": "104",
+  "size": "14.5*20.5 cm",
+  "form": "Bìa mềm, tay gấp",
+  "nxb": "Công Thương",
+  "isbn": "978-632-612-309-8",
+  "month": 10,
+  "year": 2025,
+  "cover": "/img/htxb/huong-dan-thuc-chien-de-chinh-phuc-google-certified-trainer-toan-cau.webp",
+  "sample": "https://drive.google.com/file/d/1ho0x3gyVJY4EjpDlnuSV_t6StwzaEJJQ/view",
+  "desc": [
+   "Bạn là nhà giáo dục, nhà đào tạo hay chuyên gia đang mong muốn nâng tầm sự nghiệp với một chứng chỉ quốc tế uy tín?  Hướng dẫn thực chiến để chinh phục Google Certified Trainer chính là tấm bản đồ chi tiết dành cho bạn.  Cuốn sách được biên soạn bởi các chuyên gia đã trực tiếp chinh phục chứng chỉ, hiểu và giải quyết mọi khó khăn, rào cản từ mặt kiến thức nền tảng kết hợp với công nghệ mới, thiếu định hướng ôn luyện đến việc không biết bắt đầu từ đâu.",
+   "Đây không chỉ là cẩm nang lý thuyết mà là một lộ trình hành động toàn diện.  Sách cung cấp hướng dẫn từng bước để bạn chinh phục các kỳ thi Google Certified Educator Level 1, Level 2 và Trainer Skills Assessment; chia sẻ các mẹo và chiến lược thi hiệu quả; kèm bộ câu hỏi tham khảo song ngữ Anh - Việt. Đặc biệt, sách còn hướng dẫn chi tiết cách chuẩn bị hồ sơ, quay video giảng dạy ấn tượng và kết nối bạn với cộng đồng hỗ trợ luyện thi.",
+   "Hãy để cuốn sách này trở thành người bạn đồng hành giúp bạn chinh phục danh hiệu Google Certified Trainer, mở ra cánh cửa kết nối với mạng lưới chuyên gia toàn cầu  và những cơ hội nghề nghiệp không giới hạn.",
+   "Chi tiết các kỹ năng và công cụ cần thành thạo.",
+   "Hệ thống kiến thức cô đọng, dễ hiểu, thực hành ngay.",
+   "Những mẹo và chiến lược thi đã được nhiều học viên áp",
+   "dụng thành công.",
+   "Bộ câu hỏi thi thử có giải thích rõ ràng, giúp bạn làm quen",
+   "với dạng đề.",
+   "QR code dẫn đến tài nguyên mới nhất, luôn được cập nhật.",
+   "Cộng đồng hỗ trợ luyện thi để cùng nhau trao đổi và học",
+   "hỏi."
+  ],
+  "readers": [
+   "Giáo viên, giảng viên, chuyên viên đào tạo nội bộ đang mong muốn nâng cấp năng lực giảng dạy bằng công nghệ Google for Education.",
+   "Những ai đang chuẩn bị thi chứng chỉ Google Certified Trainer (GCT) nhưng còn thiếu định hướng, loay hoay với rào cản ngôn ngữ hoặc tài liệu ôn tập.",
+   "Các chuyên gia, nhà sáng tạo nội dung giáo dục, người làm việc trong lĩnh vực EdTech, HRD, Learning & Development.",
+   "Người làm giáo dục, đào tạo doanh nghiệp, mong muốn xây dựng thương hiệu cá nhân và mở rộng cơ hội nghề nghiệp trong mạng lưới Google toàn cầu.",
+   "Sinh viên và người trẻ định hướng nghề nghiệp trong lĩnh vực giáo dục số, công nghệ đào tạo."
+  ],
+  "bio": [
+   "Đặng Thanh Minh",
+   "Founder & CTO 2M Solutions | Google Certified Trainer | Giảng viên CNTT | Nghiên cứu sinh AI",
+   "Anh Minh có bằng Thạc sĩ CNTT tại Đại học Bordeaux (Pháp), hiện đang nghiên cứu về AI và là giảng viên CNTT. Chuyên môn của Anh bao gồm giáo dục ứng dụng AI, chuyển đổi số và lập trình Android. Anh đang hợp tác cùng Google để triển khai đào tạo AI và Android cho ngành bán lẻ công nghệ, giúp doanh nghiệp tiếp cận giải pháp tiên tiến. Với hơn 18 năm kinh nghiệm, anh Minh từng dẫn dắt nhiều chương trình chuyển đổi số quy mô lớn. Anh từng là Giám đốc Đào tạo & Kỹ thuật tại RSVP, triển khai các dự án với Google, NIC, Bộ Công Thương như Bệ phóng Việt Nam Digital 4.0 và Google Career Certificates. Anh đã đào tạo 160+ trainer và hỗ trợ hơn 680.000 doanh nghiệp SMBs. Hiện anh tập trung vào giáo dục AI ứng dụng, lập trình Android, và chuyển đổi số cho doanh nghiệp và tổ chức giáo dục tại Việt Nam.",
+   "Dương Hoàng Thanh Giang",
+   "Founder & CEO Metys | Google Certified Trainer",
+   "Tốt nghiệp MBA tại Solvay Brussels School of Economics & Management, chị Giang có 15 năm kinh nghiệm điều hành, cố vấn và đào tạo trong lĩnh vực hàng tiêu dùng, công nghệ và giáo dục, và từng đảm nhiệm vai trò Country Lead của Google for Education tại Việt Nam. Hiện tại, chị Giang tập trung tư vấn chiến lược, hỗ trợ doanh nghiệp tăng trưởng bền vững trong thời đại số. Đồng thời, chị là Mentor tại Hiệp hội Doanh nghiệp Hà Lan tại Việt Nam (DBAV)."
+  ],
+  "highlights": [],
+  "quotes": [
+   "“Trở thành Google Certified Trainer không chỉ là việc sở hữu một chứng nhận danh giá, mà còn là tấm vé đưa bạn gia nhập vào một cộng đồng quốc tế gồm những nhà giáo dục đầy đam mê và tiên phong trong đổi mới giáo dục. Đây là bước ngoặt giúp bạn không ngừng học hỏi, chia sẻ và lan tỏa ảnh hưởng tích cực trong hành trình dạy học hiện đại của mình.”"
+  ],
+  "reviews": [
+   "1. Hoàng Nhật Mai",
+   "Blogger AI, Cựu phóng viên Vietnamnet",
+   "Vượt xa các hướng dẫn thông thường, đây là cuốn sách chắt lọc kinh nghiệm thực chiến quý báu từ những chuyên gia đã thành công chinh phục chứng chỉ, giúp bạn tự tin đặt những bước chân vững chắc trên con đường trở thành Google Certified Trainer.",
+   "2. Thầy Phan Thành Huấn - Giảng viên chính trường Đại học Khoa học Xã hội và Nhân Văn,"
+  ],
+  "topic": "G"
+ },
+ {
+  "slug": "kinh-dich",
+  "title": "Kinh Dịch",
+  "sub": "Hành trình của ý chí",
+  "author": "Thu San Nguyễn Thế Hùng",
+  "translator": "",
+  "price": 300000,
+  "pages": "288",
+  "size": "14x20.5",
+  "form": "Bìa mềm tay gấp",
+  "nxb": "Thế Giới",
+  "isbn": "978-632-02-0103-7",
+  "month": null,
+  "year": 2025,
+  "cover": "/img/htxb/kinh-dich.webp",
+  "sample": "https://drive.google.com/file/d/1sP4YNLwRuAzjb4pFAM8ql6L3b_Qc8dax/view",
+  "desc": [
+   "Kinh Dịch – Hành trình của ý chí là một tác phẩm độc đáo khi soi chiếu triết lý cổ xưa của Kinh Dịch vào bối cảnh hiện đại, cụ thể là hành trình của những người khởi nghiệp và sáng tạo giá trị. Cuốn sách không tiếp cận Kinh Dịch như một công cụ bói toán mà xem đó là một hệ thống tư duy về sự vận động của cuộc sống, trong đó ý chí được coi là kim chỉ nam, là ánh sáng soi rọi con đường cho những ai muốn kiến tạo những giá trị mới và bền vững. Thông qua hành trình từ quẻ Càn đến quẻ Khôn cùng các quẻ trung gian, tác giả lý giải các giai đoạn từ khi khởi thủy ý tưởng cho đến lúc đạt được thành tựu, nhấn mạnh rằng ý chí thực sự không chỉ là sự cứng rắn như thép mà là sự hội tụ của nhiều đặc tính như kiên cường, uyển chuyển, nhu thuận, và khả năng tự sửa đổi để thích nghi với mọi hoàn cảnh. Cuối cùng, tác phẩm khẳng định mục tiêu cao nhất của hành trình này là sự trưởng thành về nhận thức và khả năng nuôi dưỡng những hạt giống thiện lành để đóng góp cho cuộc đời."
+  ],
+  "readers": [
+   "Những người đang bắt đầu hoặc đang trong quá trình xây dựng sự nghiệp riêng, cần một hệ thống tư duy và nguồn cảm hứng để vượt qua những thăng trầm.",
+   "Độc giả muốn tìm hiểu Kinh Dịch dưới góc nhìn thực tiễn, ứng dụng vào quản trị cuộc đời và công việc thay vì góc nhìn huyền học.",
+   "Những ai muốn rèn luyện ý chí, bản lĩnh và tìm kiếm sự an lạc thông qua việc hiểu rõ các quy luật vận động của tự nhiên và xã hội."
+  ],
+  "bio": [
+   "Các tác phẩm đã xuất bản:",
+   "Ngũ Hành và Khoa học, NXB Văn Hóa Thông Tin, 2007.",
+   "Văn hóa cổ Việt Nam, NXB Văn Hóa Thông Tin, 2010."
+  ],
+  "highlights": [
+   "Điểm độc đáo nhất chính là việc kết nối triết lý Kinh Dịch với “Con đường ý chí của kẻ khởi nghiệp”, biến những quẻ dịch trừu tượng thành những bài học thực tế cho kinh doanh và quản trị.",
+   "Tác giả đưa ra một cái nhìn sâu sắc về ý chí – không chỉ là sự quyết liệt mà còn là sự khiêm nhu, nhẫn nhịn và uyển chuyển theo quy luật “Dịch”.",
+   "Sách dẫn dắt người đọc đi qua một hành trình logic từ khi bắt đầu (Càn) đến khi hoàn thiện (Khôn), giúp độc giả dễ dàng soi chiếu bản thân đang ở giai đoạn nào trong sự nghiệp.",
+   "Nội dung không chỉ tập trung vào thành công về mặt vật chất mà còn hướng tới việc tạo ra giá trị bền vững và sự tu dưỡng đạo đức của người dẫn dắt."
+  ],
+  "quotes": [],
+  "reviews": [],
+  "topic": "P"
+ },
+ {
+  "slug": "5-chuyen-chinh-phuc-chau-nam-cuc",
+  "title": "5 chuyến chinh phục châu Nam Cực",
+  "sub": "Cẩm nang du lịch Nam Cực",
+  "author": "Hoàng Phụng Hiếu",
+  "translator": "",
+  "price": null,
+  "pages": "",
+  "size": "",
+  "form": "",
+  "nxb": "",
+  "isbn": "",
+  "month": 6,
+  "year": 2025,
+  "cover": "/img/htxb/5-chuyen-chinh-phuc-chau-nam-cuc.webp",
+  "sample": "https://drive.google.com/file/d/1shiY5eF4PSP3MRgEWE8cd9jgI4O_9mnr/view",
+  "desc": [
+   "Cuốn sách giới thiệu đến bạn đọc hành trình 5 lần chinh phục châu Nam Cực của tác giả nhằm truyền cảm hứng cho mọi người hãy lên đường khám phá thế giới tươi đẹp. Thứ hai là cung cấp đầy đủ thông tin về châu Nam Cực mà tác giả đã dành thời gian nghiên cứu, tổng hợp qua nhiều nguồn thông tin uy tín trong suốt 6 năm kể từ chuyến đi Nam Cực đầu tiên, với mục đích giúp bạn đọc có thông tin tổng hợp nhất, và đầy đủ kiến thức để lên kế hoạch cho chuyến đi tới vùng đất xa xôi nhất Trái Đất này. Thứ ba là những thông tin về bảo vệ môi trường để kêu gọi mọi người cùng chung tay bảo vệ Trái Đất để con người và Trái Đất cùng phát triển song hành."
+  ],
+  "readers": [
+   "Người yêu thích du lịch",
+   "Sinh viên, người đi làm liên quan đến ngành du lịch",
+   "Người quan tâm đến Nam Cực và các vùng đất xa xôi của thế giới."
+  ],
+  "bio": [
+   "Sinh ngày: 19/10/1985",
+   "Giám đốc Công ty Vietglobal Travel.",
+   "Anh có gần 20 năm làm du lịch nước ngoài, đã đặt chân đến 100 quốc gia và vùng lãnh thổ trên thế giới, chinh phục hết 7 châu lục, 2 vùng cực Châu Nam Cực và Vùng Bắc Cực Na Uy, Greenland.",
+   "Tâm đắc với câu nói của nhà tự nhiên học David Attenborough: \"Sẽ không ai bảo vệ cái họ không quan tâm và không ai quan tâm cái họ chưa bao giờ được trải nghiệm thực tế.”",
+   "THÔNG TIN CƠ BẢN",
+   "Số trang: 492, sách in màu nhiều ảnh",
+   "Bìa:mềm",
+   "Khổ sách: 15x23"
+  ],
+  "highlights": [
+   "Anh Hoàng Phụng Hiếu là một trong những người Việt có hộ chiếu Việt Nam đầu tiên đặt chân đến Nam Cực Địa Lý.",
+   "Thay đổi những định kiến về Nam Cực. Đa phần du khách Việt đều nghĩ châu Nam Cực là một vùng đất xa xôi, lạnh lẽo và rất khó để tiếp cận. Nhưng khi có cơ hội đến đây, được chiêm ngưỡng khung cảnh thiên nhiên tuyệt đẹp vùng tuyết trắng, cuộc sống của các loài động thực vật, hiểu lịch sử hình thành, cấu tạo địa chất, cách sự sống tồn tại nơi đây… thì mọi người đều yêu thích và muốn quay lại nhiều lần.",
+   "Những chuyến đi xa như này cần hội tụ đủ cả: sức khỏe và tài chính nhưng không phải là điều không tưởng. Trong chuyến đi cũng có nhiều người lớn tuổi tham gia, đặc biệt là vị khách nữ 77 tuổi vẫn tham gia được.",
+   "Cung cấp chi tiết các thông tin về địa lý, khí hậu, hệ động thực vật phong phú của Nam Cực. Ngoài ra còn có thông tin về lịch sử khám phá châu Nam Cực và những câu chuyện xúc động về hành trình thám hiểm gian nan đó."
+  ],
+  "quotes": [
+   "“Với niềm đam mê du lịch bất tận, cũng như khát khao cháy bỏng được cùng du khách Việt Nam khám phá những vùng đất bí ẩn và tươi đẹp, tôi đã không ngừng tìm tòi, nghiên cứu ra nhiều tour du lịch độc đáo. Trong gần 20 năm làm du lịch nước ngoài, đặt chân đến hơn 80 quốc gia và vùng lãnh thổ trên thế giới, nơi để lại nhiều ấn tượng và cảm xúc nhất với tôi là châu Nam Cực. Tôi muốn truyền cảm hứng cho mọi người hãy lên đường khám phá thế giới tươi đẹp và chung tay bảo vệ Trái Đất.”",
+   "“Có đi, có trải nghiệm tôi mới thấm thía thông điệp của nhà tự nhiên học David Attenborough: ‘Chúng ta phải chung tay bảo vệ môi trường, hệ sinh thái, động thực vật trên toàn Trái Đất để con người và tự nhiên cùng phát triển thịnh vượng với nhau, đó mới là đích đến của phát triển bền vững.’”",
+   "5. CẢM NHẬN VỀ CHUYẾN THAM QUAN",
+   "“Đoàn du lịch Việt Nam đến châu Nam Cực gồm 12 thành viên do công ty du lịch VGC Hà Nội tổ chức. Chúng tôi đang trên con tàu Hondius tiến vào Eo biển Lemaire, đây là một trong những eo biển đẹp nhất của Nam Cực. Trên trời thì xanh, nắng vàng, núi cao, tuyết trắng, dưới làn nước trong xanh thì có cá voi, hải cẩu và chim cánh cụt... Thật tuyệt vời! Một chuyến du lịch khám phá thật là thú vị! Thiên Đường chính là đây! Xin cảm ơn các bạn, mong các bạn hãy đến với VGC để tiếp tục hành trình với các tour khám phá đầy thú vị và ý nghĩa…”"
+  ],
+  "reviews": [],
+  "topic": "D"
+ },
+ {
+  "slug": "quan-tri-cuoc-doi",
+  "title": "Quản trị cuộc đời",
+  "sub": "",
+  "author": "",
+  "translator": "",
+  "price": null,
+  "pages": "492",
+  "size": "16x24",
+  "form": "Ruột in 2 màu",
+  "nxb": "Thế Giới",
+  "isbn": "978-632-604-144-6",
+  "month": null,
+  "year": 2025,
+  "cover": "/img/htxb/quan-tri-cuoc-doi.webp",
+  "sample": "https://drive.google.com/file/d/176SDqQInQcyYjLc-fRIONJRlDkWgA2tk/view",
+  "desc": [
+   "Bạn đã từng tự hỏi “Tôi là ai?”, “Sống để làm gì?”, “Sống như thế nào?”… Cuốn sách Quản trị cuộc đời sẽ cho bạn câu trả lời. Cuộc sống, như một hành trình lớn, không chỉ là chuỗi ngày nối tiếp mà là những lựa chọn, ý nghĩa và dấu ấn cá nhân. Quản trị cuộc đời không chỉ là một người bạn đồng hành, mà còn là một tấm bản đồ chi tiết để bạn khám phá và quản lý hành trình của chính mình.",
+   "Xác định sứ mệnh và mục tiêu cuộc đời;",
+   "Trả lời những câu hỏi lớn: Học để làm gì? Kiếm tiền để làm gì? Thế nào là thành công, hạnh phúc?",
+   "Nắm được phương pháp, thiết lập và quản trị được mục tiêu cuộc đời mình;",
+   "Tổ chức, sắp xếp cuộc sống cân bằng theo lý thuyết quản trị hiện đại PBSC (Personal Balanced Scorecard);",
+   "Quản trị và kiểm soát được rủi ro cuộc đời;",
+   "Cân bằng giữa công việc, gia đình và bản thân;",
+   "Làm rõ được những di sản cuộc đời của mình.",
+   "Để làm chủ cuộc đời bạn cần phải hiểu chính mình. Bạn sẽ bắt đầu với câu hỏi đầy suy tư của robot Sophia: “Sao anh biết anh là con người?”. Từ đó giúp bạn bước vào hành trình tự vấn, suy ngẫm sâu sắc về bản chất con người và ý nghĩa cuộc đời. Từng trang sách sẽ có dấu ấn của cá nhân người đọc để khám phá bản thân mình thông qua phần thực hành. Đây chính là lời mời gọi để bạn bắt đầu xây dựng một cuộc đời đáng sống, một cuộc đời mà bạn làm chủ."
+  ],
+  "readers": [
+   "Doanh nhân, nhà quản lý, nhà giáo dục quan tâm đến năng lực quản trị;",
+   "Những người trẻ còn đang loay hoay trước những câu hỏi lớn về cuộc đời, chưa biết bắt đầu từ đâu để làm chủ cuộc đời.",
+   "Người trưởng thành muốn tái thiết lập mục tiêu và cân bằng cuộc đời."
+  ],
+  "bio": [
+   "Tác giả Bùi Gia Hiếu sinh năm 1985, hiện đang là Chủ tịch hội đồng quản trị Hệ thống Trường Phổ thông liên cấp Bamboo (TP.HCM) với 7 cơ sở. Ông là thạc sĩ toán học, từng có 10 năm làm hiệu trưởng trường phổ thông liên cấp, từng là nhà giáo trẻ tiêu biểu của TP.HCM năm 2015 và nhận nhiều bằng khen của Trung ương Hội Liên hiệp Thanh niên Việt Nam, Hội Khoa học Tâm lý Giáo dục Việt Nam, Liên hiệp Các hội Khoa học Kỹ thuật TP.HCM, Chủ tịch UBND TP.HCM… về đóng góp trong công tác Giáo dục;",
+   "Phó chủ tịch Thường trực kiêm Tổng thư ký Hội Khoa học Phát triển Nguồn Nhân lực, Nhân tài Việt Nam – TP.HCM;",
+   "Sách đã xuất bản: Dạy con trong hạnh phúc (2025)."
+  ],
+  "highlights": [],
+  "quotes": [
+   "Hạnh phúc luôn là khát vọng sâu thẳm của con người. Nhưng để đạt được và duy trì hạnh phúc bền vững, chúng ta cần nhiều hơn sự may mắn – đó là khả năng quản trị cuộc đời một cách chủ động và có ý thức. Hạnh phúc không chỉ là cảm giác thoáng qua từ niềm vui, mà là sự cân bằng giữa ý nghĩa, mục tiêu và cảm xúc trong từng giai đoạn sống.",
+   "Kế hoạch hành động là nhịp cầu biến giấc mơ thành hiện thực. Một mục tiêu dù rõ ràng và chi tiết đến đâu, nếu không có hành động cụ thể, cũng chỉ là ý tưởng nằm trên giấy.",
+   "Cuộc đời là một hành trình dài với vô vàn lựa chọn, thử thách và cơ hội. Trong hành trình ấy, chiến lược không chỉ đóng vai trò là kim chỉ nam định hướng mà còn là công cụ giúp bạn tối ưu hóa nguồn lực, quản lý thời gian và đạt được những mục tiêu quan trọng.",
+   "THÔNG TIN KHÁC VỀ TÁC GIẢ/TÁC PHẨM [các thông tin, sự kiện thú vị, gây sốc/ tò mò/ lôi cuốn… độc giả - nếu có]"
+  ],
+  "reviews": [
+   "“Tôi từng nghĩ mình dạy con, nhưng hóa ra con dạy tôi cách sống trọn vẹn. Cuốn sách này giống như một người bạn đồng hành, nhắc bạn rằng: sống có định hướng là món quà lớn nhất bạn có thể trao cho chính mình.”",
+   "Phan Hồ Điệp",
+   "Mẹ thần đồng Đỗ Nhật Nam – Giảng viên, nhà giáo dục và người truyền cảm hứng sống tử tế",
+   "“Thời mới lớn, tôi khao khát hiểu cả thế giới. Nhưng sau những biến động, tôi chợt nhận ra: mình chẳng hiểu gì về chính mình. Từ đó, tôi bắt đầu hành trình khám phá một sự thật: chỉ khi hiểu mình, ta mới quản trị được cuộc đời. Cuốn sách này là một gợi ý đáng giá cho những ai đang nghiêm túc tìm giá trị sống và mong muốn sống có định hướng, sâu sắc hơn.”"
+  ],
+  "topic": "P"
+ },
+ {
+  "slug": "lanh-dao-khai-minh",
+  "title": "Lãnh đạo khai minh",
+  "sub": "Bí quyết lãnh đạo hạnh phúc",
+  "author": "Victoria H.",
+  "translator": "",
+  "price": null,
+  "pages": "",
+  "size": "",
+  "form": "",
+  "nxb": "",
+  "isbn": "",
+  "month": null,
+  "year": 2025,
+  "cover": "/img/htxb/lanh-dao-khai-minh.webp",
+  "sample": "https://drive.google.com/file/d/1uNKGgIulemJYHXinf3TKn-3h6fvKQIYk/view",
+  "desc": [
+   "Lãnh Đạo Khai Minh chia sẻ về BodhiLead—một phương pháp đào tạo lãnh đạo độc đáo dựa trên trí tuệ yêu thương. Phương pháp này kết hợp các giáo lý cổ xưa, nghiên cứu khoa học hiện đại và những kinh nghiệm thực tế của các lãnh đạo lớn trên thế giới, mang đến những công cụ thiết thực cho bất kỳ ai đang tìm kiếm sự mục đích và định hướng trong cuộc sống.",
+   "Đưa ra quyết định dựa trên tầm nhìn thực tế, thúc đẩy phúc lợi và hạnh phúc lâu dài.",
+   "Tận dụng trí tuệ cảm xúc để đạt được những kết quả xuất sắc trên hành trình lãnh đạo của bạn.",
+   "Nuôi dưỡng văn hóa từ bi và trí tuệ, truyền cảm hứng để người khác, tạo nên sự thay đổi ý nghĩa."
+  ],
+  "readers": [
+   "Nhà lãnh đạo, giám đốc, quản lý cấp cao mong muốn nâng cao hiệu suất và phát triển tổ chức bền vững.",
+   "Những cá nhân khao khát phát triển bản thân, tìm kiếm một phong cách lãnh đạo nhân văn và có ảnh hưởng tích cực.",
+   "Những ai yêu thích trí tuệ Phật giáo và muốn ứng dụng vào quản trị, lãnh đạo.",
+   "Độ tuổi: Chủ yếu từ 25 đến 60 tuổi, đặc biệt là những người đã có kinh nghiệm trong kinh doanh và mong muốn cải tiến."
+  ],
+  "bio": [
+   "Là một huấn luyện viên hạnh phúc được chứng nhận bởi Tiến sĩ Tal Ben Shahar, và là đối tác được cấp phép của HCO (Happiness Certificate for Organisations).",
+   "Victoria H. @MYT là hình mẫu cho sức mạnh chuyển hóa của lãnh đạo khai minh – nơi sự tự cường và trí tuệ yêu thương được tỏa sáng. Với trải nghiệm văn hóa phong phú, cô đã vượt qua nhiều thử thách cá nhân để xây dựng một cuộc sống mạnh mẽ và ý nghĩa.",
+   "Từng là một luật sư giàu kinh nghiệm làm việc tại Paris, Việt Nam và Hồng Kông, Victoria có hai bằng thạc sĩ về Luật quốc tế và Quản lý.",
+   "Victoria tận tâm hỗ trợ những ai đang cảm thấy mất phương hướng, bị mắc kẹt hoặc mệt mỏi, giúp họ khám phá tiềm năng thông qua sự kết hợp giữa trí tuệ và yêu thương. Với khả năng thành thạo tiếng Việt, Pháp và Anh, cô dễ dàng kết nối và truyền cảm hứng đến nhiều đối tượng khác nhau.",
+   "THÔNG TIN CƠ BẢN",
+   "Số trang: 268",
+   "Bìa mềm tay gấp",
+   "Khổ sách: 14x20.5"
+  ],
+  "highlights": [
+   "Ứng dụng trí tuệ cổ xưa vào lãnh đạo: Kết hợp triết lý của Đức Phật, Aristotle, Lão Tử với nghiên cứu khoa học hiện đại về lãnh đạo khai minh.",
+   "Phương pháp BodhiLeadMYT: Một hệ thống 12 bước giúp nhà lãnh đạo khai mở trí tuệ, từ đó phát triển phong cách lãnh đạo hiệu quả và bền vững.",
+   "Những bài học thực tiễn từ các lãnh đạo hàng đầu: Học hỏi từ những nhà lãnh đạo lỗi lạc như Satya Nadella (Microsoft), Howard Schultz (Starbucks), Malala Yousafzai (nhà hoạt động giáo dục), Je Tsongkhapa (triết gia Phật giáo Tây Tạng).",
+   "Các bài tập thực hành: Giúp người đọc tự rèn luyện khả năng lãnh đạo, quản lý cảm xúc, và xây dựng cộng đồng có sức ảnh hưởng."
+  ],
+  "quotes": [
+   "“Cuốn sách này là lời mời bạn khám phá 12 bước trong BODHILEADMYT, mỗi bước là một yếu tố thiết yếu của lãnh đạo khai minh. Dựa trên giáo lý Phật giáo và được làm phong phú bởi những nghiên cứu hiện đại, các nguyên tắc này mang đến một hướng dẫn toàn diện cho bất kỳ ai khao khát lãnh đạo với sự chính trực và chân thành. Dù bạn là một giám đốc kỳ cựu, một nhà lãnh đạo đầy triển vọng, hay chỉ đơn giản là người muốn tạo ra sự khác biệt trong cộng đồng, khung phương pháp này được thiết kế để trao quyền cho bạn trên hành trình của mình.”",
+   "Hạnh phúc không đến từ những thành tựu bên ngoài, mà từ sự kết nối với ý nghĩa và giá trị thực sự của cuộc sống. Một nhà lãnh đạo khai minh không đo lường thành công bằng quyền lực hay tài sản, mà bằng những tác động tích cực họ để lại trong lòng người khác.”",
+   "“Chúng ta thường nghĩ hạnh phúc là một đích đến, nhưng thực chất nó là một hành trình liên tục. SPIRE giúp chúng ta duy trì trạng thái hạnh phúc bền vững bằng cách cân bằng năm yếu tố: Sức khỏe Tâm linh - Thể chất - Trí tuệ - Quan hệ - Cảm xúc. Khi tất cả được nuôi dưỡng, hạnh phúc và thành công sẽ đến một cách tự nhiên.”"
+  ],
+  "reviews": [
+   "Giáo sư Tal Ben-Shahar (Tác giả cuốn sách Happier, đồng sáng lập Học viện Nghiên cứu Hạnh phúc):",
+   "“Kết nối trí tuệ cổ đại và khoa học hiện đại cung cấp một nền tảng vững chắc cho phong cách lãnh đạo khai minh. Thành công thực sự không chỉ nằm ở những thành tựu bên ngoài mà còn ở việc khai thác tối đa tiềm năng con người. Bằng cách kết hợp những tri thức xưa và tâm lý học tích cực đương đại, chúng ta có thể phát triển một phong cách lãnh đạo nhân văn và hiệu quả.”",
+   "Tiến P. Đỗ (Giám đốc kiểm soát nội bộ toàn cầu, Ngân hàng UBS):",
+   "“Cuốn sách này cung cấp một bản hướng dẫn để tạo ra một tổ chức tài chính bền vững, có đạo đức và tập trung vào con người. Bằng cách tích hợp sự sáng suốt vào lãnh đạo, chúng ta thúc đẩy năng suất tốt hơn và đạt được kết quả lâu dài. Tôi kêu gọi các đồng nghiệp trong các tổ chức tài chính tiếp nhận những nguyên tắc này.”"
+  ],
+  "topic": "K"
+ },
+ {
+  "slug": "toi-la-san-pham-cua-chinh-minh",
+  "title": "Tôi là sản phẩm của chính mình",
+  "sub": "",
+  "author": "",
+  "translator": "",
+  "price": 198000,
+  "pages": "316",
+  "size": "15x23",
+  "form": "Bìa mềm tay gấp",
+  "nxb": "Thế Giới",
+  "isbn": "978-632-02-0161-7",
+  "month": null,
+  "year": 2025,
+  "cover": "/img/htxb/toi-la-san-pham-cua-chinh-minh.webp",
+  "sample": "https://drive.google.com/file/d/1NgD-PqfmjcjNwbWpu3_86kscugSQGXAb/view",
+  "desc": [
+   "“Tôi là sản phẩm của chính mình” là cuốn sách ghi lại hành trình quay về nội tâm của tác giả Dư Hoài Bảo, một giáo viên Vật lí THPT với hơn 14 năm giảng dạy, sau những biến cố lớn về sức khỏe. Từ việc quan sát các quy luật vật lí của thế giới bên ngoài, tác giả dần bước vào quá trình lắng nghe những quy luật tinh tế hơn bên trong con người, nơi cảm xúc, nhận thức và năng lượng sống âm thầm vận hành.",
+   "Tác giả chia sẻ những trải nghiệm sống chân thật, giản dị, xoay quanh việc sống thuận tự nhiên, lắng nghe trái tim và tin tưởng vào dòng chảy của cuộc sống. Mỗi trang sách là một lát cắt nhẹ nhàng về cách con người có thể trở về với chính mình, không gồng ép, không cưỡng cầu. “Tôi là sản phẩm của chính mình” không đưa ra lời khuyên, không xây dựng mô hình hay công thức thành công. Cuốn sách như một cuộc trò chuyện chậm rãi, nơi người đọc có thể soi chiếu chính mình và nhận ra rằng, mỗi người đều là một “sản phẩm nguyên bản”, đủ đầy và trọn vẹn theo cách riêng của mình.",
+   "Sách chiêm nghiệm, phát triển bản thân theo hướng tỉnh thức, kết hợp yếu tố triết lí sống và trải nghiệm cá nhân. Tủ sách Phát triển bản thân, sống chậm, tỉnh thức và chữa lành.",
+   "Hành trình tự nhận thức và kết nối với năng lượng cốt lõi bên trong con người.",
+   "Quan niệm sống thuận tự nhiên, không áp đặt, không chạy theo chuẩn mực bên ngoài.",
+   "Sự chuyển hóa cá nhân bắt đầu từ những thay đổi nhỏ, chân thật trong đời sống hằng ngày.",
+   "Giá trị của việc sống đúng với bản thể, giữ vững niềm tin và lựa chọn cá nhân trong một xã hội nhiều biến động."
+  ],
+  "readers": [
+   "Người đang tìm kiếm sự cân bằng trong đời sống tinh thần.",
+   "Độc giả quan tâm đến phát triển bản thân theo hướng tự nhiên, không áp lực.",
+   "Người trẻ và người trưởng thành đang trải qua khủng hoảng, biến cố hoặc giai đoạn chuyển mình.",
+   "Độc giả yêu thích những cuốn sách nhẹ nhàng, giàu tính chiêm nghiệm, không mang tính “dạy đời”."
+  ],
+  "bio": [
+   "Một người thầy, một người gieo mầm và cũng là một linh thức đang trên hành trình trở về với nguồn cội bên trong chính mình.",
+   "Người sáng lập Shop 0 đồng Trường Khánh An và Mini Farm Vĩnh Xuân.",
+   "Anh là giáo viên Vật lí THPT, sống trọn vẹn với vai trò một người thầy giữa đời thường. Nhưng rồi, những biến cố sức khỏe đã trở thành những cánh cửa đặc biệt, đưa anh bước vào thế giới nội tâm sâu thẳm, nơi anh kết nối với năng lượng cốt lõi của mình và cảm nhận được nhịp thở hài hòa của vũ trụ.",
+   "Người sáng lập Shop 0 đồng Trường Khánh An",
+   "Người sáng lập nhóm “Học tập với sự học khai phóng – Tỷ phú tự thân”, nơi chia sẻ những món đồ hữu ích và mô hình giáo dục thực tiễn, lan tỏa tinh thần yêu thương và giá trị nhân văn trong cộng đồng."
+  ],
+  "highlights": [],
+  "quotes": [
+   "Sáng ngày 3/7/2004, tôi thức dậy và phát hiện mình không thể cử động tay phải và chân phải. Một nỗi sợ kinh hoàng ập đến! Rất nhiều người nghĩ tôi bị tai biến khi đó tôi mới 23 tuổi… Khoảng 11 giờ 15 phút ngày 8/7/2004, tôi bị sốc phản vệ thuốc cản quang khi chụp MRI mức độ III và chết lâm sàng... Sau 10 ngày thăm khám và hội chẩn, bác sĩ phân tích rằng khả năng thành công của ca phẫu thuật rất thấp, tôi có thể tử vong trên bàn mổ hoặc sống thực vật suốt đời. Dù biết trước những rủi ro, gia đình tôi vẫn quyết định cho tôi phẫu thuật.",
+   "Tháng 7/2019, tôi bị đột quỵ lần đầu do di chứng của ca phẫu thuật năm xưa. Tôi co rút cơ toàn thân, tăng huyết áp và nhịp tim đột ngột. Trong khi đang được cấp cứu tại bệnh viện thì tôi cảm nhận mình bị “sụp tối”, khi tỉnh lại, tôi hỏi vợ:",
+   "Bệnh viện mới bị cúp điện hả em?",
+   "Không có. – Vợ tôi đáp."
+  ],
+  "reviews": [],
+  "topic": "P"
+ },
+ {
+  "slug": "cuu-den",
+  "title": "Cừu đen",
+  "sub": "",
+  "author": "Nguyễn Hà Chi",
+  "translator": "",
+  "price": 150000,
+  "pages": "196",
+  "size": "14x20.5",
+  "form": "Bìa mềm tay gấp",
+  "nxb": "Lao động",
+  "isbn": "978-632-620-624-1",
+  "month": null,
+  "year": 2025,
+  "cover": "/img/htxb/cuu-den.webp",
+  "sample": "https://drive.google.com/file/d/1YI4iEc0uiBI2SMUN4NA1olBDpVUILnmU/view",
+  "desc": [
+   "Cừu trắng: Đại diện cho những người tuân theo số đông và tư duy bầy đàn một cách mù quáng.",
+   "Cừu đen: Tượng trưng cho những người dám đi ngược lại với đám đông, khác biệt và thể hiện bản sắc cá nhân.",
+   "Cừu xám: Là trạng thái cân bằng, dung hòa giữa cừu trắng và cừu đen, thể hiện sự linh hoạt trong việc thể hiện cái tôi sao cho phù hợp với hoàn cảnh.",
+   "Cuốn sách phân tích những tác động tiêu cực của tâm lý bầy đàn, từ những ví dụ nhỏ như bạo lực học đường, lừa đảo tài chính cho đến những sự kiện đã được lịch sử ghi lại. Đồng thời, tác giả cũng đưa ra một hành trình để mỗi người có thể khám phá và trở thành “con người độc nhất” của mình.",
+   "Sử dụng hình ảnh ẩn dụ độc đáo và dễ hiểu về “cừu trắng, cừu đen và cừu xám” để làm rõ các khái niệm về tâm lý xã hội.",
+   "Khuyến khích tư duy phản biện và tinh thần “hãy nghi ngờ” để mỗi người tự tìm ra câu trả lời cho riêng mình.",
+   "Cung cấp khung cho quá trình phát triển cá nhân, giúp người đọc nhận biết và thoát khỏi “bẫy bầy đàn” để tìm thấy con đường riêng.",
+   "Đề cao sự cân bằng, không cực đoan hóa hành vi cá nhân mà hướng đến sự dung hòa, linh hoạt giữa bản sắc và sự hòa nhập."
+  ],
+  "readers": [
+   "Hướng đến các độc giả quan tâm đến các vấn đề tâm lý, phát triển bản thân và các tác động của xã hội lên con người, đặc biệt là các độc giả trẻ từ 15-18 tuổi trở lên. Tác giả viết với giọng văn gần gũi, trực tiếp hướng đến độc giả, khuyến khích họ đặt câu hỏi và nhìn nhận lại bản thân."
+  ],
+  "bio": [
+   "Nguyễn Hà Chi sinh năm 2006 tại thành phố Hà Nội, hiện đang sinh sống và học tập tại trường đại học Monash thuộc thành phố Melbourne, Úc. Chi đặc biệt yêu thích quan sát và suy ngẫm về hành động của những người xung quanh. Đối với Chi, việc lý giải những câu hỏi như “Tại sao người đó lại làm như vậy” quả là một hoạt động thú vị và còn giúp tận dụng thời gian rảnh rỗi ngoài giờ học. Có thể nói, “Cừu Đen” chính là tích lũy của những chiêm nghiệm vẩn vơ đó dưới góc nhìn của một người trẻ đang trên hành trình tìm ra bản thân mình."
+  ],
+  "highlights": [],
+  "quotes": [],
+  "reviews": [
+   "THÔNG TIN KHÁC VỀ TÁC GIẢ/TÁC PHẨM [các thông tin, sự kiện thú vị, gây sốc/ tò mò/ lôi cuốn… độc giả - nếu có]",
+   "Hình ảnh ẩn dụ “cừu đen” và “cừu trắng”:",
+   "Cách tác giả sử dụng hình ảnh cừu đen, cừu trắng và cừu xám để đại diện cho các kiểu tính cách và hành vi xã hội là một điểm thu hút lớn. Nó khiến người đọc tự hỏi: “Mình là loại cừu nào? Liệu mình có đang vô tình đi theo đám đông hay không?”. Sự đối lập rõ ràng giữa “cừu đen” (cá tính, khác biệt) và “cừu trắng” (tuân thủ, hòa đồng) tạo nên sự tò mò về con đường để trở thành ”cừu đen” mà không bị cô lập.",
+   "Phá vỡ định kiến về “cừu đen”:"
+  ],
+  "topic": "T"
+ },
+ {
+  "slug": "ota-thuc-chien",
+  "title": "OTA thực chiến",
+  "sub": "Bí quyết kinh doanh khách sạn đột phá qua OTA",
+  "author": "Lê Minh Phát",
+  "translator": "",
+  "price": null,
+  "pages": "",
+  "size": "",
+  "form": "",
+  "nxb": "",
+  "isbn": "",
+  "month": null,
+  "year": 2025,
+  "cover": "/img/htxb/ota-thuc-chien.webp",
+  "sample": "https://drive.google.com/file/d/1A7NYJlvxqE7_NcIuW_42c-MiFXkroKxg/view",
+  "desc": [
+   "OTA thực chiến ra đời trong bối cảnh ngành du lịch toàn cầu đang chứng kiến một cuộc cách mạng công nghệ chưa từng có. Các đại lý lữ hành trực tuyến (online travel agency – OTA) như Booking.com, Agoda, Expedia... trở tbhành “luồng gió mới”, vừa mở ra cơ hội vàng để bứt phá doanh thu, vừa đặt ra thách thức đòi hỏi sự thích nghi nhanh chóng cho những ai đã, đang và sẽ kinh doanh dịch vụ lưu trú.",
+   "Phần 1. Tổng quan về OTA đặt nền móng vững chắc bằng cách giải thích khái niệm OTA, quá trình hình thành, phát triển từ thập niên 1990 đến thời đại di động và AI, cùng vai trò của OTA trong hệ thống phân phối khách sạn so với các kênh khác như đại lý truyền thống, GDS hay mạng xã hội. Đây là nền tảng lý thuyết quan trọng giúp bạn có thể chủ động bước tiếp sang những phần sau.",
+   "Phần 2. Những yếu tố trong thiết lập kênh phân phối OTA hướng dẫn cách xây dựng kênh OTA hiệu quả, bắt đầu từ hoạt động hoàn thiện yếu tố sản phẩm, đến ứng dụng các yếu tố về giá, kênh phân phối, khuyến mãi và quảng cáo. Nội dung của phần này giúp bạn biến lý thuyết thành hành động, đồng thời tránh được những sai lầm phổ biến.",
+   "Phần 3. Những giải pháp tối ưu kênh phân phối OTA mang giá trị thực tiễn và quan trọng nhất của cuốn sách. Phần này đưa ra các giải pháp cốt lõi giúp bạn tối ưu các tỷ lệ chuyển đổi, tăng doanh thu hiệu quả và nâng cao trải nghiệm khách hàng. Được minh họa bằng nhiều ví dụ sinh động, thực tế, từng trang sách là cơ hội giúp bạn đạt được thành công một cách dễ dàng và nhanh chóng.",
+   "Phần 4. Những giải pháp hỗ trợ quản lý kênh phân phối OTA giới thiệu các công cụ tiên tiến hỗ trợ bạn trong việc đồng bộ hóa dữ liệu, kiểm soát chênh lệch giá, tăng cường gắn kết khách hàng và xây dựng thương hiệu thành công. Nội dung của phần này đưa bạn từ vận hành thủ công sang phương thức hiện đại, nhằm đáp ứng nhu cầu phát triển bền vững trong kỷ nguyên số.",
+   "Bốn phần của sách được kết nối một cách khoa học, tạo nên một hệ thống kiến thức chặt chẽ, từ lý thuyết nền tảng, chiến lược thực tiễn, đến ứng dụng các giải pháp công nghệ hiện đại."
+  ],
+  "readers": [
+   "Chủ doanh nghiệp kinh doanh khách sạn, lưu trú: áp lực cạnh tranh khốc liệt, chi phí hoa hồng cao mà lợi nhuận không như kỳ vọng.",
+   "Nhà quản lý, giám đốc kinh doanh khách sạn (3–5 sao): thiếu giải pháp tối ưu hóa tỉ lệ chuyển đổi, kiểm soát tỷ lệ hủy đặt phòng, chưa khai thác hết tiềm năng của OTA.",
+   "Chuyên viên marketing ngành du lịch, OTA: chưa nắm bắt hết công cụ hỗ trợ quản lý kênh phân phối, chưa tối ưu được chi phí quảng cáo và ảnh hưởng trên OTA.",
+   "Sinh viên ngành Quản trị Du lịch, Nhà hàng – Khách sạn: kiến thức lý thuyết, thiếu kinh nghiệm thực chiến, chưa hiểu sâu về vận hành và tối ưu kênh OTA."
+  ],
+  "bio": [
+   "Lê Minh Phát là chuyên gia với hơn mười năm kinh nghiệm trong lĩnh vực quản trị vận hành và kinh doanh khách sạn, từng công tác tại các tập đoàn lớn như TTC Hospitality, Silverland Hotels, AccorHotels...",
+   "Ông tốt nghiệp Thạc sĩ Quản trị Dịch vụ du lịch và Lữ hành, sở hữu chứng nhận Quản trị Khách sạn (CHA) từ Hiệp hội Khách sạn Hoa Kỳ (AHLA). Hiện nay, ông còn đảm nhận vai trò giảng viên, diễn giả trong các lĩnh vực du lịch, nhà hàng - khách sạn, quan hệ công chúng.",
+   "THÔNG TIN CƠ BẢN",
+   "Số trang: 332",
+   "Bìa: mềm tay gấp",
+   "Khổ sách: 16x24 cm",
+   "Giá bìa: 349.000",
+   "Ngày phát hành dự kiến:"
+  ],
+  "highlights": [
+   "Thực chiến từ trải nghiệm cá nhân của tác giả Lê Minh Phát: với hơn 10 năm kinh nghiệm quản lý tại các chuỗi khách sạn 3–5 sao như Oriental Sails, Paradise Vietnam, AccorHotels..., tác giả mang đến những bài học đúc kết từ chính thực tế vận hành.",
+   "Hệ thống nội dung bài bản – từ lý thuyết đến thực hành: bốn phần chính xây dựng theo hành trình từ tổng quan → thiết lập kênh phân phối → tối ưu hóa → hỗ trợ quản lý, giúp người đọc dễ dàng nắm bắt và áp dụng.",
+   "Case Study thực tế và số liệu cập nhật mới nhất: phân tích các chiến lược giá, quảng cáo, khuyến mãi của những OTA lớn như Agoda, Booking.com, Expedia, Traveloka cùng số liệu từ Statista, Skyscanner, Google và các hiệp hội ngành khách sạn."
+  ],
+  "quotes": [
+   "“Ngành du lịch toàn cầu đang chứng kiến một cuộc cách mạng công nghệ chưa từng có... Các đại lý lữ hành trực tuyến (online travel agency – OTA) như Booking.com, Agoda, Expedia... trở thành “luồng gió mới”, vừa mở ra cơ hội vàng để bứt phá doanh thu, vừa đặt ra thách thức đòi hỏi sự thích nghi nhanh chóng cho những ai đã, đang và sẽ kinh doanh dịch vụ lưu trú. Trong bối cảnh ấy, OTA thực chiến ra đời. Đây không chỉ là một cuốn sách, mà còn là kim chỉ nam cần thiết giúp bạn tồn tại và tỏa sáng trong kỷ nguyên số hóa của ngành “công nghiệp không khói”.”",
+   "“\"OTA đã trở thành kênh phân phối cốt lõi, thay đổi cách khách sạn tiếp cận khách hàng và tối ưu hóa doanh thu. Từ những ngày đầu thập niên 1990 đến sự bùng nổ nhờ công nghệ di động và AI, OTA không chỉ định hình thói quen tiêu dùng của du khách mà còn tái cấu trúc hệ thống phân phối của hoạt động kinh doanh dịch vụ lưu trú.”",
+   "“OTA giữ vai trò thiết yếu trong hệ thống kênh phân phối khách sạn, mang lại những lợi ích như khả năng tiếp cận khách hàng toàn cầu, tăng lượt hiển thị, tạo ra doanh thu ổn định, xây dựng thương hiệu thành công... Tuy nhiên, thách thức về phí hoa hồng cao và sự phụ thuộc buộc khách sạn phải cân bằng giữa OTA với các kênh khác, đồng thời tận dụng công nghệ, cùng chiến lược kinh doanh phù hợp để tối ưu lợi nhuận, quan hệ khách hàng.”",
+   "“Khách sạn cần nghiên cứu kỹ hướng dẫn hình ảnh của OTA, đảm bảo ảnh chân thực, phản ánh đúng dịch vụ và trải nghiệm thực tế. Tính nhất quán trên tất cả các kênh là yếu tố cốt lõi, nâng cao cạnh tranh, lòng tin và sự hài lòng, hỗ trợ đạt mục tiêu kinh doanh hiệu quả.”"
+  ],
+  "reviews": [
+   "“Cuốn sách là một cẩm nang giá trị dành cho các nhà quản lý khách sạn mong muốn tối ưu hóa kênh phân phối OTA. Sách không chỉ cung cấp kiến thức mà còn thôi thúc hành động, khuyến khích các khách sạn nhỏ tận dụng OTA để cạnh tranh với “ông lớn”. Dù tập trung vào khía cạnh kỹ thuật, văn phong vẫn dễ hiểu, gần gũi, phù hợp với cả người mới bắt đầu.” – Thạc sĩ Trang Minh Hà (Phó Giám đốc Little Roses Foundation, Nguyên Group Learning & Development Manager tại Thien Minh Group)",
+   "“Nội dung sách được trình bày khoa học, đầy đủ, chi tiết và mang tính thực tiễn cao. Với các hướng dẫn rất \"thực chiến\" về hoạt động thiết lập, vận hành và tối ưu kênh phân phối OTA, chỉ cần sự kiên nhẫn và ứng dụng một cách phù hợp, khách sạn sẽ chuyển đổi số hiệu quả và đạt được sự phát triển bền vững.” – Thạc sĩ Nguyễn Thị Thới (Giảng viên trường Đại học FPT, Nguyên Director of Sales & Marketing tại Selectum Noa Resort Cam Ranh)",
+   "“Cuốn sách này là nền tảng tổng hợp thực tế, giúp bổ sung kiến thức cho những ai muốn hoạt động trong lĩnh vực kinh doanh khách sạn trực tuyến. Nội dung sách cung cấp những thông tin đúng với thực tế và phản ánh thông điệp của tác giả là “chỉ khi hiểu đúng về kinh doanh trực tuyến, bạn mới có chiến lược phù hợp trong lĩnh vực đầy tiềm năng này”.” – Vũ Thanh (Group Ecommerce Manager tại Fusion Hotel Group)"
+  ],
+  "topic": "K"
+ },
+ {
+  "slug": "the-gioi-va-viet-nam",
+  "title": "Thế giới và Việt Nam",
+  "sub": "Đa cực – Đa phương – Đa chiều",
+  "author": "Vũ Đăng Minh",
+  "translator": "",
+  "price": 125000,
+  "pages": "316",
+  "size": "16x24",
+  "form": "Bìa mềm tay gấp",
+  "nxb": "Thế giới",
+  "isbn": "978-632-02-0085-6",
+  "month": null,
+  "year": 2025,
+  "cover": "/img/htxb/the-gioi-va-viet-nam.webp",
+  "sample": "https://drive.google.com/file/d/1SAY2d-ZXQlQ8b3Bezi2HbOqIHJVgIbc7/view",
+  "desc": [
+   "Thế giới và Việt Nam: Đa cực - Đa phương - Đa chiều của Tiến sĩ Vũ Đăng Minh, được biên soạn bởi Thạc sĩ Vũ Thanh Thủy, là một tuyển tập các bài phân tích chính trị - ngoại giao quốc tế được tác giả đăng tải trên báo Thế giới và Việt Nam (cơ quan ngôn luận của Bộ Ngoại giao) từ năm 2020 đến tháng 8/2025. Cuốn sách ra đời trong bối cảnh thế giới đang trải qua giai đoạn \"tái cơ cấu\" trật tự thế giới (2020-2025) với những biến động lớn như đại dịch Covid-19, chiến sự Nga – Ukraine, xung đột Trung Đông, và sự nổi lên của Trí tuệ nhân tạo, đẩy thế giới vào thế cục đa cực, phức tạp và khó lường."
+  ],
+  "readers": [
+   "Đối tượng độc giả chính của cuốn sách là những người quan tâm sâu sắc đến chính trị, ngoại giao, và chiến lược quốc tế, bao gồm:",
+   "Cán bộ ngoại giao, nghiên cứu sinh, giảng viên, và sinh viên chuyên ngành Quan hệ quốc tế, Ngoại giao, Chính trị học và Nghiên cứu Chiến lược.",
+   "Các nhà hoạch định chính sách và những người làm công tác nghiên cứu, tư vấn chiến lược trong các cơ quan nhà nước, đặc biệt là lĩnh vực ngoại giao và quốc phòng.",
+   "Các nhà báo, nhà phân tích và biên tập viên chuyên trách mảng tin tức quốc tế và chính trị đối ngoại.",
+   "Độc giả phổ thông có kiến thức nền tảng muốn tìm hiểu sâu sắc và có hệ thống về những biến động địa chính trị toàn cầu (như chiến tranh, xung đột, cạnh tranh nước lớn) và đường lối đối ngoại của Việt Nam trong giai đoạn 2020-2025."
+  ],
+  "bio": [
+   "Học vị: Tiến sĩ, chuyên ngành Chiến lược quân sự.",
+   "Nguyên trợ lí Thứ trưởng Bộ Quốc phòng.",
+   "Nguyên Trưởng ban Nghiên cứu Chiến lược, Viện Chiến lược, Bộ Quốc phòng.",
+   "Cộng tác viên báo Thế giới và Việt Nam; chuyên gia tham gia bình luận quốc tế trên các kênh: Truyền hình Quốc phòng Việt Nam, Truyền hình Thông tấn xã; Công ty cổ phần công nghệ và truyền thông đa phương tiện 5G…",
+   "Tác phẩm:",
+   "Tổ hợp công nghiệp quốc phòng một số nước trên thế giới, những gợi ý cho Việt Nam, NXB Quân đội nhân dân, 2010 (đồng tác giả).",
+   "Nguyễn Chí Thanh những góc nhìn từ hậu thế, NXB Quân đội nhân dân, 2017 (đồng tác giả).",
+   "Tham gia nghiên cứu 10 đề tài khoa học quân sự cấp bộ và cấp Nhà nước."
+  ],
+  "highlights": [],
+  "quotes": [],
+  "reviews": [
+   "THÔNG TIN KHÁC VỀ TÁC GIẢ/TÁC PHẨM [các thông tin, sự kiện thú vị, gây sốc/ tò mò/ lôi cuốn… độc giả - nếu có]",
+   "Điểm nổi bật nhất của cuốn sách là sự kết hợp giữa phân tích chuyên sâu về tình hình thế giới và nhận định về chiến lược ngoại giao Việt Nam trong một giai đoạn lịch sử đầy biến động:",
+   "Cuốn sách phản ánh những diễn biến nóng hổi nhất của thế giới (như đại dịch, xung đột Nga – Ukraine, cạnh tranh Mỹ-Trung) qua lăng kính đa cực – đa phương – đa chiều.",
+   "Cuốn sách tập trung vào giai đoạn \"tái cơ cấu 2020-2025\", giúp độc giả hiểu rõ sự dịch chuyển vị thế các cường quốc và sự phức tạp của trật tự mới."
+  ],
+  "topic": "X"
+ },
+ {
+  "slug": "nuoc-phap-mot-thoi-de-nho",
+  "title": "Nước Pháp – Một thời để nhớ",
+  "sub": "",
+  "author": "Tuyển tập của nhiều tác giả UAVF",
+  "translator": "",
+  "price": null,
+  "pages": "",
+  "size": "",
+  "form": "",
+  "nxb": "",
+  "isbn": "",
+  "month": 7,
+  "year": 2025,
+  "cover": "/img/htxb/nuoc-phap-mot-thoi-de-nho.webp",
+  "sample": "https://drive.google.com/file/d/1OyXFY5grVsekB-phVy46S-rCjHXAm8nA/view",
+  "desc": [
+   "Cuốn sách Nước Pháp – Một thời để nhớ là tuyển tập những hồi ức chân thật, đầy cảm xúc và sâu sắc của người Việt từng sinh sống, học tập và làm việc tại Pháp, cùng những người bạn Pháp có tình cảm đặc biệt với Việt Nam. Thông qua hơn 40 bài viết được tuyển chọn kỹ lưỡng, sách mở ra bức tranh sinh động về nước Pháp qua nhiều lăng kính: từ thời chiến đến thời bình, từ tình yêu đến tình bạn, từ giáo dục, ngôn ngữ đến văn hóa và ký ức cộng đồng. Mỗi câu chuyện là một mảnh ghép ký ức, từ bình dị đến xúc động, từ riêng tư đến mang tính lịch sử, cùng hòa quyện tạo nên một bản giao hưởng về tình hữu nghị Pháp – Việt. Cuốn sách là lời tri ân và kết nối, đồng thời truyền cảm hứng cho thế hệ hôm nay tiếp tục nuôi dưỡng ký ức, giá trị nhân văn và khát vọng phát triển chung giữa hai dân tộc."
+  ],
+  "readers": [
+   "Cuốn sách này phù hợp với:",
+   "Người Việt từng học tập, sinh sống hoặc làm việc tại Pháp, muốn sống lại những ký ức đáng nhớ với đất nước này.",
+   "Người yêu mến văn hóa Pháp và muốn khám phá sâu sắc hơn về đất nước, con người Pháp qua những câu chuyện thật.",
+   "Người quan tâm đến quan hệ ngoại giao và tình hữu nghị Việt - Pháp, nhất là ở khía cạnh nhân văn và lịch sử.",
+   "Các nhà giáo dục, nhà ngoại giao, học giả – những người muốn truyền cảm hứng về tinh thần kết nối giữa hai dân tộc.",
+   "Độc giả yêu thích hồi ký, ký ức cá nhân, truyện ký và các câu chuyện có chiều sâu văn hóa – lịch sử – cảm xúc.",
+   "Người đọc độ tuổi từ 20 trở lên, đặc biệt phù hợp với nhóm 25-60 tuổi có nền tảng học vấn tốt hoặc làm trong môi trường quốc tế, trí thức."
+  ],
+  "bio": [
+   "Cuốn sách tuyển chọn những tác phẩm văn thơ đặc sắc từ cuộc thi “Nước Pháp – Một thời để nhớ” dành cho cộng đồng người Việt trên toàn cầu, cùng với 15 bài viết quý giá của các cựu Nghị sĩ Pháp, cựu Đại sứ Việt Nam tại UNESCO Paris cùng giới trí thức, văn nghệ sĩ và một số đại diện tiêu biểu đã có nhiều đóng góp cho tình hữu nghị Việt Nam - Pháp.",
+   "THÔNG TIN CƠ BẢN",
+   "Số trang: 288",
+   "Bìa mềm tay gấp",
+   "Khổ sách: 14x20.5 cm",
+   "Giá: 189.000đ",
+   "ISBN: 978-632-604-512-3",
+   "NXB: Thế Giới"
+  ],
+  "highlights": [
+   "Nước Pháp – Một thời để nhớ là ấn phẩm đặc biệt do Hội Cựu du học sinh Việt Nam tại Pháp (UAVF) thực hiện, nhân dịp kỷ niệm 70 năm thành lập Hội Hữu nghị và Hợp tác Việt Nam - Pháp (AACVF) và 15 năm hoạt động của UAVF. Đây là một dấu mốc ý nghĩa cho hành trình gắn bó, hợp tác và sẻ chia giữa hai dân tộc yêu hòa bình, trọng văn hóa và giàu bản sắc.",
+   "Nước Pháp – Một thời để nhớ là một bảo tàng ký ức, nơi lưu giữ những tình cảm, trải nghiệm và bài học quý giá. Cuốn sách mang đến cho bạn những câu chuyện có thật, được kể bởi những người đã từng học, sống, làm việc và giao lưu văn hóa giữa hai đất nước. Từ những câu chuyện đời thường giản dị đến những hồi ức lịch sử hào hùng, mỗi bài viết là một mảnh ghép độc đáo trong bức tranh toàn cảnh về mối quan hệ Việt - Pháp."
+  ],
+  "quotes": [
+   "“Năm 1968, khi phim Vĩ tuyến 17 – Chiến tranh nhân dân được trình chiếu trong một trường đại học ở Boston, một nhà báo Mỹ truy hỏi đạo diễn Ivens:",
+   "Sao ông có thể đưa lên màn ảnh trường, đoạn một đứa bé mới lên chín mà đã biết tháo lắp một khẩu tiểu liên – một phương tiện giết người – thành thạo như lắp ráp một bộ đồ chơi Lego vậy?",
+   "Trước hàng trăm khách xem phim, Joris Ivens đứng lên:",
+   "Nếu một ngày nào đó có những kẻ xa lạ nã đại bác, thả bom hủy diệt quê hương ông, buộc con cái ông chui rúc xuống hàng chục mét dưới lòng đất, nhà cửa vườn tược bị phá tan hoang, gia đình chia lìa tan nát, thì dù mới chín tuổi, đứa bé có quyền được chống trả những kẻ xâm lược ấy không?"
+  ],
+  "reviews": [
+   "“Tuyển tập Nước Pháp – Một thời để nhớ là một minh chứng xúc động cho mối quan hệ đặc biệt giữa hai dân tộc chúng ta – mối quan hệ được hình thành không chỉ từ lịch sử chung, mà hơn hết, từ hàng ngàn câu chuyện cá nhân...”",
+   "Olivier Brochet, Đại sứ đặc mệnh toàn quyền Pháp tại Việt Nam",
+   "“Một minh chứng sống động cho tình hữu nghị giữa nhân dân hai nước, được vun đắp từ những điều tưởng như nhỏ bé: một mùa đông Paris, một góc quán cà phê quen, một kỷ niệm nơi giảng đường hay một lần gặp gỡ không hẹn trước…”",
+   "Nguyễn Thúy Anh, Chủ tịch AACVF"
+  ],
+  "topic": "V"
+ },
+ {
+  "slug": "bo-me-la-than-y-cua-to",
+  "title": "Bố mẹ là thần y của tớ",
+  "sub": "Thương con trọn vẹn – thấu hiểu khi con ốm",
+  "author": "Bác sĩ Nguyễn Thành Chung",
+  "translator": "",
+  "price": 119000,
+  "pages": "156",
+  "size": "14*20.5",
+  "form": "Bìa mềm, tay gấp",
+  "nxb": "Thế Giới",
+  "isbn": "978-632-02-0080-1",
+  "month": 9,
+  "year": 2025,
+  "cover": "/img/htxb/bo-me-la-than-y-cua-to.webp",
+  "sample": "https://drive.google.com/file/d/1u9swnpLiyNEPwiWTx6g5R9yO3srpKLw6/view",
+  "desc": [
+   "Bố mẹ là thần y của tớ là cuốn cẩm nang sức khỏe gia đình, giúp cha mẹ trở thành “bác sĩ tại gia” cho con trẻ. Với lối viết giản dị, hệ thống, tác giả cung cấp kiến thức thiết yếu về chăm sóc, phòng ngừa và xử trí những bệnh lý thường gặp ở trẻ em: sốt, ho, cảm cúm, tiêu chảy, dị ứng, chấn thương nhỏ… Điểm đặc biệt là sách không chỉ tập trung vào triệu chứng và cách xử lý, mà còn giải thích nguyên nhân, cơ chế bệnh, đồng thời hướng dẫn những tình huống cần đưa trẻ đi khám ngay. Nhờ đó, phụ huynh có thể vừa yên tâm chăm sóc con an toàn tại nhà, vừa tránh được tâm lý hoang mang hay xử lý sai cách.",
+   "Nội dung được trình bày bằng ngôn ngữ đời thường, có minh họa và ví dụ thực tế, giúp cha mẹ dễ nhớ, dễ áp dụng. Cuốn sách là hành trang thiết thực để mỗi gia đình tự tin bảo vệ sức khỏe con, đồng thời nuôi dưỡng sự gắn kết và bình an trong hành trình làm cha mẹ."
+  ],
+  "readers": [
+   "Các bậc cha mẹ có con nhỏ từ 0-12 tuổi, mong muốn tự tin xử lý những vấn đề sức khỏe thường gặp của trẻ tại nhà.",
+   "Ông bà, người thân trong gia đình thường chăm sóc trẻ, cần kiến thức y khoa chính thống, dễ hiểu.",
+   "Những phụ huynh trẻ quan tâm đến phương pháp nuôi con khoa học, an toàn, hạn chế lệ thuộc vào thuốc men và bệnh viện."
+  ],
+  "bio": [
+   "Hiện là giảng viên của chương trình Chiến lược xử trí lồng ghép trẻ bệnh (IMCI) nhằm nâng cao chất lượng điều trị cho trẻ dưới 5 tuổi.",
+   "Là người sáng lập và điều hành chuỗi phòng khám Nhi khoa tại Ninh Bình gồm:",
+   "Phòng khám Nhi Doraemon",
+   "Phòng khám Nhi Dr. Po",
+   "Phòng khám Nhi Đồng TP. Ninh Bình",
+   "Trung tâm Can thiệp sớm “Tinh hoa của Bé”",
+   "Với hơn 10 năm kinh nghiệm, anh đã đồng hành và giúp đỡ hàng chục ngàn trẻ bệnh và gia đình vượt qua những hành trình khó khăn."
+  ],
+  "highlights": [],
+  "quotes": [
+   "Thương con trọn vẹn – Thấu hiểu khi con ốm",
+   "Khi con ho, sốt, đau… điều quý giá nhất không chỉ là thuốc hay phòng bệnh. Đó còn là bình tĩnh, hiểu biết và yêu thương. Từ trải nghiệm của một bác sĩ Nhi từng chứng kiến biết bao ánh mắt lo lắng, tác giả mong cuốn sách này sẽ:",
+   "Giúp bố mẹ chăm con bằng sự hiểu biết, không còn hoang mang.",
+   "Nuôi dưỡng tình yêu thương đi kèm với kiến thức y khoa đơn giản, đúng đắn."
+  ],
+  "reviews": [
+   "“Là một người anh, đồng thời cũng là đồng nghiệp trong ngành y, tôi vô cùng tự hào khi thấy bác sĩ Nguyễn Thành Chung đã chắt lọc tâm huyết và trải nghiệm để viết nên cuốn sách này. Không chỉ là kiến thức y khoa, từng trang sách còn chất chứa tình yêu thương, sự tận tâm và niềm tin mà một người thầy thuốc luôn muốn trao gửi. Tôi tin cuốn sách sẽ mang đến nhiều giá trị cho các bố mẹ và là hành trình đẹp mà bác sĩ muốn sẻ chia cùng cuộc đời.”",
+   "Bác sĩ Nhi khoa Nguyễn Văn Vinh",
+   "“Ngay từ khi đọc tiêu đề của cuốn sách này, tôi đã bất giác mỉm cười vì các con của tôi cũng gọi tôi là ‘bác sĩ mẹ’. Nuôi con không chỉ là bản năng mà cần cả kỹ năng, sự nhẫn nại, sự kiên trì, bền bỉ và tình yêu thương. Vì với con, bố mẹ là cả thế giới, là niềm tin, là chỗ dựa tinh thần vững chãi nhất. Cuốn sách không chỉ là ‘người bạn nhỏ’ giúp tôi chăm con đúng cách mà còn giúp tôi trở thành người bạn, ‘thần y’ thực thụ với chính các con của mình. Cảm ơn bác sĩ Nguyễn Thành Chung dù rất bận rộn nhưng vẫn dành thời gian để cho ra đời cuốn ‘từ điển’ tuyệt vời này! Đúng như câu nói ‘trẻ không lớn lên trong thuốc bổ, trẻ lớn lên trong sự thấu hiểu và yêu thương’.”",
+   "Nguyễn Giáng My"
+  ],
+  "topic": "S"
+ },
+ {
+  "slug": "phap-ly-cho-doanh-nhan",
+  "title": "Pháp lý cho doanh nhân",
+  "sub": "Bảo vệ tài sản - Giữ gìn danh tiếng - Phát triển bền vững",
+  "author": "Nguyễn Việt Khoa",
+  "translator": "",
+  "price": null,
+  "pages": "",
+  "size": "",
+  "form": "",
+  "nxb": "",
+  "isbn": "",
+  "month": 8,
+  "year": 2025,
+  "cover": "/img/htxb/phap-ly-cho-doanh-nhan.webp",
+  "sample": "https://drive.google.com/file/d/1nRR1i2dy1-bncJz4uEMu4qAuLrHM8HZC/view",
+  "desc": [
+   "Pháp lý cho doanh nhân là cuốn cẩm nang giúp doanh nhân hiểu và vận dụng pháp luật như một công cụ chiến lược trong quản trị và phát triển doanh nghiệp. Không dừng lại ở việc dẫn chiếu điều luật, sách hệ thống hóa những vấn đề pháp lý gắn liền với thực tiễn: từ khởi nghiệp, bảo vệ quyền quyết định, gọi vốn, quản lý tài sản cá nhân và doanh nghiệp, hợp đồng, giải quyết tranh chấp, đến kế thừa và chuyển giao doanh nghiệp. Tác giả – những luật sư nhiều năm kinh nghiệm – đã đúc rút từ hàng trăm tình huống tư vấn để mang đến các bài học gần gũi, giúp doanh nhân phòng ngừa rủi ro, tránh sai lầm tốn kém, và biết cách khai thác pháp luật như một “đòn bẩy” cho sự phát triển. Đây không chỉ là tài liệu hướng dẫn thủ tục, mà còn là chìa khóa để doanh nhân nâng cao năng lực quản trị, xây dựng nền móng vững chắc cho doanh nghiệp trong dài hạn."
+  ],
+  "readers": [
+   "Cuốn sách này phù hợp với:",
+   "Doanh nhân, nhà sáng lập, chủ doanh nghiệp đang điều hành công ty từ nhỏ đến vừa và lớn.",
+   "Nhà quản trị, CEO, CFO cần trang bị kiến thức pháp lý để đưa ra quyết định kinh doanh an toàn.",
+   "Các nhà đầu tư, cá nhân tham gia góp vốn hoặc hợp tác kinh doanh.",
+   "Sinh viên, học giả và những ai quan tâm đến quản trị doanh nghiệp gắn với khung pháp luật Việt Nam."
+  ],
+  "bio": [
+   "Chuyên gia pháp lý doanh nghiệp với hơn 23 năm kinh nghiệm thực chiến, giảng viên Đại học Kinh tế TP. HCM (UEH) và đồng sáng lập KNAGROUP – hệ sinh thái tiên phong về tư vấn, đầu tư, giáo dục và pháp lý tại Việt Nam. Ông đã đồng hành cùng hàng nghìn doanh nhân, từ thương vụ M&A hàng chục tỷ đến chiến lược bảo vệ và phát triển bền vững doanh nghiệp.",
+   "Ông không chỉ là tác giả – ông là người sống cùng doanh nhân, nghĩ như doanh nhân và viết cho doanh nhân.",
+   "Nguyễn Như Ý",
+   "Luật sư Đoàn Luật sư Thành phố Hồ Chí Minh",
+   "THÔNG TIN CƠ BẢN",
+   "Số trang: 272",
+   "Bìa mềm tay gấp",
+   "Khổ sách: 14x20.5  cm"
+  ],
+  "highlights": [
+   "Cách tiếp cận độc đáo: nhìn pháp luật từ góc nhìn của doanh nhân, thay vì chỉ từ phía cơ quan quản lý.",
+   "Giàu tính thực tiễn: mỗi chương gắn liền với một vấn đề doanh nghiệp nào cũng gặp, có ví dụ cụ thể.",
+   "Kết hợp tư duy luật sư và tư duy kinh doanh, biến kiến thức pháp luật khô khan thành công cụ quản trị hữu ích.",
+   "Cung cấp giải pháp để doanh nhân không chỉ phòng ngừa rủi ro, mà còn biết tận dụng pháp luật để mở rộng cơ hội, gọi vốn, và phát triển bền vững.",
+   "Có giá trị như một “sổ tay pháp lý” gối đầu giường cho mọi nhà lãnh đạo doanh nghiệp."
+  ],
+  "quotes": [
+   "“Doanh nhân cần coi pháp luật như một phần trong chiến lược phát triển, chứ không chỉ là rào cản thủ tục. Khi nắm được luật chơi, bạn không chỉ bảo vệ được quyền lợi của mình, mà còn tận dụng nó để thương lượng, để huy động vốn, và để mở rộng thị trường. Pháp luật, nếu biết vận dụng, sẽ trở thành đồng minh quan trọng nhất của doanh nhân.”",
+   "“Một trong những sai lầm phổ biến nhất của doanh nhân Việt là không tách bạch tài sản cá nhân và tài sản doanh nghiệp. Khi gặp biến cố, sự nhập nhằng này khiến họ mất cả sự nghiệp lẫn gia sản. Tách bạch rõ ràng không chỉ bảo vệ quyền lợi của chủ doanh nghiệp, mà còn tạo sự minh bạch, củng cố niềm tin với nhà đầu tư và đối tác.”",
+   "“Chuyển giao doanh nghiệp không phải là dấu chấm hết của sự nghiệp, mà là một chương mới. Nếu được chuẩn bị từ sớm, quá trình này không chỉ bảo đảm sự tiếp nối ổn định, mà còn giúp gìn giữ và phát triển giá trị mà thế hệ sáng lập đã gây dựng. Pháp luật chính là chiếc cầu nối để hiện thực hóa điều đó một cách an toàn và minh bạch.”"
+  ],
+  "reviews": [
+   "PGS.TS. Phạm Duy Nghĩa (Giảng viên cao cấp, Trọng tài viên Trọng tài Quốc tế Việt Nam): “Đây là cuốn sách hiếm hoi dung hòa được giữa tính pháp lý và tính thực tiễn, rất cần thiết cho doanh nhân Việt Nam trong thời kỳ hội nhập…",
+   "Đọc là đối thoại với người viết. Doanh nhân bận rộn. Nếu có được chút rảnh rang, hãy dành một vài phút, để đọc, để lắng nghe tâm sự của những người đã hành nghề luật, mỗi ngày. Lấp lánh sau từng trang viết, biết đâu bạn sẽ tìm thấy le lói những giải pháp quý báu cho vấn đề mà bạn đang gặp phải, từng ngày.”",
+   "Ông Nguyễn Cảnh Bình (Chủ tịch Alpha Books):  Cuốn sách không chỉ cung cấp kiến thức pháp lý nền tảng, mà còn hướng đến việc xây dựng một góc nhìn chiến lược về pháp lý – nơi mà mỗi doanh nhân có thể chủ động nhìn xa, phòng ngừa rủi ro và vững vàng hơn trên hành trình phát triển. Tôi đánh giá rất cao cách tiếp cận của nhóm tác giả: không khô cứng như một bộ sưu tập điều luật, cũng không chỉ là những lời khuyên chung chung. Mỗi chương là một tình huống sống động, gần gũi – từ câu chuyện hợp đồng, gọi vốn, phân chia cổ phần, chuyển giao quyền lực, cho đến bảo vệ tài sản doanh nghiệp. Đó là những lát cắt rất thật, rất đời, mà tôi – với vai trò một doanh nhân – đã từng nếm trải và thấm thía hậu quả khi thiếu đi sự chuẩn bị pháp lý từ ban đầu.",
+   "Pháp lý cho doanh nhân là một cuốn sách thực tế, dễ hiểu, và có tính ứng dụng cao. Điểm mạnh của sách nằm ở việc biến những khái niệm pháp lý tưởng chừng khô khan thành công cụ hữu ích cho doanh nhân. So với các tài liệu pháp luật hàn lâm, cuốn sách gần gũi, thực tế hơn nhiều và có khả năng trở thành “kim chỉ nam” cho những người điều hành doanh nghiệp. Đây là tác phẩm phù hợp cho doanh nhân Việt Nam trong thời kỳ hội nhập, khi pháp lý không chỉ để tuân thủ, mà còn để tạo lợi thế cạnh tranh."
+  ],
+  "topic": "F"
+ },
+ {
+  "slug": "hoa-hau-ngach-bien-thuong-hieu-thanh-tien",
+  "title": "Hoa hậu ngách: Biến thương hiệu thành tiền",
+  "sub": "",
+  "author": "Michelle G.",
+  "translator": "",
+  "price": 299000,
+  "pages": "332",
+  "size": "14*20.5 cm",
+  "form": "Bìa mềm, tay gấp",
+  "nxb": "Công Thương",
+  "isbn": "978-632-612-765-2",
+  "month": 11,
+  "year": 2025,
+  "cover": "/img/htxb/hoa-hau-ngach-bien-thuong-hieu-thanh-tien.webp",
+  "sample": "https://drive.google.com/file/d/1H-EcdpNUrym534NM2aD-1yF1yUaaXtiE/view",
+  "desc": [
+   "Biến thương hiệu thành doanh thu thật.        Sách có đủ khung chiến lược, cách chọn thị trường ngách, tìm insight, tạo Big Idea, xây nhận diện, truyền thông và lập ngân sách – giống như một “sổ tay vận hành thương hiệu” dành cho SME."
+  ],
+  "readers": [
+   "Chủ doanh nghiệp, chủ shop, startup muốn làm thương hiệu bài bản để tăng doanh thu.",
+   "Marketing/Brand/Truyền thông muốn có bộ khung rõ ràng để xây chiến lược.",
+   "Agency – Designer – Freelancer muốn nâng tầm dịch vụ.",
+   "Người kinh doanh online cần xây thương hiệu để bán dễ hơn – lời hơn."
+  ],
+  "bio": [
+   "MICHELLE G.",
+   "Ứng viên Tiến sĩ Marketing Thương hiệu Đại học Golden Gate, Hoa Kỳ",
+   "Hoa hậu Nhân ái - Hoa hậu Thương hiệu 2024",
+   "Cô có 7 năm kinh nghiệm thực chiến thương hiệu và đồng hành cùng các startup. Cô cũng là một trong 5 đại diện Việt Nam tại Hội thảo Doanh nghiệp Silicon Valley."
+  ],
+  "highlights": [
+   "Dễ hiểu – dễ áp dụng – làm được ngay.",
+   "Có quy trình rõ ràng, checklist và “Sổ kế hoạch thương hiệu”.",
+   "Có tặng kèm 3 tháng công cụ AI đo lường thương hiệu.",
+   "Có tặng khóa học 3 tháng “Kế hoạch thương hiệu”.",
+   "Giúp cá nhân/doanh nghiệp tự làm thương hiệu mà không lệ thuộc agency.",
+   "Lợi ích cụ thể độc giả nhận được:",
+   "Biết chọn đúng thị trường ngách để không cạnh tranh mệt mỏi.",
+   "Biết tạo thông điệp – Big Idea đúng insight khách hàng."
+  ],
+  "quotes": [
+   "“Thương hiệu, tựu trung lại, là câu chuyện của niềm tin – được xây bằng trí tuệ, được nuôi dưỡng bằng cảm xúc và được gìn giữ bằng nhân cách.”",
+   "“Theo Philip Kotler trong cuốn Marketing Management (2020), việc xác định đúng thị trường mục tiêu là bước nền tảng trong chiến lược marketing. Ông khẳng định: “Một thương hiệu không thể và không nên làm hài lòng tất cả mọi người. Thành công đến từ việc chọn đúng khách hàng để phục vụ.” Trong bối cảnh kinh tế số, điều này càng đúng hơn bao giờ hết – bởi khi mọi thị trường đều bão hòa, thị trường ngách chính là “lối đi tắt” cho những thương hiệu thông minh.”",
+   "“Một thương hiệu mới, một startup trẻ, khi bước vào thị trường, thường muốn chinh phục cả thế giới. Nhưng thị trường không dành cho những ai muốn “ôm cả bầu trời”, mà dành cho những người biết chọn bầu trời riêng để tỏa sáng. Đó chính là bí quyết của mọi thương hiệu khởi nghiệp thành công – họ không đánh nhau với gã khổng lồ, họ tạo ra một góc nhỏ, nơi chỉ có họ hiểu khách hàng, phục vụ khách hàng, và được khách hàng yêu.”",
+   "“Có những tín hiệu rất rõ ràng báo trước rằng đã đến lúc bạn cần tái định vị. Khi thị phần của bạn sụt giảm dù vẫn đầu tư quảng cáo mạnh. Khi khách hàng trung thành bắt đầu im lặng. Khi nhân viên không còn tự hào khi nói “tôi làm ở đây”. Khi mọi chiến dịch marketing đều chạy mà không tạo ra cảm xúc. Đó là lúc bạn phải tự hỏi: “Liệu chúng ta còn đang nói đúng ngôn ngữ của thị trường không?”"
+  ],
+  "reviews": [
+   "Tiến sĩ Patrick Wong",
+   "Tổng Giám đốc Quỹ Đầu tư WSH Capital, Hồng Kông",
+   "“Biến thương hiệu thành tiền chuyển đổi thương hiệu thành một động cơ sống của niềm tin, kinh nghiệm và lợi nhuận. Được ví như một “cuộc trình diễn sắc đẹp” đầy sống động, vương miện – biểu trưng cho sự công nhận trên trường sắc đẹp. Michelle Thuy Nguyen duy trì chiến lược nhân văn trong khi vẫn giúp những ý tưởng phức tạp trở nên dễ hiểu.",
+   "Một điểm mạnh nổi bật là sự kết hợp giữa bối cảnh toàn cầu và Việt Nam. Những thương hiệu quen thuộc như Vinamilk, Phúc Long, KiotViet, Trung Nguyên, Vinhomes cùng với tiền lệ pháp lý như Vinataba và Phở Hùng được đặt cạnh Apple, Nike, Coca-Cola và Dove. Việc đồng thời chú trọng “bảo vệ cứng” (đăng ký sở hữu trí tuệ, trật tự, thực thi) và “bảo vệ mềm” (đạo đức, minh bạch, quan sát khủng hoảng) là điều hiếm thấy và thiết yếu. Pháp lý bảo vệ tên thương hiệu. Hành vi bảo vệ con tim. Qua 12 chương ngắn gọn, tác giả dẫn người đọc từ các nguyên tắc ban đầu đến lựa chọn ngách, đăng ký sở hữu trí tuệ, khai thác insight, triển khai, đo lường và cạnh tranh với AI.”"
+  ],
+  "topic": "M"
+ },
+ {
+  "slug": "ai-trong-linh-vuc-kinh-te-va-tai-chinh",
+  "title": "AI trong lĩnh vực kinh tế và tài chính",
+  "sub": "",
+  "author": "Nhiều tác giả",
+  "translator": "",
+  "price": null,
+  "pages": "",
+  "size": "",
+  "form": "",
+  "nxb": "",
+  "isbn": "",
+  "month": null,
+  "year": 2025,
+  "cover": "/img/htxb/ai-trong-linh-vuc-kinh-te-va-tai-chinh.webp",
+  "sample": "https://drive.google.com/file/d/1of4CaeQg26GdX2g8ZUpCP9R4diRRkIaG/view",
+  "desc": [
+   "“AI trong lĩnh vực Kinh tế và Tài chính” cung cấp một cái nhìn toàn diện, sâu sắc và ứng dụng cao về AI trong lĩnh vực kinh tế và tài chính.",
+   "Cuốn sách bắt đầu bằng việc giới thiệu tổng quan về sự phát triển của AI, từ những ý tưởng sơ khai đến những bước tiến vượt bậc gần đây, làm rõ tiềm năng to lớn cũng như những rủi ro và thách thức mà AI mang lại. Sau đó đi sâu vào các khía cạnh kỹ thuật và ứng dụng cụ thể của AI trong kinh tế và tài chính. Trong lĩnh vực kinh tế, sách trình bày cách AI được sử dụng để dự báo GDP, lạm phát và thất nghiệp, phân tích hành vi người tiêu dùng và doanh nghiệp, quản lý chuỗi cung ứng sản xuất và phát triển kinh tế xanh. Trong lĩnh vực tài chính, sách đề cập đến hàng loạt các nội dung quan trọng như tài chính doanh nghiệp, kế toán kiểm toán, tài chính ngân hàng, thị trường chứng khoán, bảo hiểm, tài chính công, tài chính quốc tế, tài chính cá nhân và thị trường tài sản số.",
+   "Đặc biệt, cuốn sách dành một phần đáng kể để hướng dẫn thực hành AI, bao gồm cách sử dụng các nền tảng, ứng dụng AI và kỹ thuật viết Prompt trong kinh tế - tài chính. Kỹ thuật viết Prompt được nhấn mạnh là một quá trình tối ưu hóa đầu vào để AI tạo ra kết quả chính xác và có giá trị.",
+   "Cuốn sách cũng kết hợp lý thuyết tiên tiến và thực tiễn với các nghiên cứu tình huống từ các tổ chức tài chính hàng đầu thế giới. Từ đó làm rõ vai trò của AI trong việc định hình lại cách ra quyết định, quản lý rủi ro và tạo ra giá trị trong kinh tế và tài chính."
+  ],
+  "readers": [
+   "Các nhà kinh tế: Cung cấp kiến thức chuyên sâu về ứng dụng AI trong phân tích và dự báo kinh tế vĩ mô (GDP, lạm phát, thất nghiệp), phân tích hành vi người tiêu dùng và doanh nghiệp, quản lý chuỗi cung ứng và phát triển kinh tế xanh. Những nội dung này sẽ giúp các nhà kinh tế hiểu rõ hơn về cách AI có thể hỗ trợ công việc nghiên cứu và hoạch định chính sách kinh tế.",
+   "Chuyên gia tài chính: Nội dung sách đi sâu vào các ứng dụng của AI trong tài chính, bao gồm tài chính công và tài chính quốc tế, tài chính doanh nghiệp, kế toán và kiểm toán, tài chính ngân hàng, thị trường chứng khoán và bảo hiểm, tài chính cá nhân và thị trường tài sản số. Các chuyên gia tài chính có thể áp dụng kiến thức từ cuốn sách để nâng cao hiệu quả công việc, quản lý rủi ro và đưa ra các quyết định đầu tư thông minh hơn.",
+   "Nhà đầu tư: Cung cấp các công cụ và kỹ thuật để phân tích dữ liệu tài chính, dự báo xu hướng thị trường và tối ưu hóa danh mục đầu tư. Nhà đầu tư có thể sử dụng những kiến thức này để đưa ra các quyết định đầu tư sáng suốt và giảm thiểu rủi ro.",
+   "Nhà hoạch định chính sách: Sách đề cập đến việc ứng dụng AI trong dự báo kinh tế vĩ mô và phân tích các vấn đề kinh tế xã hội. Điều này giúp các nhà hoạch định chính sách có thêm thông tin và công cụ để đưa ra các quyết định chính sách hiệu quả hơn.",
+   "Những người muốn tìm hiểu và ứng dụng AI trong kinh tế - tài chính: Ngoài các đối tượng chuyên gia, cuốn sách còn phù hợp với những người mới bắt đầu tìm hiểu về AI và ứng dụng của nó trong lĩnh vực kinh tế và tài chính. Sách cung cấp các kiến thức cơ bản về AI  và hướng dẫn thực hành, giúp người đọc có thể tự ứng dụng AI vào các vấn đề thực tế."
+  ],
+  "bio": [
+   "Số trang: 460",
+   "Bìa: mềm tay gấp",
+   "Khổ sách: 15x23cm",
+   "Giá bìa: 495.000đ",
+   "Ebook: 295.000đ",
+   "Ngày phát hành dự kiến: 6/2025",
+   "ISBN: 978-632-612-158-2",
+   "NXB: Công Thương"
+  ],
+  "highlights": [
+   "Chủ đề cấp thiết và toàn diện: Ứng dụng AI trong lĩnh vực kinh tế và tài chính là một chủ đề mang tính thời sự và cấp thiết. Cuốn sách không chỉ giới thiệu tổng quan về AI mà đi sâu vào các ứng dụng cụ thể trong từng khía cạnh của kinh tế và tài chính.",
+   "Cấu trúc chặt chẽ và logic: Nội dung sách được tổ chức một cách logic, từ tổng quan về AI, các khái niệm cơ bản, đến các ứng dụng cụ thể trong kinh tế và tài chính, và cuối cùng là phần hướng dẫn thực hành. Cấu trúc này giúp người đọc dễ dàng tiếp cận và nắm bắt thông tin.",
+   "Kết hợp lý thuyết và thực tiễn: Sách không chỉ trình bày lý thuyết mà còn tập trung vào tính ứng dụng cao, với nhiều ví dụ minh họa và nghiên cứu tình huống từ các tổ chức tài chính hàng đầu thế giới. Đặc biệt, sách có phần hướng dẫn thực hành chi tiết, giúp người đọc có thể tự ứng dụng AI vào các vấn đề thực tế.",
+   "Văn phong rõ ràng, dễ hiểu: Mặc dù đề cập đến một chủ đề phức tạp nhưng văn phong của cuốn sách khá rõ ràng, dễ hiểu, phù hợp với nhiều đối tượng độc giả khác nhau, từ chuyên gia đến người mới bắt đầu tìm hiểu về AI.",
+   "Tác giả uy tín: Nhóm tác giả biên soạn đều là các chuyên gia, tiến sĩ có uy tín trong lĩnh vực kinh tế và tài chính, đảm bảo tính chính xác và độ tin cậy của nội dung như TS Võ Trí Thành, TS Lê Hồng Nhung, TS Nguyễn Xuân Dũng…"
+  ],
+  "quotes": [
+   "Mục lục:",
+   "PHẦN 1. GIỚI THIỆU TỔNG QUAN",
+   "Chương 1: AI và cuộc cách mạng công nghệ trong kinh tế – tài chính",
+   "Chương 2: Các khái niệm cơ bản về AI và kinh tế – tài chính"
+  ],
+  "reviews": [],
+  "topic": "F"
+ },
+ {
+  "slug": "duong-can-chien-luoc",
+  "title": "Đường cắn chiến lược",
+  "sub": "Căn chỉnh phòng khám bằng OKR",
+  "author": "Ngụy Quang Đức",
+  "translator": "",
+  "price": 279000,
+  "pages": "92",
+  "size": "14.5x20.5",
+  "form": "Bìa mềm tay gấp",
+  "nxb": "Thế Giới",
+  "isbn": "978-632-02-0160-0",
+  "month": null,
+  "year": 2025,
+  "cover": "",
+  "sample": "https://drive.google.com/file/d/1TljSliIcJpXcZMlMDa2vYuVG0gj_pC9h/view",
+  "desc": [
+   "Cuốn sách là cẩm nang quản trị thực chiến giúp các chủ nha khoa chuyển đổi từ tư duy “người làm nghề” sang nhà lãnh đạo tổ chức chuyên nghiệp, giải quyết triệt để tình trạng nhân sự rời rạc và doanh thu bất ổn thông qua hệ thống. Thay vì chỉ trông chờ vào ý thức tự giác, tác giả khẳng định tầm quan trọng của việc xây dựng hệ thống quy trình, hướng dẫn chi tiết 7 bước thiết lập mục tiêu truyền cảm hứng gắn liền với các kết quả then chốt đo lường được, đồng thời nhấn mạnh các “chốt chặn” an toàn y tế và đạo đức là ưu tiên không thể thương lượng. Bằng cách áp dụng quy trình check-in hằng tuần, minh bạch hóa thông tin và trao quyền hợp lý, cuốn sách cung cấp lộ trình cụ thể để biến phòng khám thành một bộ máy tự vận hành hiệu quả, nơi nhân viên chủ động, bệnh nhân hài lòng và chủ phòng khám được giải phóng khỏi áp lực quản lý vi mô."
+  ],
+  "readers": [
+   "  Chủ phòng khám nha khoa: Cuốn sách hướng tới những chủ phòng khám đang cảm thấy mệt mỏi, áp lực hoặc tuyệt vọng",
+   "  Các nha sĩ đang muốn trở thành nhà lãnh đạo: Cuốn sách xác định rõ không viết để dạy cách làm bác sĩ giỏi hơn (vì họ đã là bác sĩ rồi). Mục tiêu của cuốn sách là giúp các bác sĩ chuyển đổi tư duy để trở thành người lãnh đạo thực thụ của tổ chức, thay vì chỉ tập trung vào tay nghề chuyên môn đơn thuần.",
+   "  Quản lý phòng khám (Quản lý cấp trung): Sách cũng hướng đến những người làm quản lý trực tiếp (có thể là bác sĩ giỏi, tư vấn viên hoặc lễ tân được thăng chức) nhưng chưa có nhiều kinh nghiệm quản lý con người.",
+   "  Những người muốn xây dựng phòng khám thành một tổ chức bền vững"
+  ],
+  "bio": [
+   "Founder - CEO của Công ty giải trí và truyền thông RG Entertainment (2015-2019)",
+   "Founder của Nguy Company (2019-hiện tại)",
+   "Co-founder - CEO/CMO hệ thống nha khoa DC Dental (2020-hiện tại)",
+   "Founder - CEO DMA Group (2022-hiện tại)",
+   "Founder - CEO quỹ đầu tư phát triển nha khoa DC Holding (từ 2025-hiện tại)"
+  ],
+  "highlights": [],
+  "quotes": [
+   "“HÁO HỨC” VÀ “CHÁN NẢN”– Tại sao một số phòng khám luôn tràn đầy năng lượng, còn một số thì ì ạch?",
+   "Hãy thành thật: bạn đã từng bước vào phòng khám của mình và cảm thấy chán nản chưa? Nhân viên làm việc rời rạc, quy trình chưa trơn tru, bệnh nhân phàn nàn… Bạn tự hỏi, tại sao mọi thứ cứ lặp lại như thế?",
+   "Điều thú vị là, tình trạng “chán nản” không phải là lỗi của nhân viên hay bác sĩ, mà là cách mà tổ chức vận hành. Ngay cả tôi, khi làm việc trong nhiều tổ chức khác nhau, cũng từng cảm thấy chán nản. Nhưng đồng thời, ở mỗi vị trí, tôi luôn tìm ra một thứ khiến tôi háo hức, một phần nhiệm vụ hay mục tiêu mà tôi thấy có ý nghĩa và kích thích năng lượng của bản thân.",
+   "Vấn đề là, nhiều phòng khám hoặc tổ chức không tạo ra điều gì để người ta háo hức. Nhân viên đuổi theo công việc hằng ngày, chăm chăm giải quyết vấn đề trước mắt mà quên mất mục tiêu lớn. Và khi không có mục tiêu đủ sức thôi thúc, háo hức sẽ biến mất, chỉ còn chán nản và mệt mỏi."
+  ],
+  "reviews": [],
+  "topic": "K"
+ },
+ {
+  "slug": "marketique-marketing-co-ich",
+  "title": "Marketique: Marketing có ích",
+  "sub": "50 bài học ước gì mình biết khi bắt đầu sự nghiệp marketing tại Việt Nam",
+  "author": "Trung Anh Ôn (Táo)",
+  "translator": "",
+  "price": null,
+  "pages": "",
+  "size": "",
+  "form": "",
+  "nxb": "",
+  "isbn": "",
+  "month": null,
+  "year": 2025,
+  "cover": "",
+  "sample": "https://drive.google.com/file/d/15F7bMExzmSwxaQnNENf3cI9WfL7JHmqA/view",
+  "desc": [
+   "Cuốn sách \"Marketique: Marketing Có Ích\" chia sẻ 50 bài học quan trọng về marketing, tập trung vào trải nghiệm thực tiễn tại thị trường Việt Nam. Sách được viết dưới dạng nhật ký trưởng thành của một người làm marketing, giúp người đọc nhận diện rõ ràng các khái niệm như branding, quảng cáo, phân khúc khách hàng, định giá, và tổ chức sự kiện. Nó cũng nhấn mạnh tầm quan trọng của việc xây dựng chiến lược marketing, quản lý kênh phân phối, và các kỹ năng liên quan đến quan hệ công chúng (PR). Mỗi bài học đều được viết dựa trên kinh nghiệm thực tiễn, cung cấp các công cụ và cách tiếp cận phù hợp cho những người mới bắt đầu sự nghiệp hoặc muốn nâng cao kỹ năng trong ngành này."
+  ],
+  "readers": [
+   "  Những người mới bắt đầu sự nghiệp marketing, đặc biệt tại Việt Nam.",
+   "  Nhân viên marketing trẻ hoặc những người có ít kinh nghiệm.",
+   "  Những người muốn chuyển đổi sang ngành marketing.",
+   "  Chủ doanh nghiệp nhỏ, đặc biệt những người tự làm marketing cho công ty của mình.",
+   "  Các nhà quản lý thương hiệu, nhân viên quảng cáo và các agency quảng cáo."
+  ],
+  "bio": [
+   "Sinh ngày 05/12 tại Hà Nội",
+   "Sagit Sun, Leo Moon, Scor Rising",
+   "Thủ khoa đầu ra chuyên ngành Quản trị Kinh doanh (Marketing & Quản lý) tại Đại học Paris School Of Business (Paris, Pháp).",
+   "Khởi nghiệp tại Việt Nam và từng đóng vai trò tư vấn - huấn luyện - diễn giả tại các hội nghị chuyên ngành quốc tế tại khu vực Châu Á - Thái Bình Dương và châu Âu.",
+   "Cống hiến hơn 8 năm làm việc cho sự phát triển của các mô hình kinh doanh trong ngành Y tế (Nhãn khoa) tại Việt Nam.",
+   "May mắn và tự hào được sinh ra trong cái nôi Giáo dục, yêu thích cái đẹp của ngành Thời trang, đam mê ngành Giải trí, hết mình đóng góp cho sự phát triển của ngành Y tế và đang dần dần cố gắng gây dựng những thương hiệu đậm tính Pháp của riêng mình (La Vallée Shopping, Flopera de Hanoi…).",
+   "THÔNG TIN CƠ BẢN",
+   "Số trang: 228"
+  ],
+  "highlights": [
+   "1. Chia sẻ kinh nghiệm thực tiễn từ tác giả",
+   "Một trong những yếu tố đặc biệt và hấp dẫn nhất của cuốn sách chính là sự kết hợp giữa lý thuyết marketing và kinh nghiệm thực chiến của tác giả. Đây không phải là cuốn sách chỉ nói về khái niệm mà bạn có thể tìm thấy ở bất kỳ giáo trình marketing nào. Mỗi bài học trong sách đều được tác giả Trung Anh Ôn đúc kết từ những trải nghiệm thực tế tại Việt Nam, đặc biệt là các tình huống mà người làm marketing tại thị trường này thường gặp phải. Điều này giúp cuốn sách trở nên gần gũi hơn với độc giả, và cung cấp những bài học \"thực chiến\" giá trị mà ít sách khác có được.",
+   "2. Tập trung vào thị trường Việt Nam",
+   "Thị trường Việt Nam có những đặc thù riêng, từ hành vi người tiêu dùng, cách thức xây dựng thương hiệu, đến thói quen sử dụng truyền thông. Nhiều cuốn sách marketing quốc tế có thể không áp dụng sát sao vào bối cảnh này, nhưng Marketique lại hoàn toàn lấy bối cảnh Việt Nam làm trọng tâm. Cuốn sách giúp người đọc hiểu rõ cách thức áp dụng các công cụ marketing hiện đại vào điều kiện thực tế của Việt Nam, một thị trường đầy tiềm năng nhưng cũng nhiều thách thức. Đây là một điểm nổi bật khiến cuốn sách rất đáng mua cho những ai làm việc trong ngành marketing tại Việt Nam.",
+   "3. Lời khuyên dễ hiểu và dễ áp dụng",
+   "Tác giả không chỉ chia sẻ các khái niệm và kiến thức phức tạp mà còn cung cấp những cách tiếp cận và giải pháp rất cụ thể và thực tế. Các bài học như cách quản lý kênh phân phối, cách xây dựng chiến lược định giá, hay việc tổ chức sự kiện đều được trình bày bằng những câu chuyện và ví dụ dễ hiểu. Đây là một cuốn sách \"hướng dẫn hành động\", giúp người đọc từ mức cơ bản có thể áp dụng ngay vào công việc hàng ngày mà không phải mất nhiều thời gian tìm hiểu thêm.",
+   "4. Tính đa dạng về chủ đề",
+   "Cuốn sách không chỉ giới hạn trong một lĩnh vực marketing cụ thể mà bao quát nhiều khía cạnh khác nhau, từ branding (xây dựng thương hiệu), PR (quan hệ công chúng), advertising (quảng cáo), đến segmentation (phân khúc thị trường), định giá, tổ chức sự kiện và hơn thế nữa. Điều này giúp Marketique trở thành một \"cẩm nang toàn diện\" cho bất kỳ ai muốn phát triển toàn diện các kỹ năng marketing của mình."
+  ],
+  "quotes": [
+   "\"Đừng nhầm lẫn giữa Price (Giá cả) và Pricing (Chính sách giá). Giá cả là cố định, nhưng chính sách giá có thể thay đổi để phù hợp với đối tượng và thời điểm.\"",
+   "\"Trong marketing, hãy luôn nghĩ tới 'Get WHO to do WHAT by HOW' - cách đơn giản nhất để định hình một chiến lược truyền thông hiệu quả.\"",
+   "\"Mỗi một nền tảng sẽ có những đặc thù và hiệu quả khác nhau. Việc chọn đúng kênh Media & Communications là chìa khóa dẫn đến thành công.\"",
+   "\"Nếu như tháng nào bạn cũng khuyến mại, tức là chẳng lúc nào bạn có khuyến mại.\""
+  ],
+  "reviews": [
+   "Đây là 1 cuốn sách hay, chứa đựng nhiều thông tin bao quát về marketing và cách để giúp người mới hoặc đã làm marketing biết cách làm việc hiệu quả hơn. Tư duy của tác giả rất sáng rõ, thông minh, cộng thêm phong cách hài hước nên cuốn sách này thực sự đáng đọc cho không chỉ dân marketing mà còn cho những người “ngoại đạo” muốn hiểu về marketing. Cuốn sách mang tính ứng dụng cao, phù hợp với thị trường Việt Nam, đồng thời cung cấp cái nhìn bao quát về marketing từ khâu xây dựng thương hiệu, phân khúc khách hàng đến quản lý các kênh truyền thông."
+  ],
+  "topic": "M"
+ },
+ {
+  "slug": "dot-pha-ngan-hang-bang-tu-duy-thiet-ke",
+  "title": "Đột phá ngân hàng bằng tư duy thiết kế",
+  "sub": "Banking by Design",
+  "author": "Sandeep Deobhakta",
+  "translator": "",
+  "price": null,
+  "pages": "",
+  "size": "",
+  "form": "",
+  "nxb": "",
+  "isbn": "",
+  "month": null,
+  "year": 2025,
+  "cover": "/img/htxb/dot-pha-ngan-hang-bang-tu-duy-thiet-ke.webp",
+  "sample": "https://drive.google.com/file/d/1j69sZ9to6w8igQ09uuQiFWMOrk9piIrR/view",
+  "desc": [
+   "“Đột phá ngân hàng bằng tư duy thiết kế” khám phá các khái niệm và nguyên tắc thiết kế quan trọng trong ngành ngân hàng. Cuốn sách nhấn mạnh tầm quan trọng của việc hiểu rõ nhu cầu và mong muốn của khách hàng, từ đó tạo ra các sản phẩm và dịch vụ tài chính đáp ứng được những nhu cầu đó.",
+   "Thiết kế lấy khách hàng làm trung tâm, tập trung vào việc hiểu rõ nhu cầu và mong muốn của khách hàng. Bằng cách đó, các ngân hàng có thể tạo ra các sản phẩm và dịch vụ tài chính đáp ứng được những nhu cầu đó một cách tốt nhất.",
+   "Thiết kế trải nghiệm khách hàng, từ quá trình mở tài khoản đến các tương tác hằng ngày với ngân hàng. Cuốn sách nhấn mạnh rằng trải nghiệm khách hàng tốt có thể tạo ra sự khác biệt lớn cho một ngân hàng.",
+   "Đổi mới thông qua thiết kế để thúc đẩy sự đổi mới trong ngành ngân hàng thông qua việc khuyến khích các ngân hàng thử nghiệm các ý tưởng mới và áp dụng các phương pháp thiết kế sáng tạo để tạo ra các sản phẩm/dịch vụ độc đáo.",
+   "Xây dựng giá trị khách hàng trọn đời bằng cách cung cấp trải nghiệm khách hàng tuyệt vời và đáp ứng nhu cầu của khách hàng một cách tốt nhất, các ngân hàng có thể tạo ra sự trung thành và tăng trưởng bền vững."
+  ],
+  "readers": [
+   "Quản lý ngân hàng: Cuốn sách cung cấp những hiểu biết về tầm quan trọng của thiết kế trong việc tạo ra trải nghiệm khách hàng tuyệt vời và thúc đẩy sự đổi mới. Từ đó giúp các nhà quản lý áp dụng các nguyên tắc thiết kế vào hoạt động kinh doanh để đạt được lợi thế cạnh tranh.",
+   "Các nhà thiết kế: Cuốn sách cung cấp những kiến thức và công cụ cần thiết để tạo ra các sản phẩm/dịch vụ tài chính sáng tạo và đáp ứng được nhu cầu của khách hàng.",
+   "Chuyên gia tài chính: Cuốn sách cũng hữu ích cho các chuyên gia trong ngành tài chính muốn tìm hiểu thêm về vai trò của thiết kế trong việc định hình tương lai của ngành, giúp họ hiểu rõ hơn về các xu hướng mới nhất trong lĩnh vực thiết kế ngân hàng và cách chúng có thể được sử dụng để cải thiện hoạt động kinh doanh.",
+   "Bất kỳ ai quan tâm đến ngân hàng và thiết kế: Bất kỳ ai quan tâm đến ngân hàng và thiết kế đều có thể tìm thấy những thông tin hữu ích trong cuốn sách bởi nó được viết dễ hiểu và hấp dẫn, giúp người đọc dễ dàng tiếp cận và nắm bắt các khái niệm phức tạp."
+  ],
+  "bio": [
+   "Là Chủ tịch kiêm Tổng giám đốc của Ngân hàng Manulife China. Ông có hơn 25 năm kinh nghiệm trong lĩnh vực ngân hàng tại chín quốc gia. Ông từng là Giám đốc Khối Khách hàng cá nhân tại VPBank.",
+   "THÔNG TIN CƠ BẢN",
+   "Số trang: 268",
+   "Bìa: mềm tay gấp",
+   "Khổ sách: 14x20,5cm",
+   "Giá bìa: 179.000đ",
+   "Ngày phát hành dự kiến: 3/2025",
+   "ISBN: 978-604-481-992-1"
+  ],
+  "highlights": [
+   "Tập trung vào khách hàng, lấy khách hàng làm trung tâm của mọi hoạt động thiết kế trong ngân hàng. Cuốn sách nhấn mạnh tầm quan trọng của việc hiểu rõ nhu cầu, mong muốn và hành vi của khách hàng để từ đó tạo ra các sản phẩm, dịch vụ và trải nghiệm tốt nhất để đáp ứng được những nhu cầu đó.",
+   "Cuốn sách không chỉ đề cập đến thiết kế giao diện người dùng hay trải nghiệm khách hàng, mà còn bao gồm cả thiết kế sản phẩm, dịch vụ, quy trình, hệ thống và thậm chí cả văn hóa doanh nghiệp. Điều đó cho thấy rằng thiết kế là một yếu tố then chốt trong mọi khía cạnh của hoạt động ngân hàng.",
+   "Cuốn sách không chỉ mang tính lý thuyết, mà còn chứa đựng nhiều ví dụ thực tế và các trường hợp nghiên cứu điển hình về cách các ngân hàng đã áp dụng thiết kế để đạt được thành công. Điều này giúp người đọc dễ dàng hình dung và áp dụng các nguyên tắc thiết kế vào công việc của mình.",
+   "Cuốn sách khuyến khích các ngân hàng không ngừng đổi mới và sáng tạo trong thiết kế để tạo ra các sản phẩm, dịch vụ và trải nghiệm độc đáo, khác biệt so với đối thủ cạnh tranh. Đồng thời cuốn sách cũng giới thiệu các phương pháp và công cụ thiết kế sáng tạo mà các ngân hàng có thể sử dụng.",
+   "Cuốn sách cho thấy rằng thiết kế tốt có thể giúp các ngân hàng xây dựng mối quan hệ lâu dài và có giá trị với khách hàng. Bằng cách cung cấp trải nghiệm khách hàng tuyệt vời và đáp ứng nhu cầu của khách hàng một cách tốt nhất, các ngân hàng có thể tạo ra sự trung thành và tăng trưởng bền vững.",
+   "Cuốn sách bổ sung lời cảm ơn và nội dung phân tích dành riêng cho thị trường Việt Nam."
+  ],
+  "quotes": [
+   "Dành cho bất kỳ ai đang tham gia hoặc quan tâm đến tương lai của ngành ngân hàng, đặc biệt là trong các thị trường năng động như Việt Nam, những góc nhìn của Sandeep là một nguồn tài nguyên vô giá. Cuốn sách không chỉ làm sáng tỏ những thách thức chúng ta đang đối mặt mà còn cung cấp một tầm nhìn rõ ràng về cách biến những thách thức ấy thành cơ hội. (Nguyễn Đức Vinh – Tổng Giám đốc VPBank)",
+   "Trong một kỷ nguyên mà công nghệ phát triển đến chóng mặt kỳ vọng từ phía khách hàng không ngừng tăng lên, thì ngành dịch vụ tài chính rõ ràng là đang phải trải qua một giai đoạn chuyển biến sâu sắc. Để tồn tại và phát triển trong môi trường phức tạp và sôi động này, các ngân hàng cần phải thay đổi và cải tiến những sản phẩm, dịch vụ, quy trình cũng như văn hóa doanh nghiệp. (Dẫn nhập)",
+   "Tư duy thiết kế có thể giúp các ngân hàng và các doanh nghiệp dịch vụ tài chính cân đối được nguồn lực dành cho các chiến lược tập trung vào sản phẩm và hoạt động phân phối, cũng như kiến tạo các giá trị đi kèm, có ý nghĩa và thu hút đối với khách hàng. Mặt khác, tư duy thiết kế cũng có thể giúp các ngân hàng và các doanh nghiệp dịch vụ tài chính tối đa hóa lợi ích lâu dài của khách hàng thông qua việc thúc đẩy sự trung thành, niềm tin và sự hài lòng. Tôi hy vọng cuốn sách này sẽ khiến bạn cởi mở hơn về việc vận dụng tư duy thiết kế vào quản trị ngân hàng và các doanh nghiệp dịch vụ tài chính, và xa hơn nữa là đón nhận nó như một công cụ hữu hiệu cho quá trình dịch chuyển và đổi mới. (Mở đầu)",
+   "“Sau tất cả, vấn đề ban đầu được đặt ra là việc thu hút và giữ chân khách hàng ngày càng trở nên khó khăn hơn đối với các công ty dịch vụ tài chính lâu đời. Trong bối cảnh đầy biến động của ngành tài chính, nơi mà thách thức đối với hoạt động thu hút và giữ chân khách hàng luôn hiện hữu, những người chiến thắng sẽ là những người sẵn sàng chấp nhận một sự thay đổi mang tính đột phá. Và khi mà chuyển đổi số vẫn còn cho thấy nhiều hạn chế, thì thiết kế chính là cơ hội để tạo ra sự khác biệt đột phá.”"
+  ],
+  "reviews": [],
+  "topic": "K"
+ },
+ {
+  "slug": "hanh-trinh-gianh-lai-su-tu-do-tu-so-phan",
+  "title": "Hành trình giành lại sự tự do từ số phận",
+  "sub": "",
+  "author": "Jax Trần",
+  "translator": "",
+  "price": 200000,
+  "pages": "348",
+  "size": "15x23",
+  "form": "Bìa mềm tay gấp",
+  "nxb": "Thế giới",
+  "isbn": "978-632-02-0200-3",
+  "month": null,
+  "year": 2025,
+  "cover": "/img/htxb/hanh-trinh-gianh-lai-su-tu-do-tu-so-phan.webp",
+  "sample": "https://drive.google.com/file/d/1SS7bPubkuPWeKsmeMxaZeo05qXjk_zrq/view",
+  "desc": [
+   "Hành trình giành lại sự tự do từ số phận là một cuốn sách tự truyện và phát triển bản thân, xoay quanh hành trình du học 10 năm nơi đất khách của tác giả, phơi bày những \"mặt tối chưa từng kể\" và những thách thức khắc nghiệt của cuộc sống xa xứ, đồng thời là một lời kêu gọi mạnh mẽ về ý chí và sự tự chịu trách nhiệm để thay đổi số phận.",
+   "Nội dung cuốn sách được xây dựng theo ba phần: \"Nhật ký trưởng thành\" ghi lại những trải nghiệm và khó khăn tột cùng mà tác giả đã đối diện, từ áp lực sinh tồn, những cám dỗ, sai lầm, đến những lần đứng trước bờ vực thẳm nơi xứ người, nhưng cũng chính là nơi tác giả học được cách \"may mắn sống sót\" và vượt qua. \"Đời người có mấy lần 10 năm để thay đổi số phận?\" tập trung vào sự chiêm nghiệm, đánh giá lại những gì đã qua, và nhận thức được rằng số phận không phải là định mệnh mà là kết quả của những lựa chọn và hành động trong quá khứ. \"Hành động\" là phần cốt lõi, chuyển từ tự truyện sang cẩm nang hành động, kêu gọi độc giả phải đứng lên, tự chịu trách nhiệm hoàn toàn cho cuộc đời mình, và sử dụng những kinh nghiệm đắt giá của tác giả làm bài học để thay đổi cuộc sống hiện tại. Cuốn sách không chỉ là một câu chuyện cá nhân mà là một thông điệp về sự tự do nội tại và khả năng tự kiến tạo số phận thông qua ý chí và hành động quyết liệt."
+  ],
+  "readers": [
+   "Đối tượng độc giả chính của cuốn sách bao gồm:",
+   "Những người đang hoặc sắp trải qua cuộc sống du học, lao động nước ngoài, muốn tìm kiếm sự đồng cảm, kinh nghiệm thực tế và lời khuyên để vượt qua những khó khăn, cám dỗ, đặc biệt là những \"mặt tối\" mà ít ai dám kể.",
+   "Những người ở độ tuổi trưởng thành, đang cảm thấy lạc lối, bế tắc hoặc chưa hài lòng với số phận hiện tại, cần một nguồn cảm hứng và động lực mạnh mẽ để thay đổi cuộc đời.",
+   "Độc giả quan tâm đến các câu chuyện đời thực, khắc nghiệt nhưng đầy tính chiến đấu và truyền cảm hứng."
+  ],
+  "bio": [
+   "Hiện đang theo học chương trình thạc sĩ chuyên ngành Quản trị kinh doanh tại tiểu bang Oklahoma, Mỹ.",
+   "Với 18 năm trưởng thành tại thành phố Nha Trang, sáu năm trải nghiệm cuộc sống phồn hoa chốn Sài Thành cùng một thập kỷ du học tự túc, ở tuổi 33, tác phẩm đầu tay Hành trình giành lại sự tự do từ số phận được xem như cột mốc đánh dấu sự hoàn thiện trong tư duy của tác giả, đặc biệt là nhận thức về tầm quan trọng cốt lõi giữa giá trị vật chất và giá trị tinh thần.",
+   "Đối với Jax, cuộc sống vốn dĩ là một trải nghiệm và mỗi cá nhân là nhân vật chính trong cuộc phiêu lưu của riêng họ. Hiểu rõ giá trị vô giá của sự tự do và quyền bình đẳng cá nhân, Jax luôn mong muốn sử dụng kiến thức lẫn kinh nghiệm góp nhặt xuyên suốt hành trình phiêu lưu để lay động những cá nhân đang hoang mang lạc lối, thổi bùng ý chí đấu tranh mạnh mẽ giúp họ vượt qua mọi nghịch cảnh, khơi dậy niềm lạc quan về một tương lai tươi sáng nơi ước mơ và hoài bão chắc chắn sẽ trở thành hiện thực nếu họ chọn không bỏ cuộc."
+  ],
+  "highlights": [
+   "Khác với những câu chuyện du học màu hồng, tác phẩm phơi bày một cách chân thực và không né tránh những \"mặt tối chưa từng kể\" của cuộc sống xa xứ, sự cô đơn, cám dỗ, và những khó khăn sinh tồn khắc nghiệt.",
+   "Cuốn sách khẳng định rằng số phận không phải là định mệnh mà là kết quả của hành động, và sự tự do đích thực phải được \"giành lại\" bằng ý chí và sự tự chịu trách nhiệm tuyệt đối.",
+   "Sách có sự chuyển tiếp rõ ràng từ Nhật ký trưởng thành (tự truyện) sang Hành động (cẩm nang), cung cấp không chỉ câu chuyện mà còn là phương pháp để độc giả áp dụng vào cuộc sống của mình."
+  ],
+  "quotes": [],
+  "reviews": [
+   "THÔNG TIN KHÁC VỀ TÁC GIẢ/TÁC PHẨM [các thông tin, sự kiện thú vị, gây sốc/ tò mò/ lôi cuốn… độc giả - nếu có]"
+  ],
+  "topic": "P"
+ },
+ {
+  "slug": "xay-1-doi-sap-1-dem",
+  "title": "Xây 1 đời sập 1 đêm",
+  "sub": "",
+  "author": "Hạ Hồng Việt (Thợ Xây Tên Tuổi)",
+  "translator": "",
+  "price": 199000,
+  "pages": "320",
+  "size": "14*20.5 cm",
+  "form": "Bìa mềm, tay gấp",
+  "nxb": "Công Thương",
+  "isbn": "978-632-612-675-4",
+  "month": 10,
+  "year": 2025,
+  "cover": "/img/htxb/xay-1-doi-sap-1-dem.webp",
+  "sample": "https://drive.google.com/file/d/12DhgZ2Ob_z3iThjRHpGKwJXlWAZ0dtR4/view",
+  "desc": [
+   "“Xây 1 đời sập 1 đêm” là cuốn cẩm nang thực tiễn về dự phòng, xử lý và phục hồi khủng hoảng truyền thông cá nhân – một năng lực sống còn trong thời đại mạng xã hội, nơi mỗi lời nói hay hành động đều có thể bị lan truyền và bẻ cong chỉ trong vài giờ.",
+   "Cuốn sách mở đầu bằng những câu chuyện có thật – những trải nghiệm khiến tác giả nhận ra sức tàn phá của khủng hoảng truyền thông và lý do thôi thúc anh viết nên cuốn sách này. Từ đó, các chương tiếp theo đi sâu vào bản chất của khủng hoảng, giúp người đọc hiểu vì sao nó xảy ra, tác động ra sao, và vì sao không ai – dù nổi tiếng hay bình thường – có thể đứng ngoài vòng xoáy này.",
+   "Các chương giữa là phần “xương sống” của sách: hệ thống nguyên tắc và phương pháp dự phòng khủng hoảng dành cho cá nhân và doanh nghiệp. Tác giả chỉ ra cách nhận diện sớm rủi ro, xây dựng quy trình phản ứng nhanh, và quan trọng hơn – hình thành “hệ miễn dịch truyền thông” để không bị sập chỉ vì một biến cố nhỏ.",
+   "Tiếp đó, sách trình bày những kỹ năng ứng phó hiệu quả khi khủng hoảng thực sự xảy ra: cách kiểm soát thông tin, xử lý cảm xúc, truyền thông đúng hướng và biết khi nào nên im lặng hay lên tiếng. Tác giả cũng nhấn mạnh rằng nếu tình huống vượt ngoài tầm kiểm soát, đừng ngại tìm đến các chuyên gia truyền thông chuyên nghiệp.",
+   "Phần cuối bàn về quá trình phục hồi sau khủng hoảng – giai đoạn khó khăn nhưng mang tính quyết định. Tác giả khích lệ độc giả nhìn nhận lại giá trị bản thân, tái thiết hình ảnh với sự trung thực và bền vững hơn, coi mỗi lần vấp ngã là cơ hội để trưởng thành và cống hiến nhiều giá trị hơn.",
+   "Với giọng văn gần gũi, mạch lạc và nhiều ví dụ thực tế, “Xây 1 đời sập 1 đêm” không chỉ là sách về truyền thông, mà còn là bản hướng dẫn sống có trách nhiệm trong kỷ nguyên số – nơi danh tiếng là tài sản, và niềm tin là nền móng duy nhất giúp bạn đứng vững trước mọi biến động."
+  ],
+  "readers": [
+   "Người xây dựng thương hiệu cá nhân như chuyên gia, content creator, KOL/KOC, doanh nhân.",
+   "Chủ doanh nghiệp và người làm truyền thông muốn phòng tránh và xử lý khủng hoảng.",
+   "Người thường xuyên xuất hiện trước công chúng như nghệ sĩ, MC, streamer...",
+   "Người từng hoặc đang gặp khủng hoảng truyền thông cần cách nhìn nhận và ứng phó khéo léo.",
+   "Người muốn hiểu tâm lý công chúng và môi trường truyền thông hiện đại để tự bảo vệ uy tín lâu dài."
+  ],
+  "bio": [
+   "HẠ HỒNG VIỆT",
+   "Giám đốc Công ty Truyền thông và Chiến lược Sellator",
+   "Anh được mọi người biết đến như một “thợ xây tên tuổi” – người dành hơn 10 năm gắn bó với truyền thông và xây dựng thương hiệu cá nhân. Đồng hành tư vấn cho nhiều đối tác sở hữu kênh hàng triệu người theo dõi.",
+   "Năm 2015, anh từng thực hiện chiến dịch “Ngưng Ngược Đãi” và góp phần đưa thông điệp trở thành một trong top 10 cụm từ/câu nói được nhắc đến nhiều nhất năm.",
+   "Anh cũng khách mời chia sẻ chuyên môn truyền thông tại nhiều chương trình của VTV và các tờ báo uy tín."
+  ],
+  "highlights": [],
+  "quotes": [
+   "“Từ 2019, khi TikTok bắt đầu chính thức hoạt động và phát triển mạnh tại Việt Nam, nền tảng này đã tạo ra một văn hóa thụ hưởng nội dung theo cách hoàn toàn mới. Không còn cần đến những bệ đỡ khủng hay những ông bầu mát tay, không cần kinh nghiệm truyền thông bài bản hay nguồn ngân sách quảng bá lớn, rất nhiều người từ con số không đã có thể vụt sáng thành ngôi sao chỉ sau một đêm và được hàng triệu người theo dõi chỉ nhờ việc chăm chỉ làm nội dung, dám thể hiện bản thân, hiểu được cách nền tảng vận hành và thuật toán đề xuất.",
+   "Tuy nhiên, chính môi trường nổi tiếng dễ dàng này cũng là lý do khiến nhiều tên tuổi mới xuất hiện nhưng lại có một nền móng chưa đủ vững chắc để có thể tồn tại được lâu dài. Sự nổi tiếng đến nhanh, thì rủi ro sụp đổ cũng lớn và nhanh không kém. Bạo phát bạo tàn. Một khi làn sóng phản ứng tiêu cực của công chúng đã trỗi dậy, nhiều người trong số họ không thể chống đỡ nổi vì chưa từng có sự chuẩn bị trước.”",
+   "“Nổi tiếng dễ hơn, thiếu sự trưởng thành và đề phòng cần thiết, công chúng trưởng thành hơn, thuật toán đề xuất không thiên vị hay bảo vệ ai. Đó là một trong những lý do chính gây ra hiệu ứng domino khiến hàng loạt tên tuổi sụp đổ.",
+   "Nếu đã chọn con đường nổi tiếng, thì bạn buộc phải nhìn thấy cả mặt trái của nó. Cuốn sách này ra đời cũng vì thế: để soi chiếu những rủi ro, mất mát và góc tối vốn bị che lấp bởi ánh hào quang. Chúng ta đã nói quá nhiều về lợi ích và cơ hội khi có sức ảnh hưởng, nhưng chưa đủ về cái giá phải trả. Biết đâu sau khi đọc hết, bạn sẽ nhận ra rằng mình không cần nổi tiếng bằng mọi giá. Và có lẽ chọn một con đường ít gập ghềnh hơn ngay từ đầu còn tốt hơn là xây dựng hào quang rồi mới phát hiện ra mình không chịu nổi áp lực phía sau nó."
+  ],
+  "reviews": [
+   "Cô Long Truyền Thông",
+   "“Một cuốn sách viết cho cá nhân mà vẫn giữ được mạch lý thuyết rõ ràng, có checklist cụ thể và lại có cả những ví dụ thực tế minh họa thì theo tôi, đó là một nỗ lực đáng trân trọng. Nó không tham vọng xử lý hết mọi tình huống phức tạp, nhưng đủ để trao cho bạn đọc một cái nhìn tổng quát và thực tiễn. Nếu chịu khó áp dụng và thực hành, tôi tin rằng hầu hết những khủng hoảng căn bản mà cá nhân thường gặp có thể được quản trị tốt. Mà ‘quản trị’ ở đây không phải là giải quyết trọn vẹn 100% hay dập tắt hoàn toàn mọi sóng gió, mà là biết cách không để bản thân cuống quýt, không biến chuyện nhỏ thành chuyện lớn, và quan trọng nhất là có một con đường đúng đắn để bước tiếp.",
+   "Điều tôi đặc biệt ghi nhận là tác giả không chỉ quan tâm đến lý thuyết, mà còn chú ý đến việc làm rõ ranh giới giữa khủng hoảng và khủng hoảng truyền thông – một nhầm lẫn mà rất nhiều người, kể cả những người đã có trải nghiệm, vẫn hay mắc phải. Tôi nghĩ đây là một trong những nguyên lý quan trọng nhất mà bất kỳ ai quan tâm đến việc xây dựng thương hiệu cá nhân cũng nên nắm vững.”"
+  ],
+  "topic": "M"
+ },
+ {
+  "slug": "mot-chang-duong",
+  "title": "Một chặng đường",
+  "sub": "Nhớ và ghi chép",
+  "author": "Nguyễn Văn Hành",
+  "translator": "",
+  "price": null,
+  "pages": "",
+  "size": "",
+  "form": "",
+  "nxb": "",
+  "isbn": "",
+  "month": null,
+  "year": 2025,
+  "cover": "/img/htxb/mot-chang-duong.webp",
+  "sample": "https://drive.google.com/file/d/1X3DgL1VhU01dcVmdhsPkrRpzLCoyQsNd/view",
+  "desc": [
+   "Một chặng đường của tác giả Nguyễn Văn Hành, tập hợp các bài viết về tuổi học trò, gia đình, quê hương, cuộc đời binh nghiệp, mái trường đại học, quá trình công tác, cống hiến… cũng như những câu chuyện hằng ngày trong phố ngoài làng. Tất cả được ghi chép từ những trang nhật ký và bài viết Facebook của tác giả.",
+   "Một chặng đường gồm hai phần chính. Phần 1 là những ký ức về tuổi học trò, về đất lề quê thói để bạn đọc hình dung một góc nhỏ miền quê của tác giả; những sự kiện thời chiến tranh và quân ngũ; kỉ niệm thời sinh viên và những chuyến công tác, học tập ở nước ngoài. Phần 2 là những câu chuyện hằng ngày ở phố, ghi chép và bàn luận về các vấn đề đời sống, xã hội, mang đậm phong cách của tác giả cũng rất thu hút."
+  ],
+  "readers": [
+   "Những người cán bộ/chiến sĩ đã từng tham gia vào cuộc Kháng chiến chống Đế quốc Mỹ, chiến dịch Hồ Chí Minh lịch sử để nhớ về những năm tháng gian nan mà hào hùng của dân tộc.",
+   "Những người trẻ quan tâm đến lịch sử, về một giai đoạn chuyển mình mạnh mẽ của dân tộc thông qua hồi ký của một con người."
+  ],
+  "bio": [],
+  "highlights": [
+   "Lấy cảm hứng từ cuốn nhật ký còn lưu giữ khi tác giả còn là lính bộ binh, tham gia chiến dịch Hồ Chí Minh lịch sử, Một chặng đường sẽ mở ra một thời kỳ oanh liệt, đầy hào hùng của dân tộc bằng giọng văn giản dị, chân thành, khiêm tốn nhưng chất chứa rất nhiều những tâm tư, hoài niệm về một thời quá vãng.",
+   "Không chỉ viết về thời chiến, đọc Một chặng đường chúng ta còn biết thêm về cuộc đời của những người lính sau thời kỳ hậu chiến, trở về với cuộc sống thường ngày, với biết bao lo toan, vất vả."
+  ],
+  "quotes": [
+   "…Nghe tin Hiệp định Paris được kí kết vào ngày 27 tháng 1 năm 1973, lính tráng chúng tôi mừng quá và hồi hộp chờ đợi. Cả đêm 27 đến rạng sáng 28 tháng 1, bầu trời Quảng Trị như đỏ hơn, dường như hai bên còn quả đạn, quả pháo nào thi nhau bắn nốt, tiếng nổ điếc tai. Đúng 8 giờ sáng tiếng súng ngừng bặt, Hiệp định đã có hiệu lực.",
+   "… Sáng sớm ngày 30 tháng 4 năm 1975, đại đội trưởng nhắc chúng tôi chỉnh đốn quần áo cho gọn ghẽ và hàng một, đi bộ vào Sài Gòn. Đơn vị tôi được giao nhiệm vụ tiếp quản Lục quân Công xưởng ở Gò Vấp, không phải nổ phát súng nào nữa. Dân chúng đổ ra đường xem bộ đội, như không có chiến sự gì cả."
+  ],
+  "reviews": [],
+  "topic": "V"
+ },
+ {
+  "slug": "gpp-tu-a-den-z",
+  "title": "GPP từ A đến Z",
+  "sub": "",
+  "author": "Dược sĩ Phương Anh",
+  "translator": "",
+  "price": 259000,
+  "pages": "212",
+  "size": "14*20.5 cm",
+  "form": "Bìa mềm, tay gấp",
+  "nxb": "Thế giới",
+  "isbn": "978-632-02-0240-9",
+  "month": 11,
+  "year": 2025,
+  "cover": "/img/htxb/gpp-tu-a-den-z.webp",
+  "sample": "https://drive.google.com/file/d/1Ffmk1WmVkimhm7YqT3E5Zrit55ht-QGF/view",
+  "desc": [
+   "“GPP: Từ A đến Z” là cẩm nang thao tác nhanh giúp chủ nhà thuốc/quầy thuốc, dược sĩ phụ trách chuyên môn và nhân sự vận hành thiết lập – duy trì chuẩn GPP một cách bài bản, tiết kiệm thời gian và chi phí. Sách đi theo chuỗi công việc thực tế: từ 10 hạng mục “sống còn” trước khi mở nhà thuốc, làm chứng chỉ hành nghề tốc hành, đăng ký kinh doanh “một lần là xong”, chuẩn hóa hồ sơ để được duyệt ngay vòng đầu, đến phòng ngừa “ác mộng hậu kiểm”. Phần lõi là 8 bộ quy trình vận hành chuẩn, hồ sơ đào tạo nhân viên, 24 mẫu sổ sách theo thông tư mới (cập nhật 2025), 23 văn bản pháp quy bắt buộc, quy trình tự chấm điểm để biết trước đoàn thẩm định đánh lỗi gì. Sách kết thúc bằng 5 sai lầm khiến nhà thuốc mất tiền, hướng dẫn dán decal tủ thuốc chuẩn quy định, 6 chiêu đơn giản tăng khách và một “gói hỗ trợ” như bùa hộ mệnh khi cần xử lý nhanh."
+  ],
+  "readers": [
+   "Chủ nhà thuốc/quầy thuốc chuẩn bị mở mới; cần lộ trình, checklist, hồ sơ mẫu, quy trình áp dụng ngay.",
+   "Dược sĩ phụ trách chuyên môn/nhân sự vận hành nhà thuốc; cần chuẩn hóa quy trình, đào tạo nội bộ, tự chấm điểm trước thẩm định.",
+   "Chủ/giám sát chuỗi nhà thuốc SME; cần hệ thống hóa, giảm rủi ro hậu kiểm và thất thoát vận hành.",
+   "Sinh viên/dược sĩ mới ra trường định hướng nghề nghiệp cộng đồng; cần nắm khung GPP thực dụng.",
+   "Độ tuổi khuyến nghị: 22–50; ưu tiên nhóm đang/chuẩn bị kinh doanh nhà thuốc."
+  ],
+  "bio": [
+   "Dược sĩ Đặng Phương Anh",
+   "Có 15 năm kinh nghiệm trong ngành bán lẻ dược phẩm. Có kinh nghiệm chuẩn hóa hồ sơ, quy trình và đào tạo nhân sự vận hành nhà thuốc. Thế mạnh: biến quy định thành checklist và mẫu biểu thao tác, giúp nhà thuốc tự tin mở mới – duy trì chuẩn – vượt qua thẩm định và hậu kiểm GPP."
+  ],
+  "highlights": [
+   "Đi theo “đường dây triển khai” thực tế: từ mở mới → duyệt vòng đầu → vận hành → hậu kiểm → tăng trưởng khách.        • Bộ công cụ đầy đủ: 8 quy trình chuẩn vận hành; 24 mẫu sổ sách theo thông tư cập nhật 2025; 23 văn bản pháp quy tối thiểu; form báo cáo khắc phục; checklist tự chấm điểm.        • Tính “chống lỗi” cao: chỉ rõ điểm hay bị đánh lỗi, cách viết hồ sơ/báo cáo để không bị bắt lỗi.",
+   "Tiết kiệm thời gian và chi phí: thay vì thuê dịch vụ đắt đỏ, người đọc có thể tự thiết lập phần lớn hạng mục cốt lõi.        • Có phần “tăng doanh thu”: 6 chiêu đơn giản để đông khách, dán decal tủ thuốc vừa đẹp vừa đúng quy định."
+  ],
+  "quotes": [
+   "“Hậu kiểm chỉ đáng sợ khi bạn không tự kiểm. Tự chấm điểm định kỳ giúp bạn biết trước đoàn thẩm định sẽ ‘soi’ điều gì – và sửa xong trước khi ai đó gõ cửa.”",
+   "“Sổ sách là ‘hộp đen’ của nhà thuốc: nếu ghi chép rối rắm, bạn vừa mất thời gian vừa dễ mất tiền. Khi mẫu biểu bám sát thông tư, mỗi dòng chữ là một lần giảm rủi ro.”",
+   "“Một nhà thuốc chuẩn không chỉ bán đúng thuốc, mà còn bán trải nghiệm chuẩn: lối đi, ánh sáng, decal tủ thuốc, quy trình tư vấn – tất cả cộng lại tạo nên niềm tin.”"
+  ],
+  "reviews": [],
+  "topic": "K"
+ },
+ {
+  "slug": "phien-ban-toi-tot-nhat",
+  "title": "Phiên bản tôi tốt nhất",
+  "sub": "",
+  "author": "Giang Đinh",
+  "translator": "",
+  "price": null,
+  "pages": "",
+  "size": "",
+  "form": "",
+  "nxb": "",
+  "isbn": "",
+  "month": null,
+  "year": 2025,
+  "cover": "",
+  "sample": "https://drive.google.com/file/d/1b7M9jfaczAzMlqoJYhl_VFCo6foLgZNW/view",
+  "desc": [
+   "Phiên bản tôi tốt nhất, được tinh chỉnh từ cuốn Lợi thế đàn bà, đổi mới và bổ sung rất nhiều nội dung giá trị, dù vẫn bám vào những câu chuyện, bài học xoay quanh người phụ nữ, nhưng nó không hẳn chỉ dành riêng cho phụ nữ.",
+   "Phiên bản tôi tốt nhất dành cho bất kỳ ai muốn tìm thấy chính mình, hiểu rằng mình là người duy nhất chịu trách nhiệm cho mọi thứ đến với mình trong đời, nỗ lực để hoàn thiện mình mỗi ngày. Như mọi cuốn sách khác của Giang Đinh, Phiên bản tôi tốt nhất hướng đến thay đổi tư duy.",
+   "Bởi thay đổi tư duy, bao giờ cũng thế, chính là thay đổi cuộc đời!"
+  ],
+  "readers": [
+   "Những người phụ nữ đang loay hoay với vô vàn những vấn đề trong hôn nhân và cuộc sống, muốn đi tìm những giá trị đích thực và sống một cuộc đời hạnh phúc, muốn tìm thấy được phiên bản tốt nhất của chính mình.",
+   "Bất kỳ người phụ nữ nào đang muốn đi tìm cách thức để thay đổi tư duy, thay đổi số phận và trở thành người làm chủ của chính cuộc đời mình, mà không phải phụ thuộc vào bất kỳ ai khác.",
+   "Nếu bạn là nam giới, khi cầm trên tay cuốn sách này, bạn cũng sẽ tìm được điều gì đó thú vị, thay đổi góc nhìn của bạn, phá vỡ những định kiến quen thuộc."
+  ],
+  "bio": [
+   "Sinh năm 1986, sở hữu cộng đồng dành cho phụ nữ với 26.000 thành viên và hàng trăm nghìn lượt theo dõi trên mạng xã hội. Với khát vọng giúp phụ nữ thay đổi, chạm đến hạnh phúc thực sự, Giang Đinh đã dùng thái độ tích cực để gieo những hạt giống đẹp đẽ qua các cuốn sách. Bởi chị tin rằng, chỉ bằng cách thay đổi tư duy, thay đổi thái độ sống, bất kỳ ai trong chúng ta cũng có cơ hội làm chủ cuộc đời theo cách bản thân mong muốn.",
+   "Đồng tác giả của hai cuốn sách:",
+   "Vợ, chồng và người thứ ba",
+   "Lợi thế đàn bà (đã bán 2.000 bản)",
+   "THÔNG TIN CƠ BẢN",
+   "Số trang: 256",
+   "Bìa: mềm tay gấp",
+   "Khổ sách: 14.5x20.5 cm"
+  ],
+  "highlights": [
+   "Là một coach chuyên nghiệp, chuyên gia tâm lý tư vấn cho phụ nữ, Giang Đinh – với khát khao thay đổi tư duy của hàng triệu phụ nữ, đã giúp cho họ bước ra khỏi lối mòn trong suy nghĩ: Đàn bà là khổ, giúp phụ nữ hướng đến hạnh phúc tự thân, dám lựa chọn những điều tốt đẹp nhất cho cuộc đời",
+   "Phần lớn các bài viết của Giang Đinh đều thể hiện sự trân trọng với phái nữ, những cá nhân có cuộc đời bất hạnh với giọng điệu thấu hiểu, đầy sẻ chia, văn phong mềm mại, mượt mà, giàu triết lý."
+  ],
+  "quotes": [
+   "Nếu không có nỗi buồn kia, niềm vui này có ý nghĩa gì!",
+   "Nếu không có những cơn mưa kia, bạn có biết yêu ngày nắng?",
+   "Nếu không có thời điểm bị bỏ rơi, đau đớn tột cùng, sao bạn có thể nếm trải mùi vị của sự cố gắng, nâng cao giá trị bản thân mỗi ngày, đến khi giật mình nhìn lại, bản thân đã trở thành một phiên bản tốt hơn rất nhiều?",
+   "Nếu không có người này làm tổn thương mình, sao mình có nhiều động lực đến thế để tốt hơn?"
+  ],
+  "reviews": [],
+  "topic": "P"
+ },
+ {
+  "slug": "toi-uu-van-hanh-doanh-nghiep",
+  "title": "Tối ưu vận hành doanh nghiệp",
+  "sub": "Phương pháp luận ĐỘC QUYỀN giúp chuẩn hóa, xây dựng ERP thông minh &",
+  "author": "Lê Văn Dũng",
+  "translator": "",
+  "price": null,
+  "pages": "",
+  "size": "",
+  "form": "",
+  "nxb": "",
+  "isbn": "",
+  "month": 5,
+  "year": 2025,
+  "cover": "/img/htxb/toi-uu-van-hanh-doanh-nghiep.webp",
+  "sample": "https://drive.google.com/file/d/1U3HrMEQRYN-Gkk8nAvWR1c2bYljP0w-C/view",
+  "desc": [
+   "Cuốn sách Tối ưu vận hành doanh nghiệp là một bản đồ hành động giúp doanh nghiệp chuẩn hóa và số hóa toàn bộ hệ thống quản trị. Tác giả Lê Văn Dũng chia sẻ kinh nghiệm thực chiến suốt 20 năm qua, cô đọng thành 8 bước tối ưu vận hành và 10 bước thiết kế hệ thống ERP \"đo ni đóng giày\" cho từng doanh nghiệp. Sách trình bày rõ ràng các khái niệm cốt lõi như: đối tượng quản lý, danh mục và nghiệp vụ – từ đó giúp người đọc tự xây dựng quy trình quản lý không lỗ hổng, vận hành tinh gọn, tăng hiệu suất 30% chỉ sau 3 tháng áp dụng. Đi kèm là các ví dụ minh họa, mẫu biểu và phần mềm thực hành ERP trực tiếp. Cuốn sách không chỉ giúp bạn cải thiện vận hành mà còn là chìa khóa để nâng cao năng lực ra quyết định, mở rộng quy mô doanh nghiệp một cách bền vững.",
+   "III. ĐIỂM ĐẶC BIỆT CỦA SÁCH",
+   "Tối ưu vận hành doanh nghiệp – cuốn cẩm nang thực chiến của tác giả Lê Văn Dũng, đúc kết từ 20 năm kinh nghiệm hỗ trợ hàng trăm doanh nghiệp Việt. Sách không dừng ở lý thuyết mà cung cấp lộ trình hành động chi tiết, giúp doanh nghiệp chuẩn hóa hệ thống quản trị, tự xây dựng ERP “đo ni đóng giày” không cần biết code, và làm chủ công cụ này trong vận hành hằng ngày."
+  ],
+  "readers": [
+   "Chủ doanh nghiệp vừa và nhỏ: muốn chuẩn hóa quy trình, giảm phụ thuộc vào con người.",
+   "Startup đang mở rộng: cần xây nền vận hành vững chắc để phát triển quy mô.",
+   "Nhà quản lý/CEO/C-level: gặp khó khăn trong đo lường hiệu suất và phối hợp giữa các bộ phận.",
+   "Người triển khai ERP/Nhà tư vấn doanh nghiệp: cần tài liệu tham khảo dễ áp dụng.",
+   "Người làm vận hành, quản trị nội bộ: muốn học quy trình tối ưu theo từng bước thực tế."
+  ],
+  "bio": [
+   "Nhà sáng lập phần mềm ABSoft ERP",
+   "CEO ABSoft Group",
+   "Là chuyên gia với hơn 20 năm kinh nghiệm đồng hành cùng hàng trăm doanh nghiệp từ quy mô nhỏ đến tập đoàn. Ông đúc kết tinh hoa từ thực tiễn quản lý vào cuốn sách thực chiến, kết hợp giải pháp công nghệ ABSoft ERP – công cụ “đo ni đóng giày” giúp doanh nghiệp tự động hóa 80% nghiệp vụ, tăng 30% hiệu suất chỉ sau 3 tháng.",
+   "THÔNG TIN CƠ BẢN",
+   "Số trang: 188",
+   "Bìa mềm tay gấp",
+   "Khổ sách: 14x20.5",
+   "Giá: 299.000Đ"
+  ],
+  "highlights": [
+   "Tính ứng dụng cao: Mỗi chương kèm bài tập thực hành, phân tích 6 mô hình doanh nghiệp phổ biến, giúp áp dụng ngay vào thực tế.",
+   "Giải pháp toàn diện: Từ phương pháp luận đến hướng dẫn ứng dụng công nghệ, doanh nghiệp không cần tìm kiếm thêm tài liệu ngoài.",
+   "Tối giản, hiệu quả: Hệ thống ERP được thiết kế theo nhu cầu thực, tự động hóa 80% nghiệp vụ thủ công, giảm 50% thời gian họp, dự báo rủi ro trước 6 tháng.",
+   "Lộ trình 8 bước đã kiểm chứng: Giúp doanh nghiệp tăng 30% hiệu suất chỉ sau 3 tháng.",
+   "Phù hợp với: Chủ doanh nghiệp muốn thoát cảnh “chiến trường giấy tờ”, startup cần nền móng vững chắc và nhà quản lý tìm công cụ đo lường hiệu suất."
+  ],
+  "quotes": [
+   "“Sau 3 tháng áp dụng 8 bước tối ưu vận hành: sai sót giảm từ 10% xuống 1%, học viên hài lòng tăng 30%, doanh thu tăng 25% nhờ quy trình tinh gọn.”",
+   "“Không phải phần mềm hay bảng biểu mới là thứ quyết định – mà là bạn có hiểu rõ doanh nghiệp mình đang quản lý cái gì, vì sao và như thế nào.”"
+  ],
+  "reviews": [],
+  "topic": "K"
+ },
+ {
+  "slug": "rong-ruoi-tuoi-17",
+  "title": "Rong ruổi tuổi 17",
+  "sub": "Hành trình du học trao đổi văn hóa tại Đức",
+  "author": "Ngọc Thiên Ân",
+  "translator": "",
+  "price": 119000,
+  "pages": "244",
+  "size": "14x20.5 cm",
+  "form": "Bìa mềm, tay gấp",
+  "nxb": "Thế giới",
+  "isbn": "978-632-02-0212-6",
+  "month": 11,
+  "year": 2025,
+  "cover": "/img/htxb/rong-ruoi-tuoi-17.webp",
+  "sample": "https://drive.google.com/file/d/1Tp_COFISwLHl0sBhY2ZtaVMzrxfdQak5/view",
+  "desc": [
+   "“Rong ruổi tuổi 17” là cuốn nhật ký chân thực của một bạn trẻ dám rời Việt Nam để sống 200 ngày tại Đức. Không chỉ là chuyện đi – thấy – chụp – viết, cuốn sách ghi lại hành trình tự hỏi và tự trả lời hàng trăm câu hỏi “Vì sao?” và “Như thế nào?” về cuộc sống, bản thân và thế giới xung quanh.",
+   "17 tuổi, tác giả dám một mình sang Đức – như một “phép thử vô nghiệm”, vì dù thành công hay thất bại, bạn vẫn phải bước tiếp trên hành trình dài phía trước. 200 ngày ở châu Âu là 200 ngày liên tục mở rộng tầm nhìn, đối diện cô đơn, vượt qua khủng hoảng, trân trọng tình bạn, tình người, và nhận ra bản thân nhỏ bé nhưng không yếu đuối trước thế giới rộng lớn.",
+   "Cuốn sách vừa là du ký, vừa là hành trình trưởng thành, vừa là một “lời nhắn” gửi các bạn trẻ đang hoang mang: rằng không gì là không thể — cơ hội sẽ đến khi bạn dám bước, dám thử, dám đối thoại với chính mình."
+  ],
+  "readers": [
+   "Học sinh – sinh viên tuổi 15–22 đang mông lung, loay hoay tìm hướng đi.",
+   "Bạn trẻ muốn có động lực để bước ra khỏi vùng an toàn.",
+   "Người chuẩn bị du học, thích tìm hiểu trải nghiệm sống ở Đức và châu Âu.",
+   "Bất kỳ ai yêu thích du ký, thích đọc những câu chuyện lớn lên đầy cảm xúc.",
+   "________________"
+  ],
+  "bio": [
+   "Nguyễn Ngọc Thiên Ân",
+   "18 tuổi, sở thích: phân tích bản đồ địa lí, đọc sách du ký và rán nem!",
+   "Châm ngôn yêu thích:",
+   "“Hãy ngắm nhìn thế giới. Điều đó tuyệt vời hơn bất cứ giấc mơ nào.” – Ray Bradbury"
+  ],
+  "highlights": [
+   "1. Góc nhìn “tuổi 17” chân thật – không tô hồng",
+   "Không phải câu chuyện thành tích, không phải lời khuyên đạo đức. Đây là hành trình trưởng thành tự nhiên, chân thật – đúng chất thế hệ Z.",
+   "2. 200 ngày ở Đức – trải nghiệm đa văn hoá độc đáo",
+   "Sách ghi lại cảm nhận sống ở Berlin, Séc, Pháp, Thụy Sĩ… qua đôi mắt trẻ trung, giàu cảm xúc.",
+   "3. Tinh thần “dám thử” xuyên suốt",
+   "17 tuổi, tác giả xem hành trình này như một phép thử – và tinh thần ấy truyền cảm hứng mạnh cho người trẻ.",
+   "4. Chạm đến những vấn đề thật của tuổi teen",
+   "Cô đơn, sốc văn hoá, tự nghi ngờ, áp lực học tập, tìm kiếm bản sắc cá nhân… tất cả được kể bằng giọng văn chân thành, gần gũi."
+  ],
+  "quotes": [
+   "“Từ vùng biển xanh cát trắng phía Bắc đến những cảnh quan thiên nhiên thơ mộng phía Nam, từ những đô thị sầm uất đằng Tây cho đến vùng nông thôn thanh bình với núi rừng hùng vĩ đằng Đông nước Đức, tôi đều đã đi qua, tất cả, tự mình. Trong hành trình đó, tôi nhận ra rằng mỗi bước đi đều mang một câu chuyện riêng, một bài học riêng, và mỗi khoảnh khắc đều mở ra cơ hội để trưởng thành và phát triển.",
+   "Hãy thử một lần thoát ra khỏi vùng an toàn và xem bản thân mình có thể đi xa được đến đâu, xa ở đây không chỉ là khoảng cách địa lí mà còn là những giới hạn mà bạn tự đặt ra cho chính mình!”"
+  ],
+  "reviews": [],
+  "topic": "D"
+ },
+ {
+  "slug": "31-ngay-ban-hang-thuc-chien",
+  "title": "31 ngày bán hàng thực chiến",
+  "sub": "Hãy bán hàng như một Master, đừng bán hàng như Amateur",
+  "author": "Tiến sĩ Hoàng Trung Dũng",
+  "translator": "",
+  "price": null,
+  "pages": "",
+  "size": "",
+  "form": "",
+  "nxb": "",
+  "isbn": "",
+  "month": null,
+  "year": 2025,
+  "cover": "/img/htxb/31-ngay-ban-hang-thuc-chien.webp",
+  "sample": "",
+  "desc": [
+   "Trong suốt 31 chương, bạn sẽ được hướng dẫn qua từng khía cạnh cốt lõi của quy trình bán hàng từ lập kế hoạch, tìm kiếm khách hàng, đến đàm phán giá cả và chốt đơn thành công. Cuốn sách không chỉ tập trung vào kỹ thuật bán hàng truyền thống mà còn giới thiệu những phương pháp hiện đại, ứng dụng công nghệ để tối ưu hóa quy trình và hiệu quả công việc. Đặc biệt, cuốn sách cũng nhấn mạnh tầm quan trọng của việc xây dựng thương hiệu cá nhân, phát triển mạng lưới quan hệ và nghệ thuật chăm sóc khách hàng, giúp người bán không chỉ đạt được doanh thu cao mà còn tạo dựng niềm tin và uy tín lâu dài. 31 chương sách sẽ là 31 ngày của lộ trình bán hàng thực chiến, giúp cho bạn có thể nằm lòng những bài học căn bản, làm nền tảng để trở thành một chuyên gia bán hàng.",
+   "Cuốn sách không chỉ dừng lại ở những lời khuyên lý thuyết, mà còn mang tới những bài học thực chiến và các mô hình thực tế. Từ việc khai thác phản hồi của khách hàng để hoàn thiện sản phẩm, đến việc phát triển kỹ năng tư duy tích cực và quản lý stress trong quá trình làm việc, tất cả đều được trình bày một cách chi tiết và dễ hiểu. Đối với những ai mới bắt đầu sự nghiệp bán hàng, cuốn sách này sẽ giúp bạn xây dựng nền tảng vững chắc, còn đối với những người đã có kinh nghiệm, đây sẽ là một tài liệu quý giá để liên tục hoàn thiện và nâng cao kỹ năng bán hàng."
+  ],
+  "readers": [
+   "Người mới bắt đầu bước chân vào lĩnh vực bán hàng.",
+   "Người muốn thúc đẩy doanh số, cải thiện kỹ năng bán hàng để trở thành một “chuyên gia bán hàng”.",
+   "Các quản lý đội muốn cải thiện kỹ năng bán hàng và doanh số cho đội nhóm/doanh nghiệp."
+  ],
+  "bio": [
+   "Là một trong những chuyên gia hàng đầu trong lĩnh vực quản trị kinh doanh và chiến lược bán hàng tại Việt Nam.",
+   "Ông tốt nghiệp Đại học Ngoại thương và hoàn thành chương trình Tiến sĩ tại Pháp, chuyên sâu về quản trị doanh nghiệp và thị trường quốc tế. Tiến sĩ Hoàng Trung Dũng không chỉ nổi bật về học thuật mà còn là một nhà lãnh đạo xuất sắc, người đã trực tiếp dẫn dắt nhiều doanh nghiệp thành công.",
+   "Với gần 25 năm kinh nghiệm công tác, Tiến sĩ Hoàng Trung Dũng đã kinh qua nhiều vị trí quan trọng tại các doanh nghiệp và tổ chức hàng đầu Việt Nam: Công ty Cổ phần Dược và Thiết bị Y tế Đà Nẵng (Dapharco), Tập đoàn Tasco, Công ty Cổ phần Đầu tư Bệnh viện T’Hospital, Ngân hàng Việt Á, Ngân hàng Hàng Hải (MSB), Công ty Cổ phần M-Talent, Trường Đại học Ngoại thương…",
+   "Ông là nhà sáng lập và hiện là Chủ tịch Học viện Kingsman – một học viện danh tiếng chuyên về đào tạo kỹ năng lãnh đạo, quản trị và bán hàng cho các cá nhân và doanh nghiệp.",
+   "Ngoài ra, Tiến sĩ Hoàng Trung Dũng còn giữ vị trí quan trọng tại Công ty Cổ phần Vita Leaf, một thương hiệu nổi bật trong lĩnh vực y tế và chăm sóc sức khỏe.",
+   "THÔNG TIN CƠ BẢN",
+   "Số trang: 400",
+   "Bìa: mềm tay gấp"
+  ],
+  "highlights": [
+   "Sách có Lời giới thiệu của Hoàng Nam Tiến cùng 16 lời review của các lãnh đạo tập đoàn lớn, các doanh nhân thành công từng cộng tác, tham gia các khóa đào tạo của tác giả.",
+   "Sách in 4 màu cùng hệ thống bảng biểu, đồ họa trực quan nhằm tăng tương tác với độc giả.",
+   "Các phần lý thuyết được trình bày ngắn gọn, có hệ thống với nhiều ví dụ thực tiễn, các kịch bản tình huống có sẵn cung cấp cho độc giả đầy đủ kỹ năng cần thiết.",
+   "Văn phong dễ hiểu, gần gũi."
+  ],
+  "quotes": [
+   "NGÀY 01: Tầm quan trọng của bán hàng trong kinh doanh",
+   "NGÀY 02: Thấu hiểu tâm lý khách hàng",
+   "NGÀY 03: Xây dựng mối quan hệ với khách hàng",
+   "NGÀY 04: Kỹ năng giao tiếp hiệu quả"
+  ],
+  "reviews": [],
+  "topic": "M"
+ },
+ {
+  "slug": "hanh-trinh-lanh-dao-tu-khoi-dau-den-thanh-cong",
+  "title": "Hành trình lãnh đạo – Từ khởi đầu đến thành công",
+  "sub": "",
+  "author": "Lê Xuân Vinh, Founder ADAC",
+  "translator": "",
+  "price": 99000,
+  "pages": "208",
+  "size": "14x20.5",
+  "form": "Bìa mềm tay gấp",
+  "nxb": "Công Thương",
+  "isbn": "978-632-612-352-4",
+  "month": null,
+  "year": 2025,
+  "cover": "/img/htxb/hanh-trinh-lanh-dao-tu-khoi-dau-den-thanh-cong.webp",
+  "sample": "https://drive.google.com/file/d/1rAyi23P4KscQEiXbBBjCLc__ha3Wc2E6/view",
+  "desc": [
+   "Cuốn sách Hành trình lãnh đạo – Từ khởi đầu đến thành công cung cấp một lộ trình chi tiết và toàn diện để xây dựng tư duy và kỹ năng lãnh đạo, bắt đầu từ thời thơ ấu cho đến khi trở thành một doanh nhân thành công. Sách được chia thành bốn chương chính, mỗi chương tương ứng với một giai đoạn phát triển khác nhau của một nhà lãnh đạo tương lai.",
+   "Giai đoạn nền tảng (Chương 1) tập trung vào việc phá vỡ sự nhút nhát và khuyến khích khả năng độc lập của trẻ thông qua các giải pháp thực tiễn. Cuốn sách nhấn mạnh vai trò của gia đình và nhà trường trong việc tạo môi trường tích cực, đồng thời đi sâu vào các kỹ năng thiết yếu như giao tiếp, làm việc nhóm, thuyết trình, quản lý thời gian và thu thập thông tin. Đây là giai đoạn quan trọng nhất, nơi những hạt mầm của tư duy lãnh đạo được gieo trồng và bồi đắp.",
+   "Giai đoạn đại học (Chương 2), tập trung vào việc thúc đẩy khả năng lãnh đạo bằng cách tận dụng môi trường học thuật để phát triển tư duy phản biện, xây dựng thương hiệu cá nhân và mở rộng các mối quan hệ xã hội.",
+   "Giai đoạn phát triển sự nghiệp (Chương 3), hướng dẫn cách trở thành một nhà lãnh đạo trẻ tiềm năng thông qua việc học tập suốt đời, tích lũy kinh nghiệm ở nhiều vị trí và xây dựng mạng lưới quan hệ bền vững.",
+   "Giai đoạn kiến tạo và duy trì (Chương 4), bàn về cách khởi nghiệp, duy trì và phát triển doanh nghiệp một cách bền vững, khẳng định hành trình lãnh đạo là một quá trình liên tục và không ngừng nghỉ.",
+   "Tựu trung lại đây là một cẩm nang thiết thực, không chỉ cung cấp lý thuyết mà còn đưa ra các phương pháp cụ thể, giúp độc giả trẻ có thể từng bước hoàn thiện bản thân để trở thành những nhà lãnh đạo có tầm ảnh hưởng trong tương lai."
+  ],
+  "readers": [
+   "Học sinh, sinh viên và thanh niên: Đây là đối tượng chính mà cuốn sách muốn định hướng, trang bị những kỹ năng nền tảng và tư duy lãnh đạo ngay từ sớm.",
+   "Cha mẹ và giáo viên: Cuốn sách cung cấp những phương pháp và gợi ý cụ thể để tạo ra một môi trường tích cực, giúp phát hiện và bồi dưỡng tiềm năng lãnh đạo ở trẻ.",
+   "Những người trẻ đang bắt đầu sự nghiệp: Sách cung cấp kiến thức và kinh nghiệm để họ phát triển bản thân, học hỏi và vươn lên trở thành nhà lãnh đạo tiềm năng.",
+   "Các nhà quản lý, lãnh đạo trẻ hoặc chủ doanh nghiệp mới khởi nghiệp: Cuốn sách cung cấp những lời khuyên về cách kiến tạo và duy trì khả năng lãnh đạo, phát triển doanh nghiệp một cách bền vững."
+  ],
+  "bio": [
+   "Đã có nhiều năm hoạt động trong lĩnh vực tài chính, kế toán và kiểm toán. Trước khi sáng lập ADAC, ông giữ các vị trí quản lý cấp cao tại hãng kiểm toán lớn trong và ngoài nước; từng tham gia giảng dạy về tài chính kế toán, thuế, kiểm toán tại Viện tài chính và các trường đại học trong nước.",
+   "Ông tốt nghiệp Thạc sĩ chuyên ngành Tài chính – Ngân hàng tại Đại học Kinh tế Thành phố Hồ Chí Minh, và hiện đang là nghiên cứu sinh chương trình Tiến sĩ Tài chính tại trường Đại học Golden Gate, San Francisco, Hoa Kỳ.",
+   "THÔNG TIN KHÁC VỀ TÁC GIẢ/TÁC PHẨM [các thông tin, sự kiện thú vị, gây sốc/ tò mò/ lôi cuốn… độc giả - nếu có]",
+   "Lộ trình toàn diện: Sách không chỉ tập trung vào một khía cạnh mà cung cấp một lộ trình phát triển lãnh đạo xuyên suốt từ thời thơ ấu đến khi khởi nghiệp và điều hành doanh nghiệp. Điều này giúp độc giả có cái nhìn tổng thể và chuẩn bị cho từng giai đoạn của cuộc đời.",
+   "Tính ứng dụng cao: Nội dung sách không chỉ dừng lại ở lý thuyết mà còn đưa ra các giải pháp, phương pháp và lời khuyên cụ thể, giúp độc giả có thể thực hành và phát triển các kỹ năng một cách chủ động.",
+   "Định hướng thế hệ trẻ: Mục tiêu chính của cuốn sách là trang bị cho thế hệ trẻ những công cụ cần thiết để trở thành những nhà lãnh đạo có tầm ảnh hưởng trong tương lai, phù hợp với bối cảnh thế giới hiện đại đầy thách thức.",
+   "Cuốn sách được viết dưới dạng song ngữ Việt – Anh."
+  ],
+  "highlights": [],
+  "quotes": [],
+  "reviews": [],
+  "topic": "K"
+ },
+ {
+  "slug": "co-hen-voi-nuoc-my",
+  "title": "Có hẹn với nước Mỹ",
+  "sub": "Cẩm nang du lịch tự túc đến Mỹ",
+  "author": "PGS.TS. Lê Phương Lan",
+  "translator": "",
+  "price": 299000,
+  "pages": "356",
+  "size": "14*20.5 cm",
+  "form": "Bìa mềm, tay gấp",
+  "nxb": "Thế giới",
+  "isbn": "978-632-02-0084-9",
+  "month": 11,
+  "year": 2025,
+  "cover": "/img/htxb/co-hen-voi-nuoc-my.webp",
+  "sample": "https://drive.google.com/file/d/1VRJ-yse-QjsNYbO-dr8ups9uP-Qhc7Ly/view",
+  "desc": [
+   "Có hẹn với nước Mỹ là cẩm nang toàn diện dành cho người Việt chuẩn bị đến Hoa Kỳ – dù là du lịch, công tác, du học hay định cư ngắn hạn. Cuốn sách đi theo hành trình thực tế từ khâu xin visa, chuẩn bị hồ sơ, phỏng vấn, cho tới chọn vé, đặt chỗ ở, mua bảo hiểm, đổi bằng lái xe quốc tế, sử dụng phương tiện công cộng, và thậm chí tổ chức cuộc sống tại Mỹ trong những ngày đầu.        Bên cạnh phần hướng dẫn thủ tục, tác giả còn cung cấp kiến thức nền tảng về văn hóa, lịch sử, địa lý, phong tục, giao tiếp ứng xử và những điều “nên – không nên” khi đến Mỹ. Với lối viết gần gũi, chi tiết, dễ tra cứu, cuốn sách giúp người đọc tự tin hòa nhập vào môi trường mới, tránh được những rủi ro hành chính và “sốc văn hóa” thường gặp."
+  ],
+  "readers": [
+   "Người Việt chuẩn bị đi du lịch, công tác, thăm người thân hoặc du học tại Mỹ – cần hướng dẫn thủ tục, giấy tờ, hành trình, và kinh nghiệm thực tế.",
+   "Sinh viên, nghiên cứu sinh, giảng viên sắp sang Mỹ học tập hoặc trao đổi.",
+   "Gia đình có con đi du học Mỹ, cần biết cách chuẩn bị hồ sơ, sắp xếp tài chính, và xử lý tình huống phát sinh.",
+   "Những người quan tâm văn hóa – xã hội Mỹ, muốn hiểu về đất nước, con người và đời sống nơi đây.",
+   "Độ tuổi phù hợp: 18-60 tuổi."
+  ],
+  "bio": [
+   "Là giảng viên của Trường Đại học Ngoại thương, nơi chị đã có nhiều đóng góp nổi bật trong giảng dạy và nghiên cứu khoa học thuộc lĩnh vực tài chính và ngân hàng, với nhiều công trình được công bố trong và ngoài nước. Chị còn là tác giả của ba cuốn sách về chủ đề kinh tế.",
+   "Là một người yêu thích du lịch khám phá, trải nghiệm, chị thường xuyên đưa cả gia đình đi du lịch. Những chuyến đi này vừa giúp gắn kết các thành viên trong gia đình, lưu giữ được những kỷ niệm đẹp, vừa làm giàu thêm vốn kiến thức xã hội cho cả cha mẹ và con cái.",
+   "Trong quá trình du lịch nước ngoài, chị có mong ước được tạo ra giá trị, giúp nâng cao hiểu biết cho những người khác, đồng thời giúp mọi người giảm thiểu chi phí khi đi du lịch nước ngoài nhờ những bí quyết riêng."
+  ],
+  "highlights": [
+   "Kết hợp giữa hướng dẫn thủ tục chi tiết và góc nhìn nhân văn.",
+   "Mỗi phần hướng dẫn (xin visa, chuẩn bị hành lý, nhập cảnh, sinh hoạt, giao tiếp) đều được lồng ghép với những câu chuyện thật, lời khuyên ứng xử và trải nghiệm văn hóa giúp độc giả không “sốc văn hóa” khi đặt chân tới Mỹ.",
+   "Bản đồ hành trình đi du lịch Mỹ – dễ đọc, dễ tra cứu, có thể dùng như sổ tay mang theo.",
+   "Cấu trúc rõ ràng, chia thành từng giai đoạn: Trước khi đi – Khi trên đường – Khi đã đến – Khi hòa nhập. Mỗi giai đoạn đều có checklist cụ thể giúp độc giả chủ động chuẩn bị.",
+   "Tích hợp thông tin cập nhật mới nhất (2025) về visa, quy định nhập cảnh, an ninh sân bay, bảo hiểm y tế, thuê nhà, mở tài khoản ngân hàng, bằng lái xe, và các dịch vụ công cộng tại Mỹ.",
+   "Giúp người Việt “hòa nhập mà không hòa tan”.",
+   "Tác giả khéo léo phân tích những khác biệt văn hóa Đông – Tây, từ cách chào hỏi, ứng xử, đến tư duy độc lập và tôn trọng cá nhân – giúp độc giả giữ bản sắc Việt trong khi vẫn thích nghi với môi trường Mỹ.",
+   "Giọng văn gần gũi, giàu cảm xúc – kết hợp kiến thức học thuật với trải nghiệm đời thực."
+  ],
+  "quotes": [
+   "“Hồ sơ xin visa Mỹ không khó, nhưng cần được chuẩn bị cẩn thận. Mỗi giấy tờ là một mảnh ghép thể hiện sự trung thực và mục đích rõ ràng của người nộp đơn.”",
+   "“Một chuyến đi thuận lợi không chỉ bắt đầu từ vé máy bay, mà từ tâm thế sẵn sàng thích nghi – biết trước mình đến đâu, ở đâu, gặp gì và nên cư xử ra sao.”",
+   "“Khi đến Mỹ, hãy nhớ rằng ‘đúng giờ’ là tôn trọng, ‘tự lập’ là nguyên tắc, và ‘tự tin’ là tấm hộ chiếu thứ hai của bạn.”",
+   "“Nếu bạn đã mơ về nước Mỹ, hãy đến đó với tâm thế của người học hỏi – không phải khách du lịch chụp vội vài tấm hình, mà là người đang sống trọn vẹn một giấc mơ văn minh.”"
+  ],
+  "reviews": [],
+  "topic": "D"
+ },
+ {
+  "slug": "quan-tri-cong-ty-hien-dai-2025",
+  "title": "Quản trị công ty hiện đại",
+  "sub": "Những bài học thực tiễn",
+  "author": "Giáo sư Martin Hilb",
+  "translator": "",
+  "price": null,
+  "pages": "",
+  "size": "",
+  "form": "",
+  "nxb": "",
+  "isbn": "",
+  "month": null,
+  "year": 2025,
+  "cover": "/img/htxb/quan-tri-cong-ty-hien-dai-2025.webp",
+  "sample": "https://drive.google.com/file/d/12weSWkLl2vdBMakMQPMrjuD-mFYnaWCd/view",
+  "desc": [
+   "Cuốn sách “Quản trị công ty hiện đại – Những bài học thực tiễn” là phần tiếp nối hoàn hảo cho ấn phẩm lý thuyết trước đó của GS. Martin Hilb, tập trung vào việc chuyển hóa lý thuyết thành hành động thông qua hơn 20 tình huống thực tiễn. Mỗi tình huống phản ánh những xung đột, thách thức trong các tổ chức – từ công ty gia đình, đại học, tổ chức phi lợi nhuận đến doanh nghiệp khởi nghiệp, đặc biệt trong bối cảnh hậu khủng hoảng. Qua đó, sách giúp người đọc hiểu rằng quản trị công ty không phải là tuân thủ hình thức, mà là công cụ tạo ra giá trị bền vững thông qua sự chính trực, văn hóa lãnh đạo, và hành động có trách nhiệm. Tác phẩm không chỉ cung cấp kiến thức mà còn là tài liệu rèn luyện năng lực tư duy phản biện, ra quyết định chiến lược và nâng cao hiệu quả quản trị doanh nghiệp."
+  ],
+  "readers": [
+   "Thành viên Hội đồng Quản trị: muốn nâng cao chất lượng giám sát và đồng hành cùng ban điều hành kiến tạo giá trị.",
+   "CEO, Ban điều hành cấp cao: đang đối mặt với bài toán chiến lược, kế nhiệm, kiểm soát và ra quyết định đạo đức.",
+   "Nhà đầu tư, cổ đông lớn: quan tâm đến năng lực quản trị của doanh nghiệp để ra quyết định đầu tư dài hạn.",
+   "Giảng viên & học viên chuyên ngành quản trị kinh doanh, luật doanh nghiệp: cần tài liệu thực tế để giảng dạy và nghiên cứu.",
+   "Chuyên gia tư vấn chiến lược & quản trị doanh nghiệp: cần hệ thống hóa công cụ quản trị và tình huống thực tế đa dạng.",
+   "Độ tuổi phù hợp: từ 30 tuổi trở lên, có kinh nghiệm quản lý cấp trung trở lên."
+  ],
+  "bio": [
+   "Là người sáng lập Board Foundation, tổ chức Swiss Institute of Directors, Swiss Board School và International Female Board Pool. Hiện ông là Giám đốc Điều hành của Trung tâm Quốc tế về Quản trị Công ty (ICCG).",
+   "Ông từng giữ nhiều vị trí lãnh đạo trong các tổ chức quốc tế, bao gồm Chủ tịch Ủy ban Chính sách và Thành viên Ủy ban Điều hành của Mạng lưới Toàn cầu các Viện Thành viên HĐQT (GNDI). Ông cũng là Chủ tịch Hội đồng Quỹ Nghiên cứu Thanh niên Thụy Sĩ và Chủ tịch Hội đồng Trường, Đại học Lucerne.",
+   "Với bề dày học thuật, ông từng giảng dạy tại các trường đại học danh tiếng như Đại học St. Gallen (Thụy Sĩ), Đại học Quản lý Singapore, Đại học Dallas (Texas, Hoa Kỳ), Đại học Toronto (Canada) và EIASM tại Brussels (Bỉ).",
+   "Là chuyên gia hàng đầu trong lĩnh vực hiệu quả hoạt động của Ban Giám đốc và Quản trị nhân sự (HRM), ông đã tư vấn cho các tổ chức tại hơn 60 quốc gia trên toàn thế giới.",
+   "Ông cũng là tác giả của cuốn sách Quản trị công ty hiện đại – Bộ công cụ cho Hội đồng quản trị thành công vượt trội, với mô hình KISS đảo ngược đặc trưng. Tác phẩm đã được dịch ra nhiều ngôn ngữ và được đón nhận tại nhiều quốc gia.",
+   "THÔNG TIN CƠ BẢN",
+   "Số trang: 168",
+   "Bìa mềm tay gấp"
+  ],
+  "highlights": [
+   "Tình huống thực tiễn, đa dạng ngành nghề: từ công ty gia đình, doanh nghiệp IPO, M&A, cho đến tổ chức phi lợi nhuận và đại học – đều được minh họa chi tiết với phân tích đạo đức, lợi ích, xung đột chiến lược.",
+   "Ứng dụng toàn cầu, gốc gác học thuật chuẩn mực: 18 chuyên gia từ 12 quốc gia cùng đóng góp các case study có thật, giúp người đọc có cái nhìn toàn diện và quốc tế.",
+   "Tư duy quản trị KISS đảo ngược: đơn giản hóa hệ thống phức tạp, giúp HĐQT chuyển từ “giám sát hành chính” sang “đồng kiến tạo giá trị”.",
+   "Khắc phục điểm yếu quản trị tại Việt Nam: như tâm lý \"tránh va chạm\", \"tôn trọng quá mức\", né tránh phản biện trong HĐQT.",
+   "Giá trị nhân bản và chiến lược song hành: khẳng định vai trò đạo đức lãnh đạo, minh bạch và bền vững là trụ cột nâng cao giá trị phi tài chính cho doanh nghiệp."
+  ],
+  "quotes": [
+   "Về nguyên tắc bất biến của QTCT",
+   "“Không có một mô hình quản trị chuẩn mực duy nhất, nhưng luôn có nguyên tắc bất biến – đó là minh bạch, chính trực và cân bằng lợi ích. HĐQT không nên dừng ở vai trò giám sát mà cần đồng hành kiến tạo giá trị cùng ban điều hành.”",
+   "Về xung đột lợi ích trong M&A",
+   "“Khi có xung đột lợi ích tiềm ẩn xuất phát từ một thành viên HĐQT, thì đó không chỉ là vấn đề tuân thủ, mà là bài toán đạo đức lãnh đạo. HĐQT cần hành động theo nguyên tắc độc lập, với tinh thần trách nhiệm cao nhất, dựa trên nền tảng chính trực – công bằng.”"
+  ],
+  "reviews": [
+   "“Tôi đã dành rất nhiều thời gian để đọc phần II của cuốn sách này với chủ đề ‘Hội đồng Quản trị – Lãnh đạo Định hướng’. Với hơn 20 tình huống/bài học thực tiễn được lựa chọn từ nhiều quốc gia, nhiều loại hình doanh nghiệp và lĩnh vực khác nhau, tôi thấy rất rõ cách thức QTCT được vận dụng – hoặc vận dụng thất bại – trong thực tiễn đều xuất phát từ cách HĐQT ra quyết định, đặc biệt trong bối cảnh có xung đột.",
+   "Bà Cao Thị Ngọc Dung",
+   "Chủ tịch HĐQT",
+   "Công ty Cổ phần Vàng Bạc Đá Quý Phú Nhuận (PNJ)"
+  ],
+  "topic": "K"
+ },
+ {
+  "slug": "hon-dat-tinh-nguoi",
+  "title": "Hồn đất – Tình người",
+  "sub": "Thơ",
+  "author": "Lê Hữu Lập",
+  "translator": "",
+  "price": 96000,
+  "pages": "132",
+  "size": "14x20.5",
+  "form": "Bìa mềm tay gấp",
+  "nxb": "Văn học",
+  "isbn": "978-632-617-764-0",
+  "month": null,
+  "year": 2025,
+  "cover": "/img/htxb/hon-dat-tinh-nguoi.webp",
+  "sample": "https://drive.google.com/file/d/1x31B7CkivEHrsFX4iJ006JgN931WjD4y/view",
+  "desc": [
+   "Hồn đất ‒ Tình người là tập thơ chạm khắc hành trình cảm xúc của một tâm hồn lữ khách, nơi những vần thơ không chỉ tôn vinh vẻ đẹp hùng vĩ của thiên nhiên, nét tinh hoa văn hóa muôn phương, nơi chính tác giả đã được trải nghiệm, mà còn thổn thức trước những phận người, những góc khuất của thế sự. Tập thơ là sự hòa quyện giữa “hồn” của đất trời và “tình” của con người, tạo nên một bản giao hưởng đa sắc màu, vừa lấp lánh vẻ đẹp hữu hình vừa chạm đến chiều sâu vô hình của kiếp nhân sinh.",
+   "Tập thơ không chỉ là lời ngợi ca cái đẹp, mà còn là tiếng lòng đồng điệu với những số phận con người. Từ những danh lam thắng cảnh rực rỡ, thiên nhiên tươi đẹp đến góc khuất đời thường, mỗi bài thơ như một khúc đoạn trường, khi thì réo rắt, khi thì trầm lắng, nhưng luôn chứa đựng một tình yêu tha thiết với “đất” và “người” – hai mảnh ghép làm nên ý nghĩa của sự tồn tại.",
+   "Hồn đất ‒ Tình người mời độc giả lên chuyến tàu cảm xúc: khi phiêu du giữa những miền đất lạ, khi dừng lại để lắng nghe những tâm sự, những trải nghiệm của cuộc đời với những tình yêu sâu lắng. Đằng sau lớp ngôn từ mỹ miều là một trái tim biết rung động trước cái đẹp và cũng đau đáu một nỗi niềm nhân thế."
+  ],
+  "readers": [
+   "Những người yêu thích thơ ca và văn học.",
+   "Những tâm hồn lãng mạn, thích khám phá và du lịch.",
+   "Những người muốn tìm kiếm sự đồng điệu, chiêm nghiệm về cuộc đời và con người qua lăng kính của tác giả."
+  ],
+  "bio": [
+   "Sinh năm 1953, tại Hoa Lư, Ninh Bình. Đi bộ đội năm 1972. Tốt nghiệp đại học và bảo vệ luận án Tiến sĩ tại đại học Tổng hợp Ilmenau (CHLB Đức)",
+   "PGS.TS. Lê Hữu Lập là nhà khoa học uy tín trong lĩnh vực Điện tử Viễn thông với nhiều đóng góp quan trọng trong phát triển Giáo dục, nghiên cứu khoa học, ứng dụng công nghệ tại Việt Nam.",
+   "THÔNG TIN KHÁC VỀ TÁC GIẢ/TÁC PHẨM [các thông tin, sự kiện thú vị, gây sốc/ tò mò/ lôi cuốn… độc giả - nếu có]",
+   "Sự kết hợp độc đáo: Tập thơ tạo nên một sự hòa quyện giữa vẻ đẹp hùng vĩ của \"hồn đất\" (thiên nhiên, danh lam thắng cảnh) và sự đồng cảm sâu sắc với \"tình người\" (những phận đời, số phận con người). Đây không chỉ là một cuốn sách ca ngợi cái đẹp mà còn là tiếng lòng thổn thức trước những vấn đề của xã hội.",
+   "Hành trình cảm xúc: Sách được ví như \"chuyến tàu cảm xúc\" đưa độc giả phiêu du qua nhiều miền đất lạ, từ đó khơi gợi sự đồng điệu và suy ngẫm về tình yêu quê hương, đất nước và con người."
+  ],
+  "highlights": [],
+  "quotes": [],
+  "reviews": [],
+  "topic": "V"
+ },
+ {
+  "slug": "han-quoc-mot-hanh-trinh-ruc-ro",
+  "title": "Hàn Quốc – Một hành trình rực rỡ",
+  "sub": "",
+  "author": "Hana Phạm",
+  "translator": "",
+  "price": 139000,
+  "pages": "208",
+  "size": "13x20.5",
+  "form": "Bìa mềm tay gấp",
+  "nxb": "Thế giới",
+  "isbn": "978-632-02-0300-0",
+  "month": null,
+  "year": 2025,
+  "cover": "/img/htxb/han-quoc-mot-hanh-trinh-ruc-ro.webp",
+  "sample": "https://drive.google.com/file/d/1SwdNRoiedztTpaAi9KxILjZ2lDkyviUj/view",
+  "desc": [
+   "Hàn Quốc một hành trình rực rỡ là một cuốn sổ tay kinh nghiệm quý báu, được đúc kết từ trải nghiệm thực tế của tác giả, nhằm giúp độc giả Việt Nam hòa nhập nhanh chóng và an toàn vào cuộc sống tại Hàn Quốc. Thay vì chỉ là một cuốn sách du lịch, Hàn Quốc một hành trình rực rỡ tập trung giải quyết các vấn đề sinh hoạt, việc làm, học tập và văn hóa mà người Việt thường gặp phải khi xa xứ.",
+   "Nội dung được chia thành các chương lớn, bắt đầu từ những vấn đề sinh hoạt cơ bản như khí hậu, thời tiết, các bệnh theo mùa cần chú ý, cách thuê nhà và những lưu ý về an ninh công cộng, đặc biệt là những lời khuyên dành cho phụ nữ và các ứng dụng điện thoại cần thiết. Sau đó, sách đi sâu vào các khía cạnh việc làm, bao gồm việc tìm kiếm công việc hợp pháp và trái phép, các loại visa, luật lao động, cách tính thuế, và lời khuyên để tiết kiệm tiền. Phần tiếp theo tập trung vào học tập, cung cấp thông tin chi tiết về các loại học bổng, chi phí học tập, thủ tục nhập học, và kinh nghiệm học tiếng Hàn hiệu quả."
+  ],
+  "readers": [
+   "Đối tượng độc giả chính của cuốn sách là những người Việt Nam đang chuẩn bị hoặc đã sinh sống, làm việc và học tập tại Hàn Quốc. Cụ thể bao gồm:",
+   "Du học sinh Việt Nam (sinh viên mới nhập học, nghiên cứu sinh) đang tìm kiếm thông tin về học bổng, thủ tục và kinh nghiệm học tiếng Hàn.",
+   "Người lao động Việt Nam (theo diện visa E9 hay các loại visa lao động khác) cần tìm hiểu về luật lao động, cách tìm việc, tính lương, thuế và các vấn đề về cư trú hợp pháp.",
+   "Các cá nhân hoặc gia đình chuẩn bị định cư hoặc sinh sống lâu dài tại Hàn Quốc, quan tâm đến các vấn đề sinh hoạt cơ bản (nhà ở, giao thông, an ninh, y tế).",
+   "Bất kỳ ai muốn có một cái nhìn toàn diện, thực tế, không chỉ về văn hóa mà còn về các thách thức và rủi ro trong cuộc sống xa xứ tại Hàn Quốc."
+  ],
+  "bio": [
+   "Tên thật: Phạm Thanh Hà",
+   "Tốt nghiệp Cử nhân ngành Tài chính Ngân hàng, tại Đại học Ngoại thương (2015).",
+   "Tốt nghiệp Thạc sĩ ngành Chính sách và Quan hệ toàn cầu, chuyên ngành An ninh Quốc tế và Chính sách đối ngoại, Đại học Yonsei, Hàn Quốc (2019).",
+   "Hiện làm Giám đốc điều hành một công ty trong lĩnh vực Công nghệ thông tin."
+  ],
+  "highlights": [],
+  "quotes": [],
+  "reviews": [
+   "THÔNG TIN KHÁC VỀ TÁC GIẢ/TÁC PHẨM [các thông tin, sự kiện thú vị, gây sốc/ tò mò/ lôi cuốn… độc giả - nếu có]",
+   "Điểm nổi bật nhất của cuốn sách là tính thực tiễn, chi tiết và tính phòng ngừa rủi ro chuyên biệt dành cho người Việt tại Hàn Quốc:",
+   "Sách bao gồm đầy đủ các khía cạnh của đời sống (Sinh hoạt, Việc làm, Học tập) chứ không chỉ dừng lại ở văn hóa hay du lịch. Các mục như thuê nhà, các ứng dụng điện thoại cần thiết, hay cách mua đồ ăn Việt Nam rất cụ thể và hữu dụng.",
+   "Tác giả cảnh báo và cung cấp thông tin chi tiết về các hình thức lừa đảo, rắc rối thường gặp, và những lưu ý về an ninh công cộng (đặc biệt cho nữ giới), giúp độc giả tự bảo vệ mình trong môi trường mới."
+  ],
+  "topic": "D"
  }
 ];
 

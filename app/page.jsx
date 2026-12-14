@@ -2,7 +2,8 @@ import { Top, Foot } from './_chrome';
 import Icon from './Icon';
 import Podcasts from './_podcasts';
 import Campaigns from './_campaigns';
-import { htxb } from '@/data/htxb';
+import { htxb, getHtxb, TOPICS } from '@/data/htxb';
+import { top10 } from '@/data/top10';
 
 export const dynamic = 'force-dynamic';
 
@@ -54,14 +55,14 @@ export default function Home() {
 
       <section className="block"><div className="wrap">
         <div style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'space-between', alignItems: 'flex-end', gap: 12, marginBottom: 20 }}>
-          <div><p className="eyebrow">Đặt sách</p><h2 style={{ margin: 0 }}>{htxb.length} đầu sách Alpha Books</h2></div>
+          <div><p className="eyebrow">TOP 10 cuốn sách {top10.month.toLowerCase()}</p><h2 style={{ margin: 0 }}>{htxb.length} đầu sách Alpha Books, chia theo {Object.keys(TOPICS).length} chủ đề</h2></div>
           <a href="/sach#danh-muc" style={{ fontWeight: 600 }}>Xem toàn bộ danh mục →</a>
         </div>
         <div className="cat-grid home-cat">
-          {htxb.filter((b) => b.cover && b.price).slice(0, 12).map((b) => (
+          {top10.slugs.map(getHtxb).filter(Boolean).slice(0, 12).map((b) => (
             <a key={b.slug} className="cat-card" href={`/sach/${b.slug}`}>
-              <div className="cat-cv"><img src={b.cover} alt={`Bìa sách ${b.title}`} loading="lazy" referrerPolicy="no-referrer" /></div>
-              <div className="cat-body"><b className="cat-t">{b.title}</b>{b.author && <span className="cat-a">{b.author}</span>}<span className="cat-p">{b.price.toLocaleString('vi-VN')} đ</span></div>
+              <div className="cat-cv"><img src={b.cover} alt={`Bìa sách ${b.title}`} loading="lazy" /></div>
+              <div className="cat-body"><b className="cat-t">{b.title}</b>{b.author && <span className="cat-a">{b.author}</span>}<span className="cat-p">{b.price ? `${b.price.toLocaleString('vi-VN')} đ` : 'Giá: liên hệ'}</span></div>
             </a>
           ))}
         </div>

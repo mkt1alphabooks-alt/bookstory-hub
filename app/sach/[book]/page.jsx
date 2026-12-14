@@ -2,7 +2,7 @@ import { notFound } from 'next/navigation';
 import { Top, Foot } from '../../_chrome';
 import Icon from '../../Icon';
 import BookOrder from './BookOrder';
-import { htxb, getHtxb } from '@/data/htxb';
+import { htxb, getHtxb, TOPICS } from '@/data/htxb';
 
 export const dynamicParams = false;
 export function generateStaticParams() { return htxb.map((b) => ({ book: b.slug })); }
@@ -21,20 +21,22 @@ export default async function Book({ params }) {
   const b = getHtxb((await params).book);
   if (!b) notFound();
   const facts = [
-    ['Tác giả', b.author], ['Dịch giả', b.translator], ['Nhà xuất bản', b.nxb && `NXB ${b.nxb}`],
+    ['Tác giả', b.author], ['Dịch giả', b.translator], ['Chủ đề', TOPICS[b.topic]], ['Nhà xuất bản', b.nxb && `NXB ${b.nxb}`],
     ['Phát hành', b.month ? `Tháng ${b.month}/${b.year}` : b.year], ['Số trang', b.pages], ['Khổ sách', b.size],
     ['Hình thức', b.form], ['ISBN', b.isbn],
   ].filter(([, v]) => v);
-  const more = htxb.filter((x) => x.slug !== b.slug && x.author && x.author === b.author).slice(0, 4);
+  const byAuthor = htxb.filter((x) => x.slug !== b.slug && x.author && x.author === b.author);
+  const more = (byAuthor.length ? byAuthor : htxb.filter((x) => x.slug !== b.slug && x.topic === b.topic && x.cover)).slice(0, 5);
+  const moreTitle = byAuthor.length ? `Sách khác của ${b.author}` : `Cùng chủ đề ${TOPICS[b.topic]}`;
   return (
     <>
       <Top />
       <section className="bk-hero"><div className="wrap">
         <div className="bk-cv">
-          {b.cover ? <img src={b.cover} alt={`Bìa sách ${b.title}`} referrerPolicy="no-referrer" /> : <div className="cat-ph big"><b>{b.title}</b><span>{b.author}</span></div>}
+          {b.cover ? <img src={b.cover} alt={`Bìa sách ${b.title}`} /> : <div className="cat-ph big"><b>{b.title}</b><span>{b.author}</span></div>}
         </div>
         <div className="bk-info">
-          <p className="eyebrow"><a href="/sach">Đặt sách</a> · Alpha Books phát hành</p>
+          <p className="eyebrow"><a href="/sach">Đặt sách</a> · <a href={`/sach?chu-de=${b.topic}#danh-muc`}>{TOPICS[b.topic]}</a></p>
           <h1>{b.title}</h1>
           {b.sub && <p className="bk-sub">{b.sub}</p>}
           {b.author && <p className="bk-by">{b.author}</p>}
@@ -66,9 +68,9 @@ export default async function Book({ params }) {
       </div></section>
 
       {more.length > 0 && <section className="block tint"><div className="wrap">
-        <h2>Sách khác của {b.author}</h2>
+        <h2>{moreTitle}</h2>
         <div className="cat-grid" style={{ marginTop: 20 }}>
-          {more.map((x) => <a key={x.slug} className="cat-card" href={`/sach/${x.slug}`}><div className="cat-cv">{x.cover ? <img src={x.cover} alt={`Bìa sách ${x.title}`} loading="lazy" referrerPolicy="no-referrer" /> : <div className="cat-ph"><b>{x.title}</b></div>}</div><div className="cat-body"><b className="cat-t">{x.title}</b><span className="cat-p">{x.price ? vnd(x.price) : 'Giá: liên hệ'}</span></div></a>)}
+          {more.map((x) => <a key={x.slug} className="cat-card" href={`/sach/${x.slug}`}><div className="cat-cv">{x.cover ? <img src={x.cover} alt={`Bìa sách ${x.title}`} loading="lazy" /> : <div className="cat-ph"><b>{x.title}</b></div>}</div><div className="cat-body"><b className="cat-t">{x.title}</b><span className="cat-p">{x.price ? vnd(x.price) : 'Giá: liên hệ'}</span></div></a>)}
         </div>
       </div></section>}
       <Foot />
