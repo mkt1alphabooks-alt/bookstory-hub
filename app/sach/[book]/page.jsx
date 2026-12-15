@@ -3,6 +3,7 @@ import { Top, Foot } from '../../_chrome';
 import Icon from '../../Icon';
 import BookOrder from './BookOrder';
 import { htxb, getHtxb, TOPICS } from '@/data/htxb';
+import { authorLinks } from '@/data/site';
 
 export const dynamicParams = false;
 export function generateStaticParams() { return htxb.map((b) => ({ book: b.slug })); }
@@ -27,6 +28,7 @@ export default async function Book({ params }) {
   ].filter(([, v]) => v);
   const byAuthor = htxb.filter((x) => x.slug !== b.slug && x.author && x.author === b.author);
   const more = (byAuthor.length ? byAuthor : htxb.filter((x) => x.slug !== b.slug && x.topic === b.topic && x.cover)).slice(0, 5);
+  const links = authorLinks[b.author] || [];
   const moreTitle = byAuthor.length ? `Sách khác của ${b.author}` : `Cùng chủ đề ${TOPICS[b.topic]}`;
   return (
     <>
@@ -39,7 +41,7 @@ export default async function Book({ params }) {
           <p className="eyebrow"><a href="/sach">Đặt sách</a> · <a href={`/sach?chu-de=${b.topic}#danh-muc`}>{TOPICS[b.topic]}</a></p>
           <h1>{b.title}</h1>
           {b.sub && <p className="bk-sub">{b.sub}</p>}
-          {b.author && <p className="bk-by">{b.author}</p>}
+          {b.author && <p className="bk-by"><a href="#tac-gia" style={{ color: 'inherit' }}>{b.author}</a></p>}
           <p className="bk-price">{b.price ? vnd(b.price) : 'Giá: liên hệ'}</p>
           <div className="bk-cta">
             <a className="btn" href="#dat-sach">Đặt sách</a>
@@ -49,13 +51,20 @@ export default async function Book({ params }) {
         </div>
       </div></section>
 
+      {b.author && <section className="block tint bk-author" id="tac-gia"><div className="wrap">
+        <p className="eyebrow">Tác giả</p>
+        <h2>{b.author}</h2>
+        {b.bio.length > 0 ? b.bio.map((p, i) => <p key={i}>{p}</p>) : <p className="muted">Thông tin về tác giả đang được cập nhật.</p>}
+        {links.length > 0 && <div className="bk-alinks">{links.map((l) => <a key={l.u} href={l.u} target="_blank" rel="noopener noreferrer"><Icon n="bookopen" size={16} />{l.t}</a>)}</div>}
+        {byAuthor.length > 0 && <p className="muted" style={{ marginBottom: 0 }}><a href="#sach-cung-tac-gia">{byAuthor.length} cuốn sách khác của tác giả trên BookStory Hub →</a></p>}
+      </div></section>}
+
       <section className="block"><div className="wrap bk-main">
         <div className="bk-col">
           {b.desc.length > 0 && <div className="bk-sec"><h2>Giới thiệu sách</h2>{b.desc.map((p, i) => <p key={i}>{p}</p>)}</div>}
           {b.highlights.length > 0 && <div className="bk-sec"><h2>Điểm nổi bật</h2><List items={b.highlights} /></div>}
           {b.readers.length > 0 && <div className="bk-sec"><h2>Cuốn sách dành cho ai</h2><List items={b.readers} /></div>}
           {b.quotes.length > 0 && <div className="bk-sec"><h2>Trích đoạn</h2>{b.quotes.map((q, i) => <blockquote key={i} className="bk-q">{q}</blockquote>)}</div>}
-          {b.bio.length > 0 && <div className="bk-sec"><h2>Về tác giả</h2>{b.author && <p><b>{b.author}</b></p>}{b.bio.map((p, i) => <p key={i}>{p}</p>)}</div>}
           {b.desc.length === 0 && <p className="muted">Thông tin chi tiết về cuốn sách đang được cập nhật.</p>}
         </div>
         <aside className="bk-side" id="dat-sach">
@@ -67,7 +76,7 @@ export default async function Book({ params }) {
         </aside>
       </div></section>
 
-      {more.length > 0 && <section className="block tint"><div className="wrap">
+      {more.length > 0 && <section className="block tint" id="sach-cung-tac-gia"><div className="wrap">
         <h2>{moreTitle}</h2>
         <div className="cat-grid" style={{ marginTop: 20 }}>
           {more.map((x) => <a key={x.slug} className="cat-card" href={`/sach/${x.slug}`}><div className="cat-cv">{x.cover ? <img src={x.cover} alt={`Bìa sách ${x.title}`} loading="lazy" /> : <div className="cat-ph"><b>{x.title}</b></div>}</div><div className="cat-body"><b className="cat-t">{x.title}</b><span className="cat-p">{x.price ? vnd(x.price) : 'Giá: liên hệ'}</span></div></a>)}

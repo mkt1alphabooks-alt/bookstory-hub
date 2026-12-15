@@ -121,6 +121,7 @@ export const authors = [
       { id: 'tieu-chuan', name: 'Gói Tiêu chuẩn', desc: 'Sách + bookmark.', perks: ['Sách in lần đầu', 'Bookmark Book Story'], price: null },
       { id: 'tri-ky', name: 'Gói Tri kỷ', desc: 'Sách có chữ ký tác giả, đánh số, in tên người đặt trước ở trang cuối.', perks: ['Chữ ký tác giả, sách được đánh số', 'In tên bạn ở trang cuối sách', 'Bookmark Book Story'], hot: true, price: null },
       { id: 'dong-hanh', name: 'Gói Đồng hành', desc: 'Gói Tri kỷ + vé dự buổi trò chuyện riêng với tác giả dịp ra mắt sách.', perks: ['Toàn bộ quyền lợi Gói Tri kỷ', 'Vé dự buổi trò chuyện riêng với tác giả dịp ra mắt sách'], price: null },
+      { id: 'dac-biet', name: 'Gói Đặc biệt', desc: 'Cho cá nhân hoặc doanh nghiệp đặt số lượng lớn làm quà tặng, kèm talk riêng với tác giả.', perks: ['Từ 50 bản, giá theo số lượng', 'In logo hoặc lời đề tặng riêng trên sách', 'Tên hoặc logo ở trang tri ân của sách', 'Talk riêng 45–60 phút với tác giả', 'Sách có chữ ký tác giả'], price: null, special: true },
     ],
     // Tiến độ làm sách: status = 'xong' | 'dang-lam' | 'chua'. Alpha Books cập nhật ở đây.
     // Bản demo chưa có dữ liệu thật nên để 'chua' (hiển thị "Chờ cập nhật").

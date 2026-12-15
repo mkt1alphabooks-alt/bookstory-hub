@@ -1,9 +1,10 @@
 import { Top, Foot } from './_chrome';
 import Icon from './Icon';
-import Podcasts from './_podcasts';
-import Campaigns from './_campaigns';
 import { htxb, getHtxb, TOPICS } from '@/data/htxb';
 import { top10 } from '@/data/top10';
+import { podcasts } from '@/data/podcasts';
+import { authors } from '@/data/authors';
+import { alpha, services, highlights, voices, authorLinks, bookstory } from '@/data/site';
 
 export const dynamic = 'force-dynamic';
 
@@ -17,91 +18,67 @@ const eco = [
   { name: 'W100', sub: 'CLB 100 người viết trẻ' },
 ];
 
+const products = [
+  { icon: 'mic', href: '/podcast', t: 'Book Story Podcast', d: 'Trò chuyện cùng tác giả về câu chuyện đằng sau cuốn sách. Mỗi khách mời một buổi ghi hình, ba tập phát sóng.', cta: 'Nghe podcast' },
+  { icon: 'books', href: '/sach', t: 'Tủ sách', d: `${htxb.length} đầu sách Alpha Books đã phát hành, chia theo ${Object.keys(TOPICS).length} chủ đề, đặt mua ngay.`, cta: 'Vào tủ sách' },
+  { icon: 'bookmark', href: '/dat-truoc', t: 'Sách đặt trước', d: 'Sách đã hoàn thiện bản thảo, chỉ vào in khi đủ số bản đặt trước. Người đặt sớm nhận quyền lợi riêng.', cta: 'Xem sách đặt trước' },
+  { icon: 'rocket', href: '/gay-quy', t: 'Gây quỹ sách', d: 'Góp sức cho dự án sách từ khi còn là ý tưởng: tác giả kể, độc giả ủng hộ, sách thành hình.', cta: 'Xem dự án gây quỹ' },
+];
+
+const faq = [
+  ['Book Story khác gì một nhà sách?', 'Book Story bắt đầu từ cuộc trò chuyện với tác giả. Bạn nghe câu chuyện trước, rồi chọn đặt sách, đặt trước sách sắp in, hoặc góp quỹ cho một dự án sách còn đang viết.'],
+  ['Đặt trước và gây quỹ khác nhau thế nào?', 'Đặt trước dành cho sách đã có bản thảo, sách vào in khi đủ số bản. Gây quỹ dành cho dự án sách từ lúc chưa triển khai: số tiền ủng hộ giúp tác giả viết, biên tập và in sách.'],
+  ['Tôi không tự viết được, có làm sách được không?', 'Được. Dịch vụ chắp bút của Alpha Books: bạn kể, biên tập viên ghi lại và viết thành sách, bạn duyệt từng chương.'],
+  ['Doanh nghiệp đặt số lượng lớn thì sao?', 'Doanh nghiệp hay cá nhân đều chọn Gói Đặc biệt: từ 50 bản, in logo hoặc lời đề tặng, talk riêng với tác giả.'],
+];
+
 export default function Home() {
+  const pressAll = [
+    ...authors.flatMap((a) => (a.press || []).map((p) => ({ ...p, who: a.name }))),
+    ...(authorLinks['Diễm Hằng'] || []).map((l) => ({ outlet: l.t.split(':')[0], title: l.t.split(':').slice(1).join(':').trim(), url: l.u, who: 'Diễm Hằng', type: 'Bài viết' })),
+  ];
+  const guests = podcasts.map((p) => ({ name: p.guest, role: p.role, photo: `/img/g-${p.photo.split('/').pop()}`, ep: p.ep }));
+  const shelf = top10.slugs.map(getHtxb).filter((b) => b && b.cover).slice(0, 10);
   return (
     <>
-      <Top right={<a className="btn" href="/sach" style={{ padding: '10px 16px' }}>Đặt sách ngay</a>} />
+      <Top right={<a className="btn" href="/sach" style={{ padding: '10px 16px' }}>Đặt sách</a>} />
       <section className="hero"><div className="wrap">
         <div className="copy">
-          <p className="eyebrow">Nền tảng Đặt sách &amp; Đồng hành Xuất bản</p>
-          <h1>Nghe câu chuyện.<br />Đặt sách.<br /><em style={{ color: '#FF6B72', fontStyle: 'italic' }}>Cùng đưa sách ra&nbsp;đời.</em></h1>
-          <p className="lead">Mỗi cuốn sách trên BookStory Hub bắt đầu bằng một cuộc trò chuyện trên Book Story Podcast. Khi đủ độc giả đặt trước, sách mới được in và trao tận tay bạn.</p>
+          <p className="eyebrow">Book Story · Alpha Books</p>
+          <h1>{bookstory.slogan.replace('.', '')}<span style={{ color: '#FF6B72' }}>.</span></h1>
+          <p className="lead">Chương trình trò chuyện về sách của Alpha Books, và là nơi câu chuyện của bạn có thể trở thành một cuốn sách: từ podcast, đặt trước, gây quỹ đến chắp bút và xuất bản.</p>
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: 12 }}>
-            <a className="btn" href="/sach">Khám phá và đặt sách</a>
-            <a className="btn btn-ghost" href="/gui-ban-thao" style={{ color: '#fff' }}>Tôi có bản thảo</a>
+            <a className="btn" href="#gioi-thieu">Book Story là gì?</a>
+            <a className="btn btn-ghost" href="/dich-vu" style={{ color: '#fff' }}>Tôi muốn viết sách</a>
           </div>
         </div>
-        <div className="media badge"><img src="/img/le-quoc-vinh-podcast.jpg" alt="Book Story Podcast" width="1600" height="1200" /><span className="onair"><i />Book Story Podcast · Tập 4</span></div>
+        <div className="media badge"><img src="/img/le-quoc-vinh-podcast.jpg" alt="Ghi hình Book Story Podcast" width="1600" height="1200" /><span className="onair"><i />Book Story Podcast</span></div>
       </div></section>
 
-      <section className="block"><div className="wrap">
-        <h2>Bán trước – In sau: hoạt động thế nào?</h2>
-        <p className="muted" style={{ marginTop: 0 }}>Mỗi chiến dịch mở trong thời hạn nhất định. Sách chỉ vào in khi đạt ngưỡng đặt trước.</p>
-        <ol className="flow">
-          <li><i aria-hidden="true"><Icon n="headphones" /></i><span className="fn">01</span><h3>Nghe câu chuyện</h3><p>Tác giả kể hành trình viết sách trên Book Story Podcast.</p></li>
-          <li><i aria-hidden="true"><Icon n="bookmark" /></i><span className="fn">02</span><h3>Chọn gói đặt trước</h3><p>Tiêu chuẩn, Tri kỷ hoặc Đồng hành, mỗi gói một quyền lợi.</p></li>
-          <li className="hot"><i aria-hidden="true"><Icon n="printer" /></i><span className="fn">03</span><h3>Đủ ngưỡng, sách vào in</h3><p>Thanh tiến độ cập nhật theo từng đơn đặt.</p><div className="fbar"><div /></div><small>200/200 bản · Vào in</small></li>
-          <li><i aria-hidden="true"><Icon n="box" /></i><span className="fn">04</span><h3>Nhận sách</h3><p>Giao tận nhà hoặc nhận tại Trạm BookStory ở Hà Nội và TP.HCM.</p></li>
-        </ol>
-      </div></section>
-
-      <section className="block tint"><div className="wrap">
-        <div style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'space-between', alignItems: 'flex-end', gap: 12, marginBottom: 20 }}>
-          <h2 style={{ margin: 0 }}>Sách đang và sắp mở đặt trước</h2>
-          <a href="/sach" style={{ fontWeight: 600 }}>Xem tất cả →</a>
+      <section className="block" id="gioi-thieu"><div className="wrap hm-split">
+        <div className="hm-lead">
+          <p className="eyebrow">Book Story là gì</p>
+          <h2>Mỗi cuốn sách bắt đầu từ một cuộc trò chuyện</h2>
+          <p>{bookstory.what}</p>
         </div>
-        <Campaigns />
-      </div></section>
-
-      <section className="block"><div className="wrap">
-        <div style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'space-between', alignItems: 'flex-end', gap: 12, marginBottom: 20 }}>
-          <div><p className="eyebrow">TOP 10 cuốn sách {top10.month.toLowerCase()}</p><h2 style={{ margin: 0 }}>{htxb.length} đầu sách Alpha Books, chia theo {Object.keys(TOPICS).length} chủ đề</h2></div>
-          <a href="/sach#danh-muc" style={{ fontWeight: 600 }}>Xem toàn bộ danh mục →</a>
-        </div>
-        <div className="cat-grid home-cat">
-          {top10.slugs.map(getHtxb).filter(Boolean).slice(0, 12).map((b) => (
-            <a key={b.slug} className="cat-card" href={`/sach/${b.slug}`}>
-              <div className="cat-cv"><img src={b.cover} alt={`Bìa sách ${b.title}`} loading="lazy" /></div>
-              <div className="cat-body"><b className="cat-t">{b.title}</b>{b.author && <span className="cat-a">{b.author}</span>}<span className="cat-p">{b.price ? `${b.price.toLocaleString('vi-VN')} đ` : 'Giá: liên hệ'}</span></div>
-            </a>
+        <div className="hm-goals">
+          {bookstory.goals.map((g) => (
+            <div key={g.t} className="hm-goal"><i><Icon n={g.icon} /></i><b>{g.t}</b><span>{g.d}</span></div>
           ))}
         </div>
       </div></section>
 
-      <section className="block" id="podcast"><div className="wrap">
-        <p className="eyebrow">Book Story Podcast</p>
-        <h2>4 tập gần nhất</h2>
-        <p className="muted" style={{ marginTop: 0 }}>Trò chuyện cùng ông Nguyễn Cảnh Bình, Chủ tịch Alpha Books, về câu chuyện đằng sau mỗi cuốn sách.</p>
-        <Podcasts />
-      </div></section>
-
-      <section className="block dark"><div className="wrap">
-        <h2>Không chỉ là một cuốn sách</h2>
-        <p className="muted" style={{ marginTop: 0 }}>Mỗi chiến dịch có 3 mức đặt trước. Giá và quyền lợi cụ thể do từng dự án quy định.</p>
-        <div className="packs">
-          <div className="pack"><i><Icon n="bookmark" /></i><h3>Gói Tiêu chuẩn</h3><ul><li><Icon n="check" size={16} />Sách in lần đầu</li><li><Icon n="check" size={16} />Bookmark Book Story</li></ul></div>
-          <div className="pack hot"><span className="pk-badge">Được chọn nhiều</span><i><Icon n="pen" /></i><h3>Gói Tri kỷ</h3><ul><li><Icon n="check" size={16} />Sách có chữ ký tác giả, đánh số</li><li><Icon n="check" size={16} />In tên người đặt trước ở trang cuối</li></ul></div>
-          <div className="pack"><i><Icon n="users" /></i><h3>Gói Đồng hành</h3><ul><li><Icon n="check" size={16} />Toàn bộ quyền lợi Gói Tri kỷ</li><li><Icon n="check" size={16} />Vé dự buổi trò chuyện riêng với tác giả tại Trạm BookStory</li></ul></div>
-        </div>
-      </div></section>
-
-      <section className="block"><div className="wrap station">
-        <div className="st-copy">
-          <p className="eyebrow">Trạm BookStory</p>
-          <h2>Nơi sách gặp người đọc</h2>
-          <p className="muted">Góc sách độc bản tại 4 cửa hàng ở Hà Nội và TP.HCM. Mỗi cuốn sách đặt trước trên Hub đều có thể nhận tại Trạm.</p>
-          <div className="st-nums"><div><b>4</b><span>cửa hàng</span></div><div><b>2</b><span>thành phố</span></div><div><b>Thứ Bảy</b><span>Saturday Book Marathon</span></div></div>
-          <a className="btn" href="/tram-bookstory">Xem các Trạm BookStory</a>
-        </div>
-        <div className="st-tiles">
-          <div className="tile"><i><Icon n="box" /></i><b>Nhận sách đặt trước</b><span>Chọn nhận tại Trạm khi đặt, không mất phí giao.</span></div>
-          <div className="tile"><i><Icon n="pen" /></i><b>Gặp tác giả</b><span>Ký tặng, trò chuyện riêng cho gói Đồng hành.</span></div>
-          <div className="tile"><i><Icon n="mic" /></i><b>Ra mắt sách</b><span>Mỗi cuốn sách đủ ngưỡng có buổi ra mắt tại Trạm.</span></div>
-          <div className="tile"><i><Icon n="books" /></i><b>Sách độc bản</b><span>Các đầu sách độc quyền chỉ có ở Trạm và trên Hub.</span></div>
+      <section className="block tint" id="khoi-xuong"><div className="wrap hm-split">
+        <figure className="hm-fig"><img src={bookstory.founder.photo} alt="Studio ghi hình Book Story" loading="lazy" /><figcaption>Studio ghi hình Book Story Podcast</figcaption></figure>
+        <div className="hm-lead">
+          <p className="eyebrow">Ai khởi xướng</p>
+          <h2>Alpha Books và ông {bookstory.founder.name}</h2>
+          <p>Book Story do Alpha Books khởi xướng, với người dẫn chuyện là ông <b>{bookstory.founder.name}</b>, Chủ tịch Alpha Books. {alpha.intro}</p>
+          <div className="hm-stats">{alpha.stats.map((s) => <div key={s.t}><b>{s.n}</b><span>{s.t}</span></div>)}</div>
         </div>
       </div>
       <div className="wrap eco">
-        <p className="eyebrow" style={{ color: 'var(--muted)', margin: 0 }}>Hệ sinh thái đồng hành</p>
+        <p className="eyebrow" style={{ color: 'var(--muted)', margin: 0 }}>Hệ sinh thái Alpha Books</p>
         <div className="logos">{eco.map((e) => (
           <div key={e.name} className="logo-tile" title={e.name}>
             {e.logo ? <img src={e.logo} alt={e.name} loading="lazy" /> : <span className="wm"><b>{e.name}</b><small>{e.sub}</small></span>}
@@ -109,29 +86,116 @@ export default function Home() {
         ))}</div>
       </div></section>
 
-      <section className="block dn-band-wrap"><div className="wrap">
-        <a className="dn-band" href="/doanh-nghiep">
-          <div className="db-copy">
-            <p className="eyebrow" style={{ color: '#FF7A80' }}>Dành cho doanh nghiệp</p>
-            <h2>Quà tặng tri thức, talk riêng với tác giả, đồng hành xuất bản</h2>
-            <p>Sách in logo, lời đề tặng từ 50 bản; mời tác giả trò chuyện cùng đội ngũ; tài trợ để một cuốn sách ra&nbsp;đời.</p>
-            <span className="btn">Xem giải pháp doanh nghiệp</span>
-          </div>
-          <div className="db-pics"><img src="/img/dn/qua-tang-1.jpg" alt="" /><img src="/img/dn/talk.jpg" alt="" /></div>
-        </a>
+      <section className="block" id="san-pham"><div className="wrap">
+        <p className="eyebrow">Sản phẩm</p>
+        <h2>Podcast và sách</h2>
+        <div className="hm-prods">
+          {products.map((p) => (
+            <a key={p.href} href={p.href} className="card hm-prod"><i><Icon n={p.icon} /></i><h3>{p.t}</h3><p>{p.d}</p><span className="hm-more">{p.cta} →</span></a>
+          ))}
+        </div>
       </div></section>
 
-      <section className="block tint" id="hoi-dap"><div className="wrap" style={{ maxWidth: 860 }}>
+      <section className="block dark" id="dich-vu"><div className="wrap">
+        <div className="hm-head">
+          <div><p className="eyebrow">Dịch vụ xuất bản</p><h2 style={{ margin: 0 }}>Từ ý tưởng đến cuốn sách trên kệ, trong 3 tháng</h2></div>
+          <a className="btn" href="/dich-vu">Xem chi tiết dịch vụ</a>
+        </div>
+        <div className="hm-svcs">
+          {services.map((s) => (
+            <div key={s.id} className="card hm-svc"><i><Icon n={s.icon} /></i><h3>{s.name}</h3><p className="muted">{s.lead}</p>
+              <ul>{s.items.slice(0, 3).map((x) => <li key={x}><Icon n="check" size={16} />{x}</li>)}</ul></div>
+          ))}
+        </div>
+      </div></section>
+
+      <section className="block" id="doi-ngu"><div className="wrap">
+        <p className="eyebrow">Đội ngũ chuyên gia</p>
+        <h2>Người đồng hành cùng tác giả</h2>
+        <div className="hm-team">
+          <div className="card hm-person lead"><img src="/img/dn/talk.jpg" alt={`Ông ${bookstory.founder.name}`} loading="lazy" /><div><b>{bookstory.founder.name}</b><span>{bookstory.founder.role}</span></div></div>
+          <div className="card hm-person lead"><div className="hm-ico"><Icon n="pen" /></div><div><b>Trung tâm Tư vấn &amp; Hợp tác xuất bản</b><span>Biên tập viên, người chắp bút, thiết kế và truyền thông của Alpha Books. Phản hồi bản thảo trong tối đa 7 ngày.</span></div></div>
+        </div>
+        <h3 className="hm-sub">Chuyên gia khách mời trên Book Story Podcast</h3>
+        <div className="hm-guests">
+          {guests.map((g) => (
+            <div key={g.name} className="hm-guest"><img src={g.photo} alt={g.name} loading="lazy" /><b>{g.name}</b><span>{g.role}</span><small>Tập {g.ep}</small></div>
+          ))}
+        </div>
+      </div></section>
+
+      <section className="block tint" id="da-xuat-ban"><div className="wrap">
+        <div className="hm-head">
+          <div><p className="eyebrow">Những cuốn sách đã xuất bản</p><h2 style={{ margin: 0 }}>Tác giả đã cùng Alpha Books ra sách</h2></div>
+          <a href="/sach" style={{ fontWeight: 600 }}>Xem {htxb.length} đầu sách →</a>
+        </div>
+        <div className="hm-hl">
+          {highlights.map((h) => {
+            const b = h.book && getHtxb(h.book);
+            const Tag = b ? 'a' : 'div';
+            return (
+              <Tag key={h.who} className="card hm-hlc" {...(b ? { href: `/sach/${b.slug}` } : {})}>
+                <b className="hm-copies">{h.copies}</b><span className="hm-who">{h.who}</span><span className="muted">{h.role}</span>
+                {b && <span className="hm-more">{b.title} →</span>}
+              </Tag>
+            );
+          })}
+        </div>
+        <div className="hm-shelf">
+          {shelf.map((b) => <a key={b.slug} href={`/sach/${b.slug}`} title={b.title}><img src={b.cover} alt={`Bìa sách ${b.title}`} loading="lazy" /></a>)}
+        </div>
+        <div className="hm-awards">
+          <p className="eyebrow">Giải thưởng của Alpha Books</p>
+          <ul>{alpha.awards.map((a) => <li key={a}><Icon n="star" size={16} />{a}</li>)}</ul>
+        </div>
+      </div></section>
+
+      <section className="block" id="bao-chi"><div className="wrap">
+        <p className="eyebrow">Báo chí nói gì</p>
+        <h2>Tác giả Book Story trên báo chí</h2>
+        <div className="hm-press">
+          {pressAll.map((p) => (
+            <a key={p.url} href={p.url} target="_blank" rel="noopener noreferrer" className="card hm-pr">
+              <span className="hm-outlet">{p.outlet}{p.date ? ` · ${p.date}` : ''}</span>
+              <b>{p.title}</b>
+              <span className="muted">{p.type} · {p.who}</span>
+            </a>
+          ))}
+        </div>
+      </div></section>
+
+      <section className="block tint" id="khach-hang"><div className="wrap">
+        <p className="eyebrow">Khách hàng nói gì</p>
+        <h2>Tác giả kể về hành trình làm sách</h2>
+        <div className="hm-voices">
+          {voices.map((v) => (
+            <figure key={v.who} className="card hm-voice">
+              <blockquote>“{v.q}”</blockquote>
+              <figcaption><img src={v.photo} alt={v.who} loading="lazy" /><span><b>{v.who}</b><small>{v.role}</small><small className="muted">{v.src}</small></span></figcaption>
+            </figure>
+          ))}
+        </div>
+      </div></section>
+
+      <section className="block dark"><div className="wrap">
+        <h2>Bốn gói đặt trước</h2>
+        <p className="muted" style={{ marginTop: 0 }}>Giá và quyền lợi cụ thể do từng cuốn sách quy định. Cá nhân hay doanh nghiệp đều chọn chung các gói này.</p>
+        <div className="packs packs4">
+          <div className="pack"><i><Icon n="bookmark" /></i><h3>Gói Tiêu chuẩn</h3><ul><li><Icon n="check" size={16} />Sách in lần đầu</li><li><Icon n="check" size={16} />Bookmark Book Story</li></ul></div>
+          <div className="pack hot"><span className="pk-badge">Được chọn nhiều</span><i><Icon n="pen" /></i><h3>Gói Tri kỷ</h3><ul><li><Icon n="check" size={16} />Sách có chữ ký tác giả, đánh số</li><li><Icon n="check" size={16} />In tên người đặt trước ở trang cuối</li></ul></div>
+          <div className="pack"><i><Icon n="users" /></i><h3>Gói Đồng hành</h3><ul><li><Icon n="check" size={16} />Toàn bộ quyền lợi Gói Tri kỷ</li><li><Icon n="check" size={16} />Vé buổi trò chuyện riêng với tác giả</li></ul></div>
+          <div className="pack"><i><Icon n="gift" /></i><h3>Gói Đặc biệt</h3><ul><li><Icon n="check" size={16} />Từ 50 bản, in logo hoặc lời đề tặng</li><li><Icon n="check" size={16} />Talk riêng 45–60 phút với tác giả</li></ul><a href="/dich-vu#goi-dac-biet" className="hm-more" style={{ color: '#FF9A9E' }}>Xem quyền lợi →</a></div>
+        </div>
+      </div></section>
+
+      <section className="block" id="hoi-dap"><div className="wrap" style={{ maxWidth: 860 }}>
         <h2>Hỏi đáp</h2>
-        <details><summary>Đặt trước khác gì mua sách thông thường?</summary><p>Sách chỉ được in khi đủ số bản đặt trước. Bạn là một trong những người giúp cuốn sách ra đời, và được hưởng quyền lợi riêng theo gói.</p></details>
-        <details><summary>Khi nào tôi nhận được sách?</summary><p>Thời gian dự kiến được ghi trên trang của từng cuốn sách. Bạn sẽ nhận thông báo ở từng mốc: đạt ngưỡng, vào in, sẵn sàng giao.</p></details>
-        <details><summary>Nếu sách không đủ số bản đặt trước thì sao?</summary><p>Chính sách xử lý đơn đang được Alpha Books hoàn thiện và sẽ công bố trước khi nhận thanh toán.</p></details>
-        <details><summary>Tôi thanh toán thế nào?</summary><p>Ở bản demo, Alpha Books liên hệ xác nhận đơn và hướng dẫn thanh toán. Thanh toán trực tuyến sẽ có ở bản chính thức.</p></details>
+        {faq.map(([q, a]) => <details key={q}><summary>{q}</summary><p>{a}</p></details>)}
       </div></section>
 
       <section className="block cta"><div className="wrap" style={{ display: 'flex', flexWrap: 'wrap', gap: 24, alignItems: 'center', justifyContent: 'space-between' }}>
-        <div style={{ flex: '1 1 480px' }}><h2>Bạn có một bản thảo?</h2><p style={{ margin: 0, fontSize: 17 }}>Biên tập, xuất bản, lên sóng Book Story Podcast, mở đặt trước và ra mắt tại Trạm BookStory – trong một lộ&nbsp;trình.</p></div>
-        <a className="btn" href="/gui-ban-thao">Gửi bản thảo của bạn</a>
+        <div style={{ flex: '1 1 480px' }}><h2>Bạn có một câu chuyện đáng thành sách?</h2><p style={{ margin: 0, fontSize: 17 }}>Gửi bản thảo hoặc chỉ một ý tưởng. Alpha Books phản hồi trong tối đa 7&nbsp;ngày.</p></div>
+        <a className="btn" href="/gui-ban-thao">Gửi bản thảo hoặc ý tưởng</a>
       </div></section>
       <Foot />
     </>

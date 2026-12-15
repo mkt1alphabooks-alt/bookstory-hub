@@ -23,7 +23,7 @@ export async function POST(req) {
   const address = clean(b.address, 300);
   if (!tier || !pickup) return NextResponse.json({ error: 'Vui lòng chọn gói và nơi nhận.' }, { status: 400 });
   if (!name || !/^[0-9 +.]{9,15}$/.test(phone)) return NextResponse.json({ error: 'Vui lòng nhập họ tên và số điện thoại hợp lệ.' }, { status: 400 });
-  if (!(quantity >= 1 && quantity <= 500)) return NextResponse.json({ error: 'Số lượng từ 1 đến 500.' }, { status: 400 });
+  if (!(quantity >= 1 && quantity <= 5000)) return NextResponse.json({ error: "Số lượng từ 1 đến 5.000." }, { status: 400 });
   if (pickup.id === 'giao-tan-nha' && !address) return NextResponse.json({ error: 'Vui lòng nhập địa chỉ nhận sách.' }, { status: 400 });
 
   const id = randomBytes(4).toString('hex');
@@ -60,7 +60,7 @@ async function bookOrder(b) {
   const pickup = BOOK_PICKUP.includes(b.pickup) ? b.pickup : null;
   if (!pickup) return NextResponse.json({ error: 'Vui lòng chọn nơi nhận sách.' }, { status: 400 });
   if (!name || !/^[0-9 +.]{9,15}$/.test(phone)) return NextResponse.json({ error: 'Vui lòng nhập họ tên và số điện thoại hợp lệ.' }, { status: 400 });
-  if (!(quantity >= 1 && quantity <= 500)) return NextResponse.json({ error: 'Số lượng từ 1 đến 500.' }, { status: 400 });
+  if (!(quantity >= 1 && quantity <= 5000)) return NextResponse.json({ error: "Số lượng từ 1 đến 5.000." }, { status: 400 });
   if (pickup === 'giao-tan-nha' && !address) return NextResponse.json({ error: 'Vui lòng nhập địa chỉ nhận sách.' }, { status: 400 });
   const id = randomBytes(4).toString('hex');
   const rec = {

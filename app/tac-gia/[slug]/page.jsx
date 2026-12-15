@@ -1,7 +1,6 @@
 import { notFound } from 'next/navigation';
 import { Top, Foot } from '../../_chrome';
 import Icon from '../../Icon';
-import B2BForm from '../../B2BForm';
 import NotifyForm from '../../NotifyForm';
 import { getAuthor } from '@/data/authors';
 import { getProfile, getMail, getFollowers, worksOf, SOCIALS } from '@/lib/profile';
@@ -27,6 +26,7 @@ export default async function AuthorProfile({ params }) {
   const { slug } = await params;
   const a = getAuthor(slug);
   if (!a) notFound();
+  const special = a.tiers.find((t) => t.special);
   const [p, mail, fol, copies] = await Promise.all([getProfile(slug), getMail(slug), getFollowers(slug), getOrderedCopies(slug)]);
   const { campaign, others } = worksOf(a);
   const wall = mail.filter((m) => m.mode === 'cong-khai' && m.approved && !m.hidden);
@@ -57,7 +57,7 @@ export default async function AuthorProfile({ params }) {
             {p.quote && <blockquote className="ap-quote">“{p.quote}”</blockquote>}
             <div className="ap-cta">
               <a className="btn" href="#theo-doi">Theo dõi tác giả</a>
-              <a className="btn btn-ghost" href="#tai-tro"><Icon n="gift" size={18} /> Tài trợ tủ sách</a>
+              <a className="btn btn-ghost" href="#goi-dac-biet"><Icon n="gift" size={18} /> Gói Đặc biệt</a>
               <a className="btn btn-ghost" href="#hop-thu"><Icon n="mail" size={18} /> Gửi thư cho tác giả</a>
             </div>
           </div>
@@ -161,18 +161,18 @@ export default async function AuthorProfile({ params }) {
           </div>
         </div></section>
 
-        <section className="block" id="tai-tro"><div className="wrap ap-grid2 ap-top">
+        <section className="block" id="goi-dac-biet"><div className="wrap ap-grid2 ap-top">
           <div className="panel ap-panel">
-            <h2 className="panel-h">Tài trợ lan tỏa cuốn sách của {a.name}</h2>
+            <h2 className="panel-h">Lan tỏa cuốn sách của {a.name}</h2>
             <ul className="ap-ways">
               <li><i><Icon n="books" /></i><div><b>Tủ sách cộng đồng</b><span>Tặng 20, 50, 100 cuốn hoặc số lượng tuỳ chọn cho trường học, thư viện bạn chỉ định, hoặc nhờ BookStory điều phối.</span></div></li>
-              <li><i><Icon n="printer" /></i><div><b>Đồng hành xuất bản</b><span>Góp vào việc in sách hoặc làm sách nói. Tên cá nhân, logo doanh nghiệp được ghi nhận trên trang tác giả.</span></div></li>
-              <li><i><Icon n="handshake" /></i><div><b>Đặt sách doanh nghiệp & mời talk</b><span>Mua sách làm quà tặng, mời tác giả nói chuyện nội bộ 45–60 phút.</span></div></li>
+              <li><i><Icon n="gift" /></i><div><b>Gói Đặc biệt</b><span>Cá nhân hoặc doanh nghiệp đặt từ 50 bản làm quà tặng, in logo hoặc lời đề tặng, mời tác giả talk riêng 45–60 phút.</span></div></li>
             </ul>
           </div>
           <div className="panel ap-panel">
-            <h2 className="panel-h">Gửi yêu cầu</h2>
-            <B2BForm defaultBook={a.slug} defaultTypes={['tai-tro']} sponsorTiers={a.sponsor} />
+            <h2 className="panel-h">{special?.name || 'Gói Đặc biệt'}</h2>
+            <ul className="ap-ways">{(special?.perks || []).map((x) => <li key={x}><i><Icon n="check" /></i><div><span>{x}</span></div></li>)}</ul>
+            <a className="btn" href={`/${a.slug}#dat-truoc`} style={{ marginTop: 16, display: 'inline-block' }}>Đặt Gói Đặc biệt</a>
           </div>
         </div></section>
 

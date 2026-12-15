@@ -20,7 +20,7 @@ export default function Podcasts({ highlight }) {
             <div className="pc-links">
               {p.videoUrl ? <a href={p.videoUrl} target="_blank" rel="noopener noreferrer">Xem tập {p.ep} →</a> : <span className="muted">Video sắp lên sóng</span>}
               {p.authorPage && <a href={p.authorPage}>Đặt sách →</a>}
-              {p.notify && <a href={`/sach#${p.notify}`}>Nhận thông báo →</a>}
+              {p.notify && <a href={`/gay-quy/${p.notify}`}>Ủng hộ dự án sách →</a>}
             </div>
           </div>
         </article>

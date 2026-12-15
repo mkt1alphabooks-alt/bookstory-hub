@@ -34,10 +34,10 @@ export default async function Campaigns({ showUpcoming = true }) {
         );
       })}
       {showUpcoming && upcoming.map((p) => (
-        <Card key={p.notify} href={`/sach#${p.notify}`} cover={p.cover} mock={p.coverMockup} alt={`Bìa minh hoạ sách của ${p.guest}`}
-          status="Sắp mở đặt trước" statusColor="var(--muted)" title={p.bookTitle} author={p.guest}
+        <Card key={p.notify} href={`/gay-quy/${p.notify}`} cover={p.cover} mock={p.coverMockup} alt={`Bìa minh hoạ sách của ${p.guest}`}
+          status="Đang gây quỹ" statusColor="var(--muted)" title={p.bookTitle} author={p.guest}
           meta={<>{p.bookStatus}<br />Book Story Podcast tập {p.ep}</>}
-          bottom={<span className="bc-cta">Nhận thông báo →</span>} />
+          bottom={<span className="bc-cta">Ủng hộ dự án →</span>} />
       ))}
     </div>
   );

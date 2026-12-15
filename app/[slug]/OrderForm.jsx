@@ -42,9 +42,9 @@ export default function OrderForm({ slug, tiers, pickup }) {
             <input type="radio" name="tierChoice" checked={tier === t.id} onChange={() => setTier(t.id)} />
             {t.hot && <span className="tc-badge">Được chọn nhiều</span>}
             <span className="tc-check" aria-hidden="true"><Icon n="check" size={14} /></span>
-            <i className="tc-ico"><Icon n={['bookmark', 'pen', 'users'][i] || 'books'} /></i>
+            <i className="tc-ico"><Icon n={t.special ? 'gift' : ['bookmark', 'pen', 'users'][i] || 'books'} /></i>
             <b className="tc-name">{t.name}</b>
-            <span className="tc-price">{t.price ? vnd(t.price) : 'Giá công bố sau'}</span>
+            <span className="tc-price">{t.price ? vnd(t.price) : t.special ? 'Giá theo số lượng' : 'Giá công bố sau'}</span>
             <ul>{(t.perks || [t.desc]).map((x) => <li key={x}><Icon n="check" size={15} />{x}</li>)}</ul>
             <span className="tc-cta">{tier === t.id ? 'Đã chọn' : 'Chọn gói này'}</span>
           </label>
@@ -53,7 +53,7 @@ export default function OrderForm({ slug, tiers, pickup }) {
       <label>Họ và tên *<input name="name" required maxLength={120} autoComplete="name" /></label>
       <label>Số điện thoại *<input name="phone" required type="tel" pattern="[0-9 +.]{9,15}" autoComplete="tel" /></label>
       <label>Email<input name="email" type="email" maxLength={160} autoComplete="email" /></label>
-      <label>Số lượng *<input name="quantity" type="number" min="1" max="500" defaultValue="1" required /></label>
+      <label>Số lượng *<input key={tier} name="quantity" type="number" min={tiers.find((x) => x.id === tier)?.special ? 50 : 1} max="5000" defaultValue={tiers.find((x) => x.id === tier)?.special ? 50 : 1} required /></label>
       <label className="full">Nhận sách *
         <select value={pick} onChange={(e) => setPick(e.target.value)}>
           {pickup.map((p) => <option key={p.id} value={p.id}>{p.name}</option>)}
