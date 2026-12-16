@@ -3,21 +3,23 @@ import { Top, Foot } from '../../_chrome';
 import Icon from '../../Icon';
 import NotifyForm from '../../NotifyForm';
 import { getAuthor } from '@/data/authors';
-import { getProfile, getMail, getFollowers, worksOf, SOCIALS, coverStyle } from '@/lib/profile';
+import { getProfile, getMail, getFollowers, worksOf, SOCIALS, coverStyle, canEdit } from '@/lib/profile';
+import { findPerson } from '@/lib/members';
 import { getOrderedCopies } from '@/lib/orders';
 import { FollowForm, MailForm, FormatTabs, FeedbackBtn } from './Forms';
 import PersonProfile from './PersonProfile';
 import { linksOf } from '@/data/links';
 import { SocialBar, Channels, Press, Titles } from './SocialBar';
 import { loadExtras, OpenCampaigns, Posts } from './Extras';
-import { getPerson, legacySlugs } from '@/lib/people';
+import { legacySlugs } from '@/lib/people';
 
 export const dynamic = 'force-dynamic';
 
 export async function generateMetadata({ params }) {
   const { slug } = await params;
-  const a = getAuthor(slug) || getPerson(slug);
+  const a = getAuthor(slug) || (await findPerson(slug));
   if (!a) return {};
+  if (a.member && a.status !== 'da-duyet') return { title: `${a.name} · Hồ sơ tác giả`, robots: { index: false, follow: false } };
   const p = await getProfile(slug);
   if (!getAuthor(slug)) {
     const d = `${a.name}${p.title ? `: ${String(p.title).replace(/\n+/g, ' · ')}` : ''}. Sách, bài viết, đặt trước và hộp thư độc giả trên BookStory Hub.`;
@@ -35,10 +37,12 @@ export default async function AuthorProfile({ params }) {
   const { slug } = await params;
   const a = getAuthor(slug);
   if (!a) {
-    const x = getPerson(slug);
+    const x = await findPerson(slug, { hidden: true });
     if (!x && legacySlugs[slug]) permanentRedirect(`/tac-gia/${legacySlugs[slug]}`);
     if (!x) notFound();
-    return <PersonProfile x={x} />;
+    const pending = x.member && x.status !== 'da-duyet';
+    if (pending && !(await canEdit(slug))) notFound();
+    return <PersonProfile x={x} pending={pending} />;
   }
   const special = a.tiers.find((t) => t.special);
   const [p, mail, fol, copies, ex] = await Promise.all([getProfile(slug), getMail(slug), getFollowers(slug), getOrderedCopies(slug), loadExtras(slug)]);

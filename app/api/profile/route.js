@@ -10,7 +10,7 @@ const okImg = (v, max) => (typeof v === 'string' && /^data:image\/(webp|jpeg|png
 export async function POST(req) {
   const b = await req.json().catch(() => null);
   const slug = String(b?.slug || '');
-  if (!isAuthorSlug(slug)) return NextResponse.json({ error: 'Không tìm thấy tác giả.' }, { status: 404 });
+  if (!(await isAuthorSlug(slug))) return NextResponse.json({ error: 'Không tìm thấy tác giả.' }, { status: 404 });
   const u = await canEdit(slug);
   if (!u) return NextResponse.json({ error: 'Bạn cần đăng nhập đúng tài khoản để sửa hồ sơ này.' }, { status: 401 });
   const prev = await getProfile(slug);

@@ -16,7 +16,7 @@ export async function POST(req) {
       request: req, body,
       onBeforeGenerateToken: async (pathname, clientPayload) => {
         const { slug } = JSON.parse(clientPayload || '{}');
-        if (!isAuthorSlug(slug) || !(await canEdit(slug))) throw new Error('Bạn cần đăng nhập đúng tài khoản tác giả.');
+        if (!(await isAuthorSlug(slug)) || !(await canEdit(slug))) throw new Error('Bạn cần đăng nhập đúng tài khoản tác giả.');
         if (!pathname.startsWith(mediaPrefix(slug)) || pathname.includes('..')) throw new Error('Đường dẫn không hợp lệ.');
         const isVideo = /\.(mp4|webm|mov)$/i.test(pathname);
         return {
@@ -37,7 +37,7 @@ export async function POST(req) {
 async function localUpload(req) {
   const fd = await req.formData().catch(() => null);
   const file = fd?.get('file'); const slug = String(fd?.get('slug') || '');
-  if (!file || !isAuthorSlug(slug) || !(await canEdit(slug))) return NextResponse.json({ error: 'Bạn cần đăng nhập đúng tài khoản tác giả.' }, { status: 401 });
+  if (!file || !(await isAuthorSlug(slug)) || !(await canEdit(slug))) return NextResponse.json({ error: 'Bạn cần đăng nhập đúng tài khoản tác giả.' }, { status: 401 });
   const ext = EXT[file.type];
   const isVideo = VIDEO_TYPES.includes(file.type);
   if (!ext || file.size > (isVideo ? MAX_VIDEO : MAX_IMAGE)) return NextResponse.json({ error: 'File không đúng định dạng hoặc quá lớn.' }, { status: 400 });

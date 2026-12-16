@@ -9,7 +9,7 @@ const clip = (v, n) => String(v ?? '').trim().slice(0, n);
 export async function POST(req) {
   const b = await req.json().catch(() => null);
   const slug = String(b?.slug || '');
-  if (!isAuthorSlug(slug)) return NextResponse.json({ error: 'Không tìm thấy tác giả.' }, { status: 404 });
+  if (!(await isAuthorSlug(slug))) return NextResponse.json({ error: 'Không tìm thấy tác giả.' }, { status: 404 });
   const now = new Date().toISOString();
   if (b.action) {
     const u = await canEdit(slug);

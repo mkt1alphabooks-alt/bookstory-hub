@@ -85,3 +85,21 @@ export function Act({ email, active }) {
     </span>
   );
 }
+
+// Duyệt, ẩn hồ sơ tác giả tự đăng ký.
+export function MemberAct({ slug, status }) {
+  const router = useRouter();
+  const [busy, setBusy] = useState(false);
+  async function set(s) {
+    setBusy(true);
+    await fetch('/api/members', { method: 'PATCH', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ slug, status: s }) }).catch(() => null);
+    setBusy(false); router.refresh();
+  }
+  return (
+    <div style={{ display: 'flex', gap: 6, flexWrap: 'wrap' }}>
+      {status !== 'da-duyet' && <button type="button" className="btn btn-sm" disabled={busy} onClick={() => set('da-duyet')}>Duyệt</button>}
+      {status !== 'an' && <button type="button" className="btn btn-ghost btn-sm" disabled={busy} onClick={() => set('an')}>Ẩn</button>}
+      {status === 'an' && <button type="button" className="btn btn-ghost btn-sm" disabled={busy} onClick={() => set('cho-duyet')}>Bỏ ẩn</button>}
+    </div>
+  );
+}

@@ -1,3 +1,4 @@
+import { getAuthor } from '@/data/authors';
 import { NextResponse } from 'next/server';
 import { canEdit, isAuthorSlug } from '@/lib/profile';
 import { saveRecord, newId } from '@/lib/store';
@@ -15,7 +16,7 @@ export async function GET(req) {
 }
 
 async function guard(slug) {
-  if (!isAuthorSlug(slug)) return [null, NextResponse.json({ error: 'Không tìm thấy tác giả.' }, { status: 404 })];
+  if (!(await isAuthorSlug(slug))) return [null, NextResponse.json({ error: 'Không tìm thấy tác giả.' }, { status: 404 })];
   const u = await canEdit(slug);
   if (!u) return [null, NextResponse.json({ error: 'Bạn cần đăng nhập đúng tài khoản tác giả.' }, { status: 401 })];
   return [u, null];
@@ -27,6 +28,7 @@ export async function POST(req) {
   const [u, err] = await guard(slug); if (err) return err;
   const kind = CAMPAIGN_KINDS[b.kind] ? b.kind : null;
   const person = getPerson(slug);
+  if (!person && !getAuthor(slug)) return NextResponse.json({ error: 'Đặt trước in sách dành cho tác giả đang làm sách cùng Alpha Books. Liên hệ htxb@alphabooks.vn để bắt đầu.' }, { status: 403 });
   const book = kind === 'tai-ban' ? String(b.book || '') : null;
   if (!kind) return NextResponse.json({ error: 'Chọn loại đặt trước.' }, { status: 400 });
   if (kind === 'tai-ban' && !(person?.books || []).includes(book)) return NextResponse.json({ error: 'Chọn một cuốn sách của bạn để tái bản.' }, { status: 400 });

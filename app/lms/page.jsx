@@ -5,7 +5,7 @@ import { currentUser, endSession } from '@/lib/session';
 import { ROLES, accounts } from '@/lib/accounts';
 import { MODULES, modulesFor } from '@/lib/modules';
 import { authors, getAuthor } from '@/data/authors';
-import { getPerson } from '@/lib/people';
+import { findPerson } from '@/lib/members';
 
 export const dynamic = 'force-dynamic';
 export const metadata = { title: 'Khu làm việc', robots: { index: false, follow: false } };
@@ -21,8 +21,8 @@ export default async function LMS() {
   if (!u) redirect('/dang-nhap?next=/lms');
   const role = ROLES[u.role];
   const mine = u.slug ? getAuthor(u.slug) : null;
-  const person = u.slug ? getPerson(u.slug) : null;
-  const mods = modulesFor(u.role).filter((m) => !(m.href?.startsWith('own:') && !mine) && !(m.id === 'mat-khau' && !u.email));
+  const person = u.slug ? await findPerson(u.slug, { hidden: true }) : null;
+  const mods = modulesFor(u.role).filter((m) => !(m.href?.startsWith('own:') && !mine) && !(m.id === 'mat-khau' && !u.email) && !(m.id === 'dat-truoc-tg' && person?.member));
   const href = (m) => (m.href?.startsWith('own:') ? `/${u.slug}${m.href.slice(4)}` : m.href === 'pub:' ? `/tac-gia/${u.slug}` : m.href);
   const cover = mine?.book.cover || person?.cover;
 
@@ -40,6 +40,9 @@ export default async function LMS() {
         </div>
       </div></section>
 
+      {person?.member && person.status !== 'da-duyet' && (
+        <div className="ap-pending"><div className="wrap"><b>Chào mừng bạn đến BookStory Hub.</b> Hồ sơ đang chờ Alpha Books duyệt, sau đó sẽ hiện trong danh sách tác giả. Trong lúc chờ, hãy <a href="/lms/ho-so">thêm ảnh, tiểu sử</a> và <a href="/lms/bai-viet">đăng bài đầu tiên</a>.</div></div>
+      )}
       <section className="block"><div className="wrap">
         <h2 className="panel-h">Phần việc của bạn</h2>
         <div className="lms-grid">

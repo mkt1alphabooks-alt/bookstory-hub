@@ -21,7 +21,9 @@ export default async function AuthorPreorder({ searchParams }) {
       <LmsHead eyebrow="Khu làm việc · Đặt trước & tái bản" title={c.name} sub="Tự mở đợt đặt trước cho sách mới hoặc tái bản sách đã hết. Đủ 50–100 cuốn là in, không cần bỏ vốn in 1.000 cuốn." {...c} path="/lms/dat-truoc" />
       <div className="dash">
         <section className="block"><div className="wrap ap-grid2 ap-top">
-          <div className="panel ap-panel"><h2 className="panel-h">Mở đợt đặt trước mới</h2><NewCampaign slug={c.slug} books={books.map((b) => ({ slug: b.slug, title: b.title }))} /></div>
+          <div className="panel ap-panel"><h2 className="panel-h">Mở đợt đặt trước mới</h2>{c.person?.member
+            ? <p className="muted">Đặt trước in sách dành cho tác giả đang làm sách cùng Alpha Books. Nếu bạn có bản thảo, hãy <a href="/gui-ban-thao">gửi bản thảo</a> hoặc viết cho <a href="mailto:htxb@alphabooks.vn">htxb@alphabooks.vn</a> để bắt đầu.</p>
+            : <NewCampaign slug={c.slug} books={books.map((b) => ({ slug: b.slug, title: b.title }))} />}</div>
           <div className="panel ap-panel">
             <h2 className="panel-h">Các đợt của bạn ({cs.length})</h2>
             {cs.length === 0 ? <p className="muted">Chưa có đợt nào.</p> : cs.map((x) => {

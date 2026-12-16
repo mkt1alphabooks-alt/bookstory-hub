@@ -14,6 +14,7 @@ export default function LmsHead({ eyebrow, title, sub, slug, staff, options, pat
         <a href={`/lms/ho-so${staff ? `?tg=${slug}` : ''}`}><Icon n="pen" size={16} /> Hồ sơ</a>
         <a href={`/lms/bai-viet${staff ? `?tg=${slug}` : ''}`}><Icon n="list" size={16} /> Bài viết</a>
         <a href={`/lms/dat-truoc${staff ? `?tg=${slug}` : ''}`}><Icon n="printer" size={16} /> Đặt trước & tái bản</a>
+        <a href="/lms/cong-dong"><Icon n="users" size={16} /> Tường tác giả khác</a>
         <a href={`/tac-gia/${slug}`} target="_blank" rel="noopener noreferrer"><Icon n="bookopen" size={16} /> Trang công khai</a>
         <a href="/lms"><Icon n="list" size={16} /> Khu làm việc</a>
       </nav>

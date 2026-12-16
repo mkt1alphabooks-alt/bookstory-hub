@@ -87,8 +87,7 @@ export function Press({ links = [], name }) {
   const split = (t) => { const k = t.indexOf(':'); return k > 0 && k < 30 ? [t.slice(0, k).trim(), t.slice(k + 1).trim()] : [host('https://' + t), t]; };
   return (
     <section className="block pr-wrap" id="bao-chi"><div className="wrap">
-      <p className="eyebrow">Báo chí nói về tác giả</p>
-      <h2 className="pr-h">{name} trên báo chí</h2>
+      <h2 className="pr-h">Báo chí nói về tác giả</h2>
       <ul className="pr-grid">{items.map((l, i) => {
         const [outlet, head] = split(l.t);
         return (

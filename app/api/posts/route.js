@@ -7,7 +7,7 @@ import { cleanMedia } from '@/lib/media';
 const clip = (v, n) => String(v ?? '').trim().slice(0, n);
 
 async function guard(slug) {
-  if (!isAuthorSlug(slug)) return [null, NextResponse.json({ error: 'Không tìm thấy tác giả.' }, { status: 404 })];
+  if (!(await isAuthorSlug(slug))) return [null, NextResponse.json({ error: 'Không tìm thấy tác giả.' }, { status: 404 })];
   const u = await canEdit(slug);
   if (!u) return [null, NextResponse.json({ error: 'Bạn cần đăng nhập đúng tài khoản tác giả.' }, { status: 401 })];
   return [u, null];

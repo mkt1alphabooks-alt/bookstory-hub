@@ -4,7 +4,8 @@ import Icon from '../../Icon';
 import { currentUser } from '@/lib/session';
 import { authors, getAuthor } from '@/data/authors';
 import { getProfile, getMail, getFollowers, canEdit, isAuthorSlug } from '@/lib/profile';
-import { people, getPerson } from '@/lib/people';
+import { people } from '@/lib/people';
+import { findPerson } from '@/lib/members';
 import { getOrderedCopies } from '@/lib/orders';
 import { ProfileEditor, MailMod } from './Editor';
 
@@ -15,10 +16,10 @@ export default async function ProfileAdmin({ searchParams }) {
   const u = await currentUser();
   if (!u) redirect('/dang-nhap?next=/lms/ho-so');
   const sp = await searchParams;
-  const slug = u.role === 'tac-gia' ? u.slug : (isAuthorSlug(sp?.tg) ? sp.tg : authors[0].slug);
+  const slug = u.role === 'tac-gia' ? u.slug : ((await isAuthorSlug(sp?.tg)) ? sp.tg : authors[0].slug);
   if (!(await canEdit(slug))) redirect('/lms');
   const a = getAuthor(slug);
-  const name = a?.name || getPerson(slug)?.name;
+  const name = a?.name || (await findPerson(slug, { hidden: true }))?.name;
   const [p, mails, fol, copies] = await Promise.all([getProfile(slug), getMail(slug), getFollowers(slug), a ? getOrderedCopies(slug) : null]);
   const nCho = mails.filter((m) => m.mode === 'cong-khai' && !m.approved && !m.hidden).length;
   const pub = `/tac-gia/${slug}`;

@@ -40,7 +40,7 @@ export default async function Login({ searchParams }) {
         </div>
         <div className="login-form">
           <h2>Đăng nhập</h2>
-          <p className="muted" style={{ marginTop: 0 }}>Tài khoản do Alpha Books cấp.</p>
+          <p className="muted" style={{ marginTop: 0 }}>Dùng tài khoản Alpha Books cấp hoặc tài khoản bạn tự đăng ký.</p>
           <form action={login} style={{ display: 'grid', gap: 14 }}>
             <input type="hidden" name="next" value={next} />
             <label>Email hoặc tên đăng nhập<input name="u" required autoComplete="username" autoCapitalize="none" spellCheck={false} /></label>
@@ -49,6 +49,7 @@ export default async function Login({ searchParams }) {
             <button className="btn">Đăng nhập</button>
           </form>
           <p className="note">Quên mật khẩu? Nhắn Alpha Books để được cấp lại.</p>
+          <p className="note" style={{ marginTop: 6 }}>Bạn là tác giả nhưng chưa có tài khoản? <a href="/dang-ky-tac-gia">Tự đăng ký hồ sơ tác giả</a></p>
         </div>
       </div></section>
       <Foot />

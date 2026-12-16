@@ -2,34 +2,51 @@ import { Top, Foot } from '../_chrome';
 import Icon from '../Icon';
 import Directory from './Directory';
 import { people, booksOf } from '@/lib/people';
+import { listMembers } from '@/lib/members';
+import { getProfile } from '@/lib/profile';
 import { TOPICS } from '@/data/htxb';
 
+export const dynamic = 'force-dynamic';
 export const metadata = { title: 'Tác giả', description: 'Danh sách tác giả trên BookStory Hub: hồ sơ, sách đã xuất bản, bài viết và các đợt đặt trước.' };
 
-export default function Authors() {
+const line = (t) => String(t || '').split(/\n+/).map((x) => x.trim()).filter(Boolean).join(' · ');
+
+export default async function Authors() {
   const list = people.map((p) => ({
-    slug: p.slug, name: p.name, alias: p.alias || '', title: String(p.title || '').split(/\n+/).filter(Boolean).join(' · '), photo: p.photo || null, cover: p.cover || null,
-    n: p.books.length, topics: p.topics, podcast: p.podcast?.ep || null, bookTitles: booksOf(p).map((b) => b.title).join(' '),
+    slug: p.slug, name: p.name, alias: p.alias || '', title: line(p.title), photo: p.photo || null, cover: p.cover || null,
+    n: p.books.length, topics: p.topics, podcast: p.podcast?.ep || null, bookTitles: booksOf(p).map((b) => b.title).join(' '), member: false, ownBook: '',
   }));
+  const members = (await listMembers().catch(() => [])).filter((m) => m.status === 'da-duyet');
+  for (const m of members) {
+    const pr = await getProfile(m.slug).catch(() => null);
+    list.push({ slug: m.slug, name: m.name, alias: '', title: line(pr?.title || m.title), photo: pr?.avatar || null, cover: null, n: 0, topics: [], podcast: null, bookTitles: m.book || '', member: true, ownBook: m.book || '' });
+  }
+  const faces = list.filter((p) => p.photo).slice(0, 12);
   return (
     <>
       <Top />
       <section className="hero dir-hero"><div className="wrap">
         <div className="copy">
           <p className="eyebrow">Tác giả BookStory Hub</p>
-          <h1>{people.length} tác giả, mỗi người một câu&nbsp;chuyện</h1>
-          <p className="lead">Tác giả đã xuất bản cùng Alpha Books và khách mời Book Story Podcast. Mở hồ sơ để đọc tiểu sử, bài viết, đặt sách có chữ ký hoặc gửi thư cho tác giả.</p>
+          <h1>{list.length} tác giả, mỗi người một câu&nbsp;chuyện</h1>
+          <p className="lead">Tác giả Alpha Books, khách mời Book Story Podcast và tác giả cộng đồng. Mở hồ sơ để đọc tiểu sử, bài viết, đặt sách có chữ ký hoặc gửi thư cho tác giả.</p>
+          {faces.length > 0 && <div className="dir-faces" aria-label="Một số tác giả">
+            {faces.map((p) => <a key={p.slug} href={`/tac-gia/${p.slug}`} title={p.name}><img src={p.photo} alt={p.name} /></a>)}
+            <span>và {list.length - faces.length} tác giả khác</span>
+          </div>}
         </div>
         <aside className="dir-login">
           <i><Icon n="pen" /></i>
           <b>Bạn là tác giả?</b>
-          <span>Đăng nhập bằng email Alpha Books cấp để sửa hồ sơ, đăng bài, tự mở đặt trước hoặc tái bản từ 50–100 cuốn.</span>
-          <a className="btn" href="/dang-nhap?next=/lms">Đăng nhập tác giả</a>
-          <a href="/gui-ban-thao" style={{ color: '#FF9A9E', fontWeight: 600, fontSize: 14 }}>Chưa có sách? Gửi bản thảo →</a>
+          <span>Có tài khoản Alpha Books cấp: đăng nhập để sửa hồ sơ, đăng bài, mở đặt trước. Chưa có: tự đăng ký hồ sơ miễn phí, Book Story duyệt rồi hiện công khai.</span>
+          <div className="dir-cta">
+            <a className="btn" href="/dang-nhap?next=/lms">Đăng nhập</a>
+            <a className="btn btn-ghost dir-ghost" href="/dang-ky-tac-gia">Tự đăng ký hồ sơ</a>
+          </div>
         </aside>
       </div></section>
-      <section className="block"><div className="wrap">
-        <Directory list={list} topics={TOPICS} />
+      <section className="block dir-main"><div className="wrap">
+        <Directory list={list} topics={TOPICS} hasMembers={members.length > 0} />
       </div></section>
       <Foot />
     </>

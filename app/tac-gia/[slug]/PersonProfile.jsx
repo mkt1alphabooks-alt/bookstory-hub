@@ -13,7 +13,7 @@ const yt = (u) => { const m = /(?:youtu\.be\/|v=|shorts\/|embed\/)([\w-]{11})/.e
 const fmtDate = (s) => new Date(s).toLocaleDateString('vi-VN', { timeZone: 'Asia/Bangkok' });
 
 // Hồ sơ công khai cho mọi tác giả trong danh bạ (tác giả HTXB, khách mời podcast).
-export default async function PersonProfile({ x }) {
+export default async function PersonProfile({ x, pending = false }) {
   const slug = x.slug;
   const [p, mail, fol, ex] = await Promise.all([getProfile(slug), getMail(slug), getFollowers(slug), loadExtras(slug)]);
   const books = booksOf(x);
@@ -21,7 +21,7 @@ export default async function PersonProfile({ x }) {
   const socials = SOCIALS.filter(([k]) => p.socials?.[k]);
   const links = linksOf(slug);
   const video = yt(p.video);
-  const badges = [books.length ? `${books.length} cuốn sách cùng Alpha Books` : null, x.podcast ? `Khách mời Book Story Podcast tập ${x.podcast.ep}` : null, ex.open.length ? 'Đang mở đặt trước' : null].filter(Boolean);
+  const badges = [x.member ? 'Tác giả cộng đồng BookStory Hub' : null, x.ownBook ? `Sách: ${x.ownBook}` : null, books.length ? `${books.length} cuốn sách cùng Alpha Books` : null, x.podcast ? `Khách mời Book Story Podcast tập ${x.podcast.ep}` : null, ex.open.length ? 'Đang mở đặt trước' : null].filter(Boolean);
   const counters = [
     { n: books.length, t: 'đầu sách' },
     { n: ex.posts.length, t: 'bài viết' },
@@ -32,6 +32,7 @@ export default async function PersonProfile({ x }) {
   return (
     <>
       <Top />
+      {pending && <div className="ap-pending"><div className="wrap"><b>Hồ sơ đang chờ Alpha Books duyệt.</b> Chỉ bạn và Alpha Books thấy trang này. Trong lúc chờ, hãy <a href="/lms/ho-so">thêm ảnh, tiểu sử</a> và <a href="/lms/bai-viet">đăng bài đầu tiên</a>.</div></div>}
       <section className="ap-hero">
         <div className={`ap-cover${p.cover && p.cover === x.cover ? ' soft' : ''}`}>{p.cover ? <img src={p.cover} alt="" style={p.cover === x.cover ? undefined : coverStyle(p)} /> : null}</div>
         <div className="wrap ap-id">
