@@ -1914,3 +1914,20 @@ p,.lead,li{text-wrap:pretty}
 .fb-pg img{display:block;width:100%;height:100%;object-fit:fill;user-select:none;-webkit-user-drag:none;pointer-events:none}
 .bk-reader{overflow-x:clip}
 .cart-empty .ico{display:block;margin:0 auto 6px}
+/* Chọn tác giả (quản trị) */
+.apk{margin-top:18px;max-width:760px}
+.apk-l{display:block;font-size:13px;color:rgba(255,255,255,.7);margin-bottom:6px}
+.apk-l b{color:#fff}
+.apk-row{display:flex;gap:10px;flex-wrap:wrap}
+.apk-row input{flex:1 1 260px;min-width:0;border-radius:10px;border:1px solid rgba(255,255,255,.25);padding:10px 14px;font:inherit;background:#fff;color:var(--ink)}
+.apk-row .btn{color:#fff;border-color:rgba(255,255,255,.35);padding:9px 16px}
+.apk-az{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.apk-az button{min-width:34px;height:32px;padding:0 9px;border-radius:8px;border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.05);color:#fff;font:inherit;font-size:13px;font-weight:700;cursor:pointer}
+.apk-az button:hover{border-color:var(--red)}
+.apk-az button.on{background:var(--red);border-color:var(--red)}
+.apk-list{list-style:none;margin:10px 0 0;padding:8px;max-height:260px;overflow:auto;display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:4px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.15);border-radius:12px}
+.apk-list a{display:block;padding:8px 10px;border-radius:8px;color:#fff;text-decoration:none;overflow-wrap:break-word}
+.apk-list a:hover{background:rgba(255,255,255,.1)}
+.apk-list a.on{background:var(--red)}
+.apk-none{padding:8px 10px;color:rgba(255,255,255,.7)}
+.ed-cover{width:100%;max-width:100%}

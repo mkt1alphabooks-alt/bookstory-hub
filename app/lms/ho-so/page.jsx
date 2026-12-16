@@ -1,3 +1,4 @@
+import AuthorPicker from '../AuthorPicker';
 import { redirect } from 'next/navigation';
 import { Top, Foot } from '../../_chrome';
 import Icon from '../../Icon';
@@ -42,7 +43,7 @@ export default async function ProfileAdmin({ searchParams }) {
           </div>
         </div>
         {u.role !== 'tac-gia' && (
-          <form className="ed-pick" method="get"><label>Tác giả<select name="tg" defaultValue={slug}>{people.map((x) => <option key={x.slug} value={x.slug}>{x.name}</option>)}</select></label><button className="btn btn-ghost">Mở</button></form>
+          <AuthorPicker options={people} slug={slug} path="/lms/ho-so" />
         )}
         <ul className="ap-counters">{stats.map((s) => <li key={s.t}><b>{s.n}</b><span>{s.t}</span></li>)}</ul>
         <nav className="ed-tabs">

@@ -1,4 +1,5 @@
 import Icon from '../Icon';
+import AuthorPicker from './AuthorPicker';
 
 // Đầu trang chung cho các phần việc của tác giả trong LMS.
 export default function LmsHead({ eyebrow, title, sub, slug, staff, options, path }) {
@@ -8,7 +9,7 @@ export default function LmsHead({ eyebrow, title, sub, slug, staff, options, pat
       <h1 className="dh-title">{title}</h1>
       {sub && <p className="dh-sub">{sub}</p>}
       {staff && options && (
-        <form className="ed-pick" method="get" action={path}><label>Tác giả<select name="tg" defaultValue={slug}>{options.map((x) => <option key={x.slug} value={x.slug}>{x.name}</option>)}</select></label><button className="btn btn-ghost">Mở</button></form>
+        <AuthorPicker options={options} slug={slug} path={path} />
       )}
       <nav className="ed-tabs">
         <a href={`/lms/ho-so${staff ? `?tg=${slug}` : ''}`}><Icon n="pen" size={16} /> Hồ sơ</a>
