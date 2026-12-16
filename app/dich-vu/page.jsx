@@ -1,6 +1,7 @@
 import { Top, Foot } from '../_chrome';
 import Icon from '../Icon';
-import { alpha, services, journey, highlights, register } from '@/data/site';
+import { alpha, services, journey, register, projects, experts, voices } from '@/data/site';
+import { getHtxb } from '@/data/htxb';
 import { authors } from '@/data/authors';
 
 export const metadata = { title: 'Dịch vụ xuất bản', description: 'Chắp bút, biên tập, thiết kế, xin giấy phép, in ấn, phân phối, truyền thông và số hoá tri thức cùng Alpha Books.' };
@@ -20,8 +21,14 @@ export default function Services() {
             <a className="btn btn-ghost" href="#goi-dac-biet" style={{ color: '#fff' }}>Gói Đặc biệt</a>
           </div>
         </div>
-        <div className="media"><img src="/img/tram/studio.jpg" alt="Studio ghi hình Book Story" width="1200" height="900" /></div>
+        <div className="media sv-roll" aria-hidden="true">
+          {[0, 1].map((c) => {
+            const col = projects.filter((_, i) => i % 2 === c);
+            return <div key={c} className={`sv-roll-col${c ? ' rev' : ''}`}><div className="sv-roll-track">{[...col, ...col].map((p, i) => <img key={i} src={`/img/bs/p-${p.img}.webp`} alt="" />)}</div></div>;
+          })}
+        </div>
       </div></section>
+      <div className="sv-ticker" aria-hidden="true"><div>{[0, 1].map((k) => <span key={k}>{projects.map((p) => <em key={p.img}>{p.title}<i>·</i></em>)}</span>)}</div></div>
 
       <section className="block" id="dich-vu"><div className="wrap">
         <p className="eyebrow">4 nhóm dịch vụ</p>
@@ -47,11 +54,52 @@ export default function Services() {
         <div className="hm-stats" style={{ marginTop: 30 }}>{alpha.stats.map((s) => <div key={s.t} style={{ borderColor: '#FF7A80' }}><b style={{ color: '#fff' }}>{s.n}</b><span style={{ color: '#E3D6D6' }}>{s.t}</span></div>)}</div>
       </div></section>
 
+      <section className="block sv-proj" id="du-an"><div className="wrap">
+        <div className="hm-head">
+          <div><p className="eyebrow">Dự án tiêu biểu</p><h2 style={{ margin: 0 }}>{projects.length} cuốn sách, {projects.length} câu chuyện đã thành hình</h2></div>
+          <a href="https://bookstory.alphabooks.vn/" target="_blank" rel="noopener noreferrer" style={{ fontWeight: 600 }}>Nguồn: bookstory.alphabooks.vn →</a>
+        </div>
+        <p className="hm-intro">Hồi ký, tự truyện, sách chuyên môn của cá nhân, chuyên gia, doanh nhân và tổ chức, do Alpha Books, Omega+ và Sống thực hiện. Rê chuột hoặc chạm vào để dừng, bấm vào sách để xem chi tiết.</p>
+      </div>
+        <div className="sv-loop" tabIndex={0} aria-label="Dự án sách tiêu biểu, tự chạy vòng">
+          <div className="sv-loop-track">
+            {[0, 1].map((k) => projects.map((p) => {
+              const bk = p.book && getHtxb(p.book);
+              const Tag = bk ? 'a' : 'article';
+              return (
+                <Tag key={`${k}-${p.img}`} className="sv-pj" aria-hidden={k ? 'true' : undefined} {...(bk ? { href: `/sach/${bk.slug}`, tabIndex: k ? -1 : undefined } : {})}>
+                  <div className="sv-pj-img"><img src={`/img/bs/p-${p.img}.webp`} alt={k ? '' : `${p.title} – ${p.who}`} loading="lazy" /><span>{p.tag}</span></div>
+                  <div className="sv-pj-body">
+                    <small>{p.pub}</small>
+                    <h3>{p.title}</h3>
+                    <b>{p.who}</b>
+                    <span className="muted">{p.role}</span>
+                    {p.award && <span className="hm-pj-award"><Icon n="star" size={14} />{p.award}</span>}
+                  </div>
+                </Tag>
+              );
+            }))}
+          </div>
+        </div>
+      </section>
+
+      <section className="block tint sv-team"><div className="wrap">
+        <p className="eyebrow">Người đọc và tư vấn dự án của bạn</p>
+        <h2>Lãnh đạo ba thương hiệu sách đồng hành cùng tác giả</h2>
+        <div className="sv-team-grid">
+          {experts.map((e) => (
+            <div key={e.name} className="sv-tm"><img src={e.photo} alt={e.name} loading="lazy" /><div><b>{e.name}</b><span className="sv-tm-role">{e.role}</span><p className="muted">{e.d}</p></div></div>
+          ))}
+        </div>
+      </div></section>
+
       <section className="block"><div className="wrap">
-        <p className="eyebrow">Dự án tiêu biểu</p>
-        <h2>Sách của cá nhân, chuyên gia, doanh nhân và tổ chức</h2>
-        <div className="hm-hl" style={{ marginTop: 22 }}>
-          {highlights.map((h) => <div key={h.who} className="card hm-hlc"><b className="hm-btitle">{h.title}</b><span className="hm-who">{h.who}</span><span className="muted">{h.role}</span>{h.copies && <span className="hm-note"><b>{h.copies}</b></span>}</div>)}
+        <p className="eyebrow">Tác giả nói gì</p>
+        <h2>Làm sách cùng Alpha Books</h2>
+        <div className="sv-voices">
+          {voices.slice(0, 3).map((v) => (
+            <figure key={v.who} className="sv-vc"><blockquote>“{v.q}”</blockquote><figcaption><img src={v.photo} alt={v.who} loading="lazy" /><span><b>{v.who}</b><small className="muted">{v.role}</small></span></figcaption></figure>
+          ))}
         </div>
       </div></section>
 
