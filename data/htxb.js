@@ -6207,15 +6207,16 @@ export const htxb = [
   "sub": "",
   "author": "Giang Đinh",
   "translator": "",
-  "price": null,
-  "pages": "",
-  "size": "",
-  "form": "",
-  "nxb": "",
+  "price": 149000,
+  "pages": "256",
+  "size": "14.5x20.5",
+  "form": "Bìa mềm tay gấp",
+  "nxb": "Thế giới",
   "isbn": "",
-  "month": null,
+  "month": 1,
   "year": 2025,
-  "cover": "",
+  "cover": "/img/htxb/phien-ban-toi-tot-nhat.webp",
+  "buy": "https://www.alphabooks.vn/phien-ban-toi-tot-nhat",
   "sample": "https://drive.google.com/file/d/1b7M9jfaczAzMlqoJYhl_VFCo6foLgZNW/view",
   "desc": [
    "Phiên bản tôi tốt nhất, được tinh chỉnh từ cuốn Lợi thế đàn bà, đổi mới và bổ sung rất nhiều nội dung giá trị, dù vẫn bám vào những câu chuyện, bài học xoay quanh người phụ nữ, nhưng nó không hẳn chỉ dành riêng cho phụ nữ.",
@@ -6229,13 +6230,7 @@ export const htxb = [
   ],
   "bio": [
    "Sinh năm 1986, sở hữu cộng đồng dành cho phụ nữ với 26.000 thành viên và hàng trăm nghìn lượt theo dõi trên mạng xã hội. Với khát vọng giúp phụ nữ thay đổi, chạm đến hạnh phúc thực sự, Giang Đinh đã dùng thái độ tích cực để gieo những hạt giống đẹp đẽ qua các cuốn sách. Bởi chị tin rằng, chỉ bằng cách thay đổi tư duy, thay đổi thái độ sống, bất kỳ ai trong chúng ta cũng có cơ hội làm chủ cuộc đời theo cách bản thân mong muốn.",
-   "Đồng tác giả của hai cuốn sách:",
-   "Vợ, chồng và người thứ ba",
-   "Lợi thế đàn bà (đã bán 2.000 bản)",
-   "THÔNG TIN CƠ BẢN",
-   "Số trang: 256",
-   "Bìa: mềm tay gấp",
-   "Khổ sách: 14.5x20.5 cm"
+   "Đồng tác giả của hai cuốn sách: Vợ, chồng và người thứ ba & Lợi thế đàn bà (đã bán 2.000 bản)."
   ],
   "highlights": [
    "Là một coach chuyên nghiệp, chuyên gia tâm lý tư vấn cho phụ nữ, Giang Đinh – với khát khao thay đổi tư duy của hàng triệu phụ nữ, đã giúp cho họ bước ra khỏi lối mòn trong suy nghĩ: Đàn bà là khổ, giúp phụ nữ hướng đến hạnh phúc tự thân, dám lựa chọn những điều tốt đẹp nhất cho cuộc đời",
