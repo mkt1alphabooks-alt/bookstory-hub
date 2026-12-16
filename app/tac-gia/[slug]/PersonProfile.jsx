@@ -70,7 +70,7 @@ export default async function PersonProfile({ x }) {
         </div></section>
 
         <OpenCampaigns slug={slug} open={ex.open} />
-        <Posts posts={ex.posts} name={x.name} />
+        <Posts posts={ex.posts} name={x.name} slug={slug} reacts={ex.reacts} photo={p.avatar} />
 
         {books.length > 0 && <section className="block" id="tac-pham"><div className="wrap">
           <h2 className="panel-h">Sách của {x.name}</h2>

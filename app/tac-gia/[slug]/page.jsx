@@ -103,7 +103,7 @@ export default async function AuthorProfile({ params }) {
         </div></section>
 
         <OpenCampaigns slug={slug} open={ex.open} />
-        <Posts posts={ex.posts} name={a.name} />
+        <Posts posts={ex.posts} name={a.name} slug={slug} reacts={ex.reacts} photo={p.avatar} />
 
         <section className="block" id="tac-pham"><div className="wrap">
           <h2 className="panel-h">Tác phẩm</h2>

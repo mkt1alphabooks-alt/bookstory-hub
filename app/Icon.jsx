@@ -29,6 +29,9 @@ const P = {
   chart: 'M3 3v18h18 M7 15l4-4 3 3 6-6',
   list: 'M9 6h12 M9 12h12 M9 18h12 M4 6h.01 M4 12h.01 M4 18h.01',
   shield: 'M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z',
+  image: 'M3 5h18v14H3V5Z M3 16l5-5 4 4 3-3 6 6 M15.5 9h.01',
+  video: 'M3 6h13v12H3V6Z M16 10l5-3v10l-5-3',
+  smile: 'M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20Z M8 14s1.5 2 4 2 4-2 4-2 M9 9h.01 M15 9h.01',
 };
 
 export default function Icon({ n, size = 22, className = '' }) {
