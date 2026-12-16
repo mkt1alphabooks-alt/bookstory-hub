@@ -1,3 +1,4 @@
+import CartLink from './CartLink';
 const links = [
   ['/#gioi-thieu', 'Giới thiệu'],
   ['/podcast', 'Podcast'],
@@ -16,6 +17,7 @@ export function Top({ right }) {
           <a className="brand" href="/"><img src="/img/logo.png" alt="BookStory" width="137" height="40" /><span>HUB</span></a>
           <nav className="nav">
             {links.map(([h, t]) => <a key={h} href={h}>{t}</a>)}
+            <CartLink />
             {right ?? <a className="nav-login" href="/lms">Đăng nhập</a>}
           </nav>
         </div>

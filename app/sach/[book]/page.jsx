@@ -1,7 +1,6 @@
 import { notFound } from 'next/navigation';
 import { Top, Foot } from '../../_chrome';
 import Icon from '../../Icon';
-import BookOrder from './BookOrder';
 import { htxb, getHtxb, TOPICS } from '@/data/htxb';
 import { authorLinks } from '@/data/site';
 import { personSlugOf, getPerson } from '@/lib/people';
@@ -9,6 +8,8 @@ import { linksOf } from '@/data/links';
 import BookCampaign from './BookCampaign';
 import FlipBook from './FlipBook';
 import ReaderCta from './ReaderCta';
+import AddToCart from './AddToCart';
+import ReadMore from './ReadMore';
 
 export const dynamicParams = false;
 export function generateStaticParams() { return htxb.map((b) => ({ book: b.slug })); }
@@ -43,6 +44,7 @@ export default async function Book({ params }) {
   const ps = personSlugOf(b.author);
   const person = ps ? getPerson(ps) : null;
   const links = person ? linksOf(person.slug) : (authorLinks[b.author] || []);
+  const cartItem = { slug: b.slug, title: b.title, cover: b.cover || '', price: b.price || null, author: b.author || '' };
   const moreTitle = byAuthor.length ? `Sách khác của ${b.author}` : `Cùng chủ đề ${TOPICS[b.topic]}`;
   return (
     <>
@@ -58,10 +60,8 @@ export default async function Book({ params }) {
           {b.author && <p className="bk-by"><a href={person ? `/tac-gia/${person.slug}` : '#tac-gia'} style={{ color: 'inherit' }}>{b.author}</a></p>}
           {b.award && <p className="bk-award"><Icon n="star" size={16} />{b.award}</p>}
           <p className="bk-price">{b.price ? vnd(b.price) : 'Giá: liên hệ'}</p>
-          <div className="bk-cta">
-            <a className="btn" href="#dat-sach">Đặt sách</a>
-            {b.sample && <a className="btn bk-ghost" href={embedOf(b.sample) ? '#doc-thu' : b.sample} {...(embedOf(b.sample) ? {} : { target: '_blank', rel: 'noopener noreferrer' })}>Đọc thử</a>}
-          </div>
+          <AddToCart book={cartItem} />
+          {b.sample && <p className="bk-try"><a href={embedOf(b.sample) ? '#doc-thu' : b.sample} {...(embedOf(b.sample) ? {} : { target: '_blank', rel: 'noopener noreferrer' })}><Icon n="bookopen" size={18} />Đọc thử vài trang đầu</a></p>}
           <dl className="bk-facts">{facts.map(([k, v]) => <div key={k}><dt>{k}</dt><dd>{v}</dd></div>)}</dl>
         </div>
       </div></section>
@@ -84,19 +84,25 @@ export default async function Book({ params }) {
       </div></section>}
 
       <section className="block"><div className="wrap bk-main">
-        <div className="bk-col">
+        <div className="bk-col"><ReadMore>
           {b.desc.length > 0 && <div className="bk-sec"><h2>Giới thiệu sách</h2>{b.desc.map((p, i) => <p key={i}>{p}</p>)}</div>}
           {b.highlights.length > 0 && <div className="bk-sec"><h2>Điểm nổi bật</h2><List items={b.highlights} /></div>}
           {b.readers.length > 0 && <div className="bk-sec"><h2>Cuốn sách dành cho ai</h2><List items={b.readers} /></div>}
           {b.quotes.length > 0 && <div className="bk-sec"><h2>Trích đoạn</h2>{b.quotes.map((q, i) => <blockquote key={i} className="bk-q">{q}</blockquote>)}</div>}
           {b.desc.length === 0 && <p className="muted">Thông tin chi tiết về cuốn sách đang được cập nhật.</p>}
-        </div>
+        </ReadMore></div>
         <aside className="bk-side" id="dat-sach">
           <div className="card">
             <p className="eyebrow">Đặt sách</p>
             <h3 style={{ marginBottom: 14 }}>{b.title}</h3>
+            <p className="bk-side-p">{b.price ? vnd(b.price) : 'Giá: liên hệ'}</p>
             <BookCampaign book={b.slug} />
-            <BookOrder slug={b.slug} price={b.price} />
+            <AddToCart book={cartItem} compact />
+            <ul className="bk-perks">
+              <li><Icon n="truck" size={18} />Giao tận nhà hoặc nhận tại Trạm BookStory Hà&nbsp;Nội, TP.HCM</li>
+              <li><Icon n="cart" size={18} />Chọn nhiều cuốn vào giỏ, đặt một lần</li>
+              <li><Icon n="chat" size={18} />Alpha Books gọi xác nhận đơn và hướng dẫn thanh toán</li>
+            </ul>
           </div>
         </aside>
       </div></section>

@@ -103,7 +103,7 @@ export default async function Admin({ searchParams }) {
           <tbody>
             {bookOrders.length === 0 && <tr><td colSpan={9} className="muted">Chưa có đơn.</td></tr>}
             {bookOrders.map((r) => (
-              <tr key={r.id}><td>{r.code}</td><td style={{ whiteSpace: 'nowrap' }}>{fmt(r.createdAt)}</td><td><a href={`/sach/${r.book}`}>{r.title}</a></td><td>{r.quantity}</td><td>{r.price ? (r.price * r.quantity).toLocaleString('vi-VN') + ' đ' : 'Liên hệ'}</td><td>{r.name}</td><td>{r.phone}<br />{r.email}</td><td>{PICK[r.pickup]}{r.address ? `: ${r.address}` : ''}</td><td>{r.note}</td></tr>
+              <tr key={r.id}><td>{r.code}</td><td style={{ whiteSpace: 'nowrap' }}>{fmt(r.createdAt)}</td><td>{(r.items || [{ book: r.book, title: r.title, quantity: r.quantity }]).map((x) => <div key={x.book}><a href={`/sach/${x.book}`}>{x.title}</a>{r.items ? ` × ${x.quantity}` : ''}</div>)}</td><td>{r.quantity}</td><td>{r.items ? (r.total ? r.total.toLocaleString('vi-VN') + ' đ' : 'Liên hệ') : (r.price ? (r.price * r.quantity).toLocaleString('vi-VN') + ' đ' : 'Liên hệ')}</td><td>{r.name}</td><td>{r.phone}<br />{r.email}</td><td>{PICK[r.pickup]}{r.address ? `: ${r.address}` : ''}</td><td>{r.note}</td></tr>
             ))}
           </tbody>
         </table></div>

@@ -26,7 +26,7 @@ export default function FlipBook({ pdf, fallback, title }) {
 
   useEffect(() => {
     if (!seen) return undefined;
-    let dead = false; let pf = null;
+    let dead = false; let pf = null; const urls = [];
     (async () => {
       try {
         const pdfjs = await import('pdfjs-dist');
@@ -35,7 +35,8 @@ export default function FlipBook({ pdf, fallback, title }) {
         const n = Math.min(doc.numPages, 60);
         const first = await doc.getPage(1);
         const vp0 = first.getViewport({ scale: 1 });
-        const W = 700; const ratio = vp0.height / vp0.width; setRatio(ratio);
+        // Vẽ trang theo độ phân giải màn hình (kể cả khi xem toàn màn hình) để chữ không mờ.
+        const W = Math.min(1600, Math.max(1000, Math.round((screen.width > 700 ? screen.width / 2 : screen.width) * (window.devicePixelRatio || 1)))); const ratio = vp0.height / vp0.width; setRatio(ratio);
         const imgs = [];
         const draw = async (k) => {
           const p = k === 1 ? first : await doc.getPage(k);
@@ -43,7 +44,12 @@ export default function FlipBook({ pdf, fallback, title }) {
           const c = document.createElement('canvas'); c.width = Math.round(vp.width); c.height = Math.round(vp.height);
           const ctx = c.getContext('2d'); ctx.fillStyle = '#fff'; ctx.fillRect(0, 0, c.width, c.height);
           await p.render({ canvasContext: ctx, viewport: vp }).promise;
-          return c.toDataURL('image/jpeg', 0.82);
+          const blob = await new Promise((ok) => c.toBlob(ok, 'image/jpeg', 0.92));
+          const url = URL.createObjectURL(blob); urls.push(url);
+          // Mỗi trang là một ảnh độ phân giải cao; trình duyệt tự thu nhỏ nên chữ sắc nét (không vẽ lại lên canvas).
+          const el = document.createElement('div'); el.className = 'fb-pg';
+          const im = document.createElement('img'); im.src = url; im.alt = `Trang ${k}`; im.decoding = 'async'; el.appendChild(im);
+          return el;
         };
         setProg([0, n]);
         const startAt = Math.min(n, 8);
@@ -54,18 +60,18 @@ export default function FlipBook({ pdf, fallback, title }) {
           width: 500, height: Math.round(500 * ratio), size: 'stretch', minWidth: 240, maxWidth: 900, minHeight: 320, maxHeight: 1400,
           showCover: true, usePortrait: true, mobileScrollSupport: true, maxShadowOpacity: 0.45, flippingTime: 900, autoSize: true,
         });
-        pf.loadFromImages(imgs);
+        pf.loadFromHTML(imgs);
         pf.on('flip', (e) => setPage(e.data));
         pf.on('changeState', (e) => { if (e.data === 'user_fold') setAuto(false); });
         book.current = pf; setCount(n); setState('ready');
         for (let k = startAt + 1; k <= n; k++) { if (dead) return; imgs.push(await draw(k)); setProg([k, n]); }
-        if (n > startAt && !dead) { const at = pf.getCurrentPageIndex(); pf.updateFromImages([...imgs]); if (at > 0) pf.turnToPage(at); setCount(pf.getPageCount()); }
+        if (n > startAt && !dead) { pf.updateFromHtml(imgs.map((el) => el)); setCount(pf.getPageCount()); }
       } catch (e) {
         console.error('flipbook', e);
         if (!dead) setState('fail');
       }
     })();
-    return () => { dead = true; try { pf?.destroy(); } catch {} book.current = null; };
+    return () => { dead = true; try { pf?.destroy(); } catch {} book.current = null; urls.forEach((u) => URL.revokeObjectURL(u)); };
   }, [seen, pdf]);
 
   // Tự lật mỗi 3,5 giây khi đang hiện trên màn hình; đến trang cuối thì dừng.
