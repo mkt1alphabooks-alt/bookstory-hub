@@ -1465,7 +1465,8 @@ table.perm td.yes svg{display:block;margin:0 auto}
 .pf-av-i{display:grid;place-items:center;background:var(--ink);color:#fff;font-weight:700;font-size:18px}
 .pf-body p{margin:0 0 10px;font-size:16px;line-height:1.7;overflow-wrap:break-word;white-space:pre-line}
 .pf-body p:last-child{margin-bottom:0}
-details.pf-body summary{list-style:none;cursor:pointer;font-size:16px;line-height:1.7}
+details.pf-body summary{display:block;list-style:none;cursor:pointer;font-size:16px;line-height:1.7}
+details.pf-body summary::after{content:none!important;display:none!important}
 details.pf-body summary::-webkit-details-marker{display:none}
 .pf-more{display:block;color:var(--red);font-weight:600;margin-top:4px}
 details.pf-body[open] summary{display:none}
