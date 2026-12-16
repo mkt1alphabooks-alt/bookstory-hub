@@ -59,7 +59,7 @@ export default function FlipBook({ pdf, fallback, title }) {
         pf.on('changeState', (e) => { if (e.data === 'user_fold') setAuto(false); });
         book.current = pf; setCount(n); setState('ready');
         for (let k = startAt + 1; k <= n; k++) { if (dead) return; imgs.push(await draw(k)); setProg([k, n]); }
-        if (n > startAt && !dead) { pf.updateFromImages([...imgs]); setCount(pf.getPageCount()); }
+        if (n > startAt && !dead) { const at = pf.getCurrentPageIndex(); pf.updateFromImages([...imgs]); if (at > 0) pf.turnToPage(at); setCount(pf.getPageCount()); }
       } catch (e) {
         console.error('flipbook', e);
         if (!dead) setState('fail');
