@@ -67,6 +67,12 @@ export function NewPost({ slug, local = false }) {
     });
   }
   const remove = (key) => setItems((cur) => cur.filter((x) => x.key !== key));
+  // Đổi thứ tự: kéo thả trên máy tính, nút mũi tên trên điện thoại.
+  const move = (from, to) => setItems((cur) => {
+    if (to < 0 || to >= cur.length || from === to) return cur;
+    const next = [...cur]; const [x] = next.splice(from, 1); next.splice(to, 0, x); return next;
+  });
+  const [drag, setDrag] = useState(null);
   const setPct = (key, pct) => setItems((cur) => cur.map((x) => (x.key === key ? { ...x, pct } : x)));
 
   async function submit(e) {
@@ -100,12 +106,21 @@ export function NewPost({ slug, local = false }) {
     <form className="ap-form cp-form" onSubmit={submit}>
       <label className="cp-text"><span className="sr">Nội dung</span><textarea name="body" rows={5} maxLength={6000} placeholder="Bạn muốn chia sẻ điều gì với độc giả hôm nay?" /></label>
       {items.length > 0 && (
-        <div className="cp-media">{items.map((it) => (
-          <figure key={it.key} className="cp-thumb">
-            {it.type === 'image' ? <img src={it.preview} alt="Ảnh chuẩn bị đăng" /> : <video src={it.preview} muted playsInline preload="metadata" />}
+        <div className="cp-media">{items.map((it, i) => (
+          <figure key={it.key} className={`cp-thumb${drag === i ? ' dragging' : ''}`} draggable={!busy && items.length > 1}
+            onDragStart={(e) => { setDrag(i); e.dataTransfer.effectAllowed = 'move'; }}
+            onDragOver={(e) => { if (drag !== null) e.preventDefault(); }}
+            onDrop={(e) => { e.preventDefault(); if (drag !== null) move(drag, i); setDrag(null); }}
+            onDragEnd={() => setDrag(null)}>
+            {it.type === 'image' ? <img src={it.preview} alt={`Ảnh thứ ${i + 1}`} draggable={false} /> : <video src={it.preview} muted playsInline preload="metadata" />}
+            <span className="cp-num">{i + 1}</span>
             {it.type === 'video' && <span className="cp-tag">Video</span>}
             {busy && <span className="cp-pct"><i style={{ width: `${it.pct}%` }} /></span>}
             {!busy && <button type="button" className="cp-x" aria-label="Bỏ file này" onClick={() => remove(it.key)}>×</button>}
+            {!busy && items.length > 1 && <span className="cp-mv">
+              <button type="button" aria-label={`Đưa file ${i + 1} lên trước`} disabled={i === 0} onClick={() => move(i, i - 1)}>‹</button>
+              <button type="button" aria-label={`Đưa file ${i + 1} ra sau`} disabled={i === items.length - 1} onClick={() => move(i, i + 1)}>›</button>
+            </span>}
           </figure>
         ))}</div>
       )}
@@ -116,7 +131,7 @@ export function NewPost({ slug, local = false }) {
         <input ref={imgIn} type="file" accept="image/*" multiple hidden onChange={(e) => { addFiles(e.target.files, 'image'); e.target.value = ''; }} />
         <input ref={vidIn} type="file" accept="video/mp4,video/webm,video/quicktime" hidden onChange={(e) => { addFiles(e.target.files, 'video'); e.target.value = ''; }} />
       </div>
-      <p className="muted cp-hint">Tối đa {MAX_IMAGES} ảnh và 1 video (MP4, WebM, MOV, tối đa {MAX_VIDEO_MB} MB) mỗi bài. Ảnh được tự thu nhỏ trước khi tải lên.</p>
+      <p className="muted cp-hint">Tối đa {MAX_IMAGES} ảnh và 1 video (MP4, WebM, MOV, tối đa {MAX_VIDEO_MB} MB) mỗi bài. Kéo thả ảnh hoặc bấm ‹ › để đổi thứ tự; ảnh số 1 hiện to nhất. Ảnh được tự thu nhỏ trước khi tải lên.</p>
       <div hidden={!more} className="cp-more">
         <label>Loại bài<select name="kind" defaultValue="bai-viet">{Object.entries(KINDS).map(([k, v]) => <option key={k} value={k}>{v}</option>)}</select></label>
         <label>Tiêu đề <small>Không bắt buộc</small><input name="title" maxLength={140} /></label>
