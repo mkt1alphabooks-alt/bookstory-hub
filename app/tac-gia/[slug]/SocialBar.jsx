@@ -76,6 +76,11 @@ export function Channels({ socials = {}, links = [], name }) {
 }
 
 // Báo chí nói về tác giả: tách riêng, trình bày như mẩu báo cắt.
+const PRESS_LOGO = {
+  'baodautu.vn': 'baodautu.webp', 'reatimes.vn': 'reatimes.webp', 'vtcnews.vn': 'vtcnews.webp', 'tienphong.vn': 'tienphong.webp',
+  'nhandan.vn': 'nhandan.webp', 'baoquocte.vn': 'baoquocte.webp', 'theleader.vn': 'theleader.png', 'znews.vn': 'znews.png', 'doanhnhantre.vn': 'doanhnhantre.png',
+};
+
 export function Press({ links = [], name }) {
   const items = links.filter((l) => l.kind === 'bao');
   if (!items.length) return null;
@@ -89,7 +94,7 @@ export function Press({ links = [], name }) {
         return (
           <li key={l.u} style={{ '--r': `${[-1.2, 0.8, -0.5, 1.1, -0.9, 0.6][i % 6]}deg` }}>
             <a href={l.u} target="_blank" rel="noopener noreferrer" className="pr-clip">
-              <span className="pr-mast">{outlet}</span>
+              <span className="pr-mast">{PRESS_LOGO[host(l.u)] ? <img src={`/img/press-${PRESS_LOGO[host(l.u)]}`} alt={outlet} loading="lazy" /> : <b>{outlet}</b>}</span>
               <b className="pr-head">{head}</b>
               <span className="pr-src">{host(l.u)}</span>
               <span className="pr-read">Đọc bài <span aria-hidden="true">↗</span></span>

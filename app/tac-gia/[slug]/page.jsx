@@ -1,4 +1,4 @@
-import { notFound } from 'next/navigation';
+import { notFound, permanentRedirect } from 'next/navigation';
 import { Top, Foot } from '../../_chrome';
 import Icon from '../../Icon';
 import NotifyForm from '../../NotifyForm';
@@ -10,7 +10,7 @@ import PersonProfile from './PersonProfile';
 import { linksOf } from '@/data/links';
 import { SocialBar, Channels, Press, Titles } from './SocialBar';
 import { loadExtras, OpenCampaigns, Posts } from './Extras';
-import { getPerson } from '@/lib/people';
+import { getPerson, legacySlugs } from '@/lib/people';
 
 export const dynamic = 'force-dynamic';
 
@@ -36,6 +36,7 @@ export default async function AuthorProfile({ params }) {
   const a = getAuthor(slug);
   if (!a) {
     const x = getPerson(slug);
+    if (!x && legacySlugs[slug]) permanentRedirect(`/tac-gia/${legacySlugs[slug]}`);
     if (!x) notFound();
     return <PersonProfile x={x} />;
   }

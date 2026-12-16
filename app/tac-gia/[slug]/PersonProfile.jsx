@@ -1,7 +1,7 @@
 import { Top, Foot } from '../../_chrome';
 import Icon from '../../Icon';
 import { getProfile, getMail, getFollowers, SOCIALS, coverStyle } from '@/lib/profile';
-import { booksOf } from '@/lib/people';
+import { booksOf, getPerson } from '@/lib/people';
 import { linksOf } from '@/data/links';
 import { TOPICS } from '@/data/htxb';
 import { FollowForm, MailForm } from './Forms';
@@ -40,6 +40,7 @@ export default async function PersonProfile({ x }) {
             <p className="eyebrow">Hồ sơ tác giả · BookStory Hub</p>
             <h1>{x.name}</h1>
             <Titles title={p.title} />
+            {x.coauthors?.length > 0 && <p className="ap-co">Đồng tác giả: {x.coauthors.map((c, i) => { const o = getPerson(c); return o ? <span key={c}>{i > 0 && ', '}<a href={`/tac-gia/${c}`}>{o.name}</a></span> : null; })}</p>}
             {badges.length > 0 && <ul className="ap-badges">{badges.map((b) => <li key={b}><Icon n="check" size={14} /> {b}</li>)}</ul>}
             {p.quote && <blockquote className="ap-quote">“{p.quote}”</blockquote>}
             <div className="ap-cta">
