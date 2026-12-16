@@ -1714,3 +1714,4 @@ a.hm-pj:hover{transform:translateY(-4px);box-shadow:0 16px 36px rgba(20,20,20,.1
 .pr-head{font-family:Georgia,'Times New Roman',serif;font-size:19px;line-height:1.35}
 .pr-src{font-size:13px;color:var(--muted)}
 .pr-read{margin-top:auto;font-weight:700;color:var(--red);font-size:14px}
+.ap-hero{overflow-x:clip}
