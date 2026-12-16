@@ -36,8 +36,8 @@ export default async function Authors() {
       <section className="hero dir-hero"><div className="wrap">
         <div className="copy">
           <p className="eyebrow">Tác giả BookStory Hub</p>
-          <h1>Gặp những người đứng sau mỗi cuốn&nbsp;sách</h1>
-          <p className="lead">Tác giả Alpha Books, khách mời Book Story Podcast và tác giả cộng đồng. Mở hồ sơ để đọc tiểu sử, bài viết, đặt sách có chữ ký hoặc gửi thư cho tác giả.</p>
+          <h1>Gặp những người đứng&nbsp;sau mỗi cuốn&nbsp;sách</h1>
+          <p className="lead">Tác&nbsp;giả Alpha&nbsp;Books, khách&nbsp;mời Book&nbsp;Story&nbsp;Podcast và tác&nbsp;giả cộng&nbsp;đồng. Mở hồ&nbsp;sơ để đọc tiểu&nbsp;sử, bài&nbsp;viết, đặt sách có chữ&nbsp;ký hoặc gửi&nbsp;thư cho tác&nbsp;giả.</p>
           {faces.length > 0 && <div className="dir-faces" aria-label="Một số tác giả">
             {faces.map((p) => <a key={p.slug} href={`/tac-gia/${p.slug}`} title={p.name}><img src={p.photo} alt={p.name} /></a>)}
             <span>và nhiều tác giả khác</span>

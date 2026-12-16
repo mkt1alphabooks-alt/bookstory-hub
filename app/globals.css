@@ -1815,3 +1815,7 @@ a.hm-pj:hover{transform:translateY(-4px);box-shadow:0 16px 36px rgba(20,20,20,.1
 .dir-books{display:flex;flex-direction:column;gap:3px;margin-top:2px}
 .dir-books em{font-style:normal;font-size:13.5px;font-weight:600;line-height:1.4;color:var(--red);overflow-wrap:break-word;padding-left:12px;position:relative}
 .dir-books em::before{content:'';position:absolute;left:0;top:.55em;width:6px;height:6px;border-radius:1px;background:var(--red)}
+.ed label small.ed-note{justify-self:start;margin-top:2px;font-size:13px;line-height:1.5}
+.dir-hero h1,.hero h1{text-wrap:balance}
+h1,h2,h3{text-wrap:balance}
+p,.lead,li{text-wrap:pretty}
