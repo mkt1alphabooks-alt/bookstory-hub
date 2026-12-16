@@ -23,14 +23,14 @@ export default function Banners({ slides }) {
   useEffect(() => {
     if (hold || n < 2) return undefined;
     if (typeof window !== 'undefined' && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return undefined;
-    const t = setTimeout(() => go(i + 1), 6000);
+    const t = setTimeout(() => go(i + 1), 3000);
     return () => clearTimeout(t);
   }, [i, hold, n]);
   return (
     <section className="bn" aria-roledescription="carousel" aria-label="Giới thiệu nổi bật"
       onMouseEnter={() => setHold(true)} onMouseLeave={() => setHold(false)} onFocus={() => setHold(true)} onBlur={() => setHold(false)}
       onTouchStart={(e) => { x0.current = e.touches[0].clientX; setHold(true); }}
-      onTouchEnd={(e) => { const d = e.changedTouches[0].clientX - (x0.current ?? 0); if (Math.abs(d) > 40) go(i + (d < 0 ? 1 : -1)); x0.current = null; }}>
+      onTouchEnd={(e) => { const d = e.changedTouches[0].clientX - (x0.current ?? 0); if (Math.abs(d) > 40) go(i + (d < 0 ? 1 : -1)); x0.current = null; setHold(false); }}>
       <div className="bn-track" ref={track} style={{ transform: `translateX(-${i * 100}%)`, height: h ?? undefined }}>
         {slides.map((s, k) => (
           <div key={s.id} className={`bn-slide bn-${s.id}`} role="group" aria-roledescription="slide" aria-label={`${k + 1} / ${n}: ${s.label}`} aria-hidden={k !== i} inert={k !== i}>

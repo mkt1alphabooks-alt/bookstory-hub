@@ -32,6 +32,15 @@ export default function Books() {
           </div>
         </div>
       </a>) },
+    { id: 'top', label: 'TOP 10 cuốn sách của tháng', node: (
+      <div className="bn-in bn-top">
+        <div className="bn-copy">
+          <span className="bn-kicker">{top10.month}</span>
+          <h2>TOP 10 cuốn sách của tháng</h2>
+          <p className="bn-sub">{top10.note}</p>
+        </div>
+        <ol className="bn-ten">{top.filter((b) => b.cover).slice(0, 10).map((b, k) => <li key={b.slug}><a href={`/sach/${b.slug}`}><img src={b.cover} alt={`${k + 1}. ${b.title}`} width="440" height="660" /><b aria-hidden="true">{k + 1}</b></a></li>)}</ol>
+      </div>) },
     { id: 'moi', label: 'Sách mới ra mắt', node: (
       <a className="bn-in bn-new" href={`/sach/${nb.slug}`}>
         <div className="bn-copy">
@@ -43,8 +52,6 @@ export default function Books() {
         </div>
         <div className="bn-art"><img src={nb.cover} alt={`Bìa sách ${nb.title}`} width="440" height="660" /></div>
       </a>) },
-    { id: 'htxb', label: 'Dịch vụ hợp tác xuất bản', node: (
-      <a className="bn-in bn-img" href="/dich-vu"><img src="/img/banner-htxb.webp" alt="Bạn hỏi chúng tôi đáp về hợp tác xuất bản từ A–Z, trong chương trình đồng hành cùng tác giả Việt, thứ 5 hằng tuần. 311 đối tác cá nhân, 924 đối tác doanh nghiệp, tổ chức, hơn 300 tựa sách đa dạng lĩnh vực." width="1920" height="660" /><span className="bn-mcap"><b>Hợp tác xuất bản từ A–Z</b><span>Bạn hỏi, chúng tôi đáp, thứ 5 hằng tuần, trong chương trình đồng hành cùng tác giả Việt.</span><span className="btn">Tìm hiểu dịch vụ</span></span></a>) },
     { id: 'bs', label: 'Book Story', node: (
       <a className="bn-in bn-bs" href="/podcast">
         <div className="bn-copy">
@@ -55,40 +62,12 @@ export default function Books() {
         </div>
         <div className="bn-art bn-photo"><img src="/img/le-quoc-vinh-podcast.jpg" alt="Ghi hình Book Story Podcast" width="1600" height="1200" /></div>
       </a>) },
-    { id: 'top', label: 'TOP 10 cuốn sách của tháng', node: (
-      <a className="bn-in bn-top" href="#top-10">
-        <div className="bn-copy">
-          <span className="bn-kicker">{top10.month}</span>
-          <h2>TOP 10 cuốn sách của tháng</h2>
-          <span className="bn-row"><span className="btn">Xem TOP 10</span></span>
-        </div>
-        <ol className="bn-ten">{top.filter((b) => b.cover).slice(0, 10).map((b, k) => <li key={b.slug}><img src={b.cover} alt={`${k + 1}. ${b.title}`} width="440" height="660" /><b aria-hidden="true">{k + 1}</b></li>)}</ol>
-      </a>) },
   ];
   return (
     <>
       <Top />
       <h1 className="sr-only">Tủ sách Alpha Books</h1>
       <Banners slides={slides} />
-      <section className="block top10" id="top-10"><div className="wrap">
-        <div className="top10-head">
-          <div><p className="eyebrow">{top10.month}</p><h2>TOP 10 cuốn sách của tháng</h2></div>
-          <p className="note">{top10.note}</p>
-        </div>
-        <ol className="top10-list">
-          {top.map((b, i) => (
-            <li key={b.slug}>
-              <a href={`/sach/${b.slug}`}>
-                <span className="t10-n" aria-hidden="true">{i + 1}</span>
-                <span className="t10-cv"><img src={b.cover} alt={`Bìa sách ${b.title}`} loading="lazy" width="440" height="660" /></span>
-                <span className="t10-t">{b.title}</span>
-                <span className="t10-m">{TOPICS[b.topic]}</span>
-                <span className="t10-p">{b.price ? `${b.price.toLocaleString('vi-VN')} đ` : 'Giá: liên hệ'}</span>
-              </a>
-            </li>
-          ))}
-        </ol>
-      </div></section>
       <section className="block" id="danh-muc"><div className="wrap">
         <h2>Danh mục sách theo chủ đề</h2>
         <Catalog books={slim} topics={TOPICS} />

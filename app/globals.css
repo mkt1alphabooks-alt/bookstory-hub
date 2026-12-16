@@ -1847,3 +1847,5 @@ p,.lead,li{text-wrap:pretty}
 .bk-reader{padding-bottom:110px}
 @media (max-width:640px){.fb-cta{bottom:74px;right:12px;width:calc(100% - 24px);justify-content:center}.fb-cta .btn{flex:1;padding-left:10px;padding-right:10px}}
 @media (min-width:641px){.fb-cta{bottom:92px;flex-direction:column;border-radius:22px;gap:8px}.fb-cta .btn{justify-content:center;text-align:center}}
+.bn-ten a{display:block;position:relative;color:inherit;transition:transform .2s}
+.bn-ten a:hover{transform:translateY(-4px)}
