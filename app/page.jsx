@@ -3,8 +3,7 @@ import Icon from './Icon';
 import { htxb, getHtxb, TOPICS } from '@/data/htxb';
 import { top10 } from '@/data/top10';
 import { podcasts } from '@/data/podcasts';
-import { authors } from '@/data/authors';
-import { alpha, services, highlights, highlightGroups, voices, authorLinks, bookstory } from '@/data/site';
+import { alpha, services, voices, bookstory, projects, experts } from '@/data/site';
 
 export const dynamic = 'force-dynamic';
 
@@ -42,26 +41,49 @@ const bsPress = [
 ];
 
 export default function Home() {
-  const pressAll = [
-    ...authors.flatMap((a) => (a.press || []).map((p) => ({ ...p, who: a.name }))),
-    ...(authorLinks['Diễm Hằng'] || []).map((l) => ({ outlet: l.t.split(':')[0], title: l.t.split(':').slice(1).join(':').trim(), url: l.u, who: 'Diễm Hằng', type: 'Bài viết' })),
-  ];
   const guests = podcasts.map((p) => ({ name: p.guest, role: p.role, photo: `/img/g-${p.photo.split('/').pop()}`, ep: p.ep }));
   const shelf = top10.slugs.map(getHtxb).filter((b) => b && b.cover).slice(0, 10);
+  const strip = [getHtxb('sinh-nam-1972-khat-vong-song'), ...htxb.filter((b) => b.cover && b.slug !== 'sinh-nam-1972-khat-vong-song')].filter(Boolean).slice(0, 22);
+  const fan = [getHtxb('sinh-nam-1972-khat-vong-song'), ...shelf].filter((b) => b && b.cover).slice(0, 3);
   return (
     <>
       <Top right={<a className="btn" href="/sach" style={{ padding: '10px 16px' }}>Đặt sách</a>} />
-      <section className="hero"><div className="wrap">
+      <section className="hero hm-hero"><div className="wrap">
         <div className="copy">
           <p className="eyebrow">Book Story · Alpha Books</p>
-          <h1>{bookstory.slogan.replace('.', '')}<span style={{ color: '#FF6B72' }}>.</span></h1>
+          <h1 className="hm-title"><span>Ai cũng có thể</span> <em>làm tác giả</em><span style={{ color: '#FF6B72' }}>.</span></h1>
           <p className="lead">Chương trình trò chuyện về sách của Alpha Books, và là nơi câu chuyện của bạn có thể trở thành một cuốn sách: từ podcast, đặt trước, gây quỹ đến chắp bút và xuất bản.</p>
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: 12 }}>
-            <a className="btn" href="#gioi-thieu">Book Story là gì?</a>
-            <a className="btn btn-ghost" href="/dich-vu" style={{ color: '#fff' }}>Tôi muốn viết sách</a>
+            <a className="btn" href="/dich-vu">Tôi muốn viết sách</a>
+            <a className="btn btn-ghost" href="#gioi-thieu" style={{ color: '#fff' }}>Book Story là gì?</a>
           </div>
+          <ul className="hm-kpis">
+            <li><b>2005</b><span>Alpha Books thành lập</span></li>
+            <li><b>{htxb.length}</b><span>đầu sách trên Hub</span></li>
+            <li><b>7 ngày</b><span>phản hồi bản thảo</span></li>
+          </ul>
         </div>
-        <div className="media badge"><img src="/img/le-quoc-vinh-podcast.jpg" alt="Ghi hình Book Story Podcast" width="1600" height="1200" /><span className="onair"><i />Book Story Podcast</span></div>
+        <div className="hm-stage">
+          <div className="media badge"><img src="/img/le-quoc-vinh-podcast.jpg" alt="Ghi hình Book Story Podcast" width="1600" height="1200" /><span className="onair"><i />Book Story Podcast</span></div>
+          <div className="hm-fan" aria-hidden="true">{fan.map((b, i) => <img key={b.slug} src={b.cover} alt="" className={`f${i}`} />)}</div>
+        </div>
+      </div>
+      <div className="hm-strip" aria-label="Một số sách Alpha Books">
+        <div className="hm-track">{[...strip, ...strip].map((b, i) => (
+          <a key={i} href={`/sach/${b.slug}`} tabIndex={i >= strip.length ? -1 : undefined} aria-hidden={i >= strip.length ? 'true' : undefined} title={b.title}><img src={b.cover} alt={i >= strip.length ? '' : `Bìa sách ${b.title}`} loading="lazy" /></a>
+        ))}</div>
+      </div></section>
+
+      <section className="block hm-steps-wrap"><div className="wrap">
+        <p className="eyebrow">Từ câu chuyện đến cuốn sách</p>
+        <h2>Bốn bước để câu chuyện của bạn lên kệ sách</h2>
+        <ol className="hm-steps">
+          <li><b>01</b><h3>Kể câu chuyện</h3><p>Gửi ý tưởng hoặc bản thảo. Dự án phù hợp có cơ hội lên sóng Book Story cùng ông Nguyễn Cảnh Bình.</p></li>
+          <li><b>02</b><h3>Nhận đánh giá</h3><p>Lãnh đạo Alpha Books, Omega+, Sống đọc và phản hồi bản thảo trong tối đa 7 ngày làm việc.</p></li>
+          <li><b>03</b><h3>Viết và biên tập</h3><p>Tự viết hoặc chắp bút: bạn kể, biên tập viên ghi lại và viết thành sách, bạn duyệt từng chương.</p></li>
+          <li><b>04</b><h3>Ra mắt độc giả</h3><p>Đặt trước, gây quỹ, sự kiện ra mắt và phân phối qua hơn 500 nhà sách trên toàn quốc.</p></li>
+        </ol>
+        <a className="btn" href="/gui-ban-thao">Bắt đầu với bước 01</a>
       </div></section>
 
       <section className="block" id="gioi-thieu"><div className="wrap hm-split">
@@ -121,10 +143,14 @@ export default function Home() {
       <section className="block" id="doi-ngu"><div className="wrap">
         <p className="eyebrow">Đội ngũ chuyên gia</p>
         <h2>Người đồng hành cùng tác giả</h2>
-        <div className="hm-team">
-          <div className="card hm-person lead"><img src="/img/dn/talk.jpg" alt={`Ông ${bookstory.founder.name}`} loading="lazy" /><div><b>{bookstory.founder.name}</b><span>{bookstory.founder.role}</span></div></div>
-          <div className="card hm-person lead"><div className="hm-ico"><Icon n="pen" /></div><div><b>Trung tâm Tư vấn &amp; Hợp tác xuất bản</b><span>Biên tập viên, người chắp bút, thiết kế và truyền thông của Alpha Books. Phản hồi bản thảo trong tối đa 7 ngày.</span></div></div>
+        <p className="hm-intro">Dự án của bạn được đọc và tư vấn bởi lãnh đạo Alpha Books / Alpha Knowledge Group.</p>
+        <div className="hm-experts">
+          <figure className="hm-ex lead"><img src="/img/bs/nguyen-canh-binh.webp" alt={`Ông ${bookstory.founder.name}`} loading="lazy" /><figcaption><b>{bookstory.founder.name}</b><span>{bookstory.founder.role}</span><small>Gần 30 năm kinh nghiệm trong lĩnh vực xuất bản, giáo dục, văn hóa và tư vấn chiến lược.</small></figcaption></figure>
+          {experts.map((e) => (
+            <figure key={e.name} className="hm-ex"><img src={e.photo} alt={`Bà ${e.name}`} loading="lazy" /><figcaption><b>{e.name}</b><span>{e.role}</span><small>{e.d}</small></figcaption></figure>
+          ))}
         </div>
+        <div className="card hm-person lead" style={{ marginTop: 20 }}><div className="hm-ico"><Icon n="pen" /></div><div><b>Trung tâm Tư vấn &amp; Hợp tác xuất bản</b><span>Biên tập viên, người chắp bút, thiết kế và truyền thông của Alpha Books. Phản hồi bản thảo trong tối đa 7 ngày.</span></div></div>
         <h3 className="hm-sub">Chuyên gia khách mời trên Book Story Podcast</h3>
         <div className="hm-guests">
           {guests.map((g) => (
@@ -138,27 +164,28 @@ export default function Home() {
           <div><p className="eyebrow">Những cuốn sách đã xuất bản</p><h2 style={{ margin: 0 }}>Dự án sách nổi bật</h2></div>
           <a href="/sach" style={{ fontWeight: 600 }}>Xem {htxb.length} đầu sách →</a>
         </div>
-        <p className="hm-intro">Không chỉ chuyên gia, doanh nhân: Alpha Books làm sách cho mỗi cá nhân, gia đình, dòng họ và tổ chức có câu chuyện, tri thức đáng lưu giữ.</p>
-        {Object.entries(highlightGroups).map(([g, label]) => (
-          <div key={g} className="hm-hlg">
-            <h3 className="hm-sub">{label}</h3>
-            <div className="hm-hl">
-              {highlights.filter((h) => h.group === g).map((h) => {
-                const b = h.book && getHtxb(h.book);
-                const Tag = b ? 'a' : 'div';
-                return (
-                  <Tag key={h.who} className="card hm-hlc" {...(b ? { href: `/sach/${b.slug}` } : {})}>
-                    <b className="hm-btitle">{h.title}</b>
-                    <span className="hm-who">{h.who}</span>
-                    <span className="muted">{h.role}</span>
-                    {(h.copies || h.note) && <span className="hm-note">{h.copies ? <b>{h.copies}</b> : null}{h.copies && h.note ? ' · ' : ''}{h.note}</span>}
-                    {b && <span className="hm-more">Xem sách →</span>}
-                  </Tag>
-                );
-              })}
-            </div>
-          </div>
-        ))}
+        <p className="hm-intro">Từ hồi ký, tự truyện, nhật ký trải nghiệm đến sách chuyên môn: mỗi cuốn là câu chuyện của một con người, do Alpha Books, Omega+ và Sống sản xuất, phát hành. Câu chuyện của bạn có thể là cuốn tiếp theo.</p>
+        <div className="hm-projs" tabIndex={0} aria-label="Dự án sách nổi bật, cuộn ngang để xem thêm">
+          {projects.map((p) => {
+            const b = p.book && getHtxb(p.book);
+            const Tag = b ? 'a' : 'article';
+            return (
+              <Tag key={p.img} className="hm-pj" {...(b ? { href: `/sach/${b.slug}` } : {})}>
+                <div className="hm-pj-img"><img src={`/img/bs/p-${p.img}.webp`} alt={`${p.title} – ${p.who}`} loading="lazy" /></div>
+                <div className="hm-pj-body">
+                  <div className="hm-pj-tags"><span className="t1">{p.tag}</span><span className="t2">{p.pub}</span></div>
+                  <h3>{p.title}</h3>
+                  <b>{p.who}</b>
+                  <span className="muted">{p.role}</span>
+                  <p>{p.desc}</p>
+                  {p.award && <span className="hm-pj-award"><Icon n="star" size={14} />{p.award}</span>}
+                  {b && <span className="hm-more">Xem sách →</span>}
+                </div>
+              </Tag>
+            );
+          })}
+        </div>
+        <p className="hm-scrollhint">Kéo ngang để xem {projects.length} dự án</p>
         <div className="hm-shelf">
           {shelf.map((b) => <a key={b.slug} href={`/sach/${b.slug}`} title={b.title}><img src={b.cover} alt={`Bìa sách ${b.title}`} loading="lazy" /></a>)}
         </div>
@@ -176,16 +203,6 @@ export default function Home() {
             {p.logo ? <img src={p.logo} alt={p.outlet} loading="lazy" /> : <span className="wm press-wm"><b>{p.wm[0]}</b><b>{p.wm[1]}</b></span>}
           </a>
         ))}</div>
-        <h3 className="hm-sub">Tác giả Book Story trên báo chí</h3>
-        <div className="hm-press">
-          {pressAll.map((p) => (
-            <a key={p.url} href={p.url} target="_blank" rel="noopener noreferrer" className="card hm-pr">
-              <span className="hm-outlet">{p.outlet}{p.date ? ` · ${p.date}` : ''}</span>
-              <b>{p.title}</b>
-              <span className="muted">{p.type} · {p.who}</span>
-            </a>
-          ))}
-        </div>
       </div></section>
 
       <section className="block tint" id="khach-hang"><div className="wrap">

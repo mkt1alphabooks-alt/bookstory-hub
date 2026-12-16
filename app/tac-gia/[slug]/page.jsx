@@ -7,6 +7,8 @@ import { getProfile, getMail, getFollowers, worksOf, SOCIALS, coverStyle } from 
 import { getOrderedCopies } from '@/lib/orders';
 import { FollowForm, MailForm, FormatTabs, FeedbackBtn } from './Forms';
 import PersonProfile from './PersonProfile';
+import { linksOf } from '@/data/links';
+import { SocialBar, SocialList } from './SocialBar';
 import { loadExtras, OpenCampaigns, Posts } from './Extras';
 import { getPerson } from '@/lib/people';
 
@@ -71,7 +73,9 @@ export default async function AuthorProfile({ params }) {
               <a className="btn btn-ghost" href="#goi-dac-biet"><Icon n="gift" size={18} /> Gói Đặc biệt</a>
               <a className="btn btn-ghost" href="#hop-thu"><Icon n="mail" size={18} /> Gửi thư cho tác giả</a>
             </div>
+            <SocialBar socials={p.socials} links={linksOf(slug)} />
           </div>
+          <div className="ap-fan" aria-hidden="true">{[campaign, ...others].filter((b) => b.cover).slice(0, 3).map((b, i) => <img key={b.title} src={b.cover} alt="" className={`f${i}`} />)}</div>
         </div>
         <div className="wrap"><ul className="ap-counters">{counters.map((c) => <li key={c.t}><b>{c.n}</b><span>{c.t}</span></li>)}</ul></div>
       </section>
@@ -85,7 +89,7 @@ export default async function AuthorProfile({ params }) {
               <h3 className="ap-h3">Hậu trường cuốn sách</h3>
               {p.backstory.split(/\n{2,}/).map((t, i) => <p key={i}>{t}</p>)}
             </>}
-            {socials.length > 0 && <ul className="ap-social">{socials.map(([k, l]) => <li key={k}><a href={p.socials[k]} target="_blank" rel="noopener noreferrer">{l}</a></li>)}</ul>}
+            {(socials.length > 0 || linksOf(slug).length > 0) && <><h3 className="ap-h3">Kênh của tác giả</h3><SocialList socials={Object.fromEntries(socials.map(([k]) => [k, p.socials[k]]))} links={linksOf(slug)} /></>}
           </div>
           <div className="panel ap-panel">
             <h2 className="panel-h">Xem và nghe</h2>

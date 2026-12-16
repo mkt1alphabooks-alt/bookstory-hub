@@ -15,6 +15,13 @@ export async function generateMetadata({ params }) {
   if (!b) return {};
   return { title: b.title, description: `Đặt sách “${b.title}”${b.author ? ` của ${b.author}` : ''}. Alpha Books phát hành.` };
 }
+// Bản đọc thử nhúng ngay trong trang: AnyFlip lật trang, hoặc file PDF trên Google Drive.
+function embedOf(u) {
+  if (!u) return null;
+  if (/anyflip\.com\//.test(u)) return u;
+  const m = /drive\.google\.com\/file\/d\/([\w-]+)/.exec(u);
+  return m ? `https://drive.google.com/file/d/${m[1]}/preview` : null;
+}
 const vnd = (n) => n.toLocaleString('vi-VN') + ' đ';
 
 function List({ items }) {
@@ -47,10 +54,11 @@ export default async function Book({ params }) {
           <h1>{b.title}</h1>
           {b.sub && <p className="bk-sub">{b.sub}</p>}
           {b.author && <p className="bk-by"><a href={person ? `/tac-gia/${person.slug}` : '#tac-gia'} style={{ color: 'inherit' }}>{b.author}</a></p>}
+          {b.award && <p className="bk-award"><Icon n="star" size={16} />{b.award}</p>}
           <p className="bk-price">{b.price ? vnd(b.price) : 'Giá: liên hệ'}</p>
           <div className="bk-cta">
             <a className="btn" href="#dat-sach">Đặt sách</a>
-            {b.sample && <a className="btn bk-ghost" href={b.sample} target="_blank" rel="noopener noreferrer">Đọc thử</a>}
+            {b.sample && <a className="btn bk-ghost" href={embedOf(b.sample) ? '#doc-thu' : b.sample} {...(embedOf(b.sample) ? {} : { target: '_blank', rel: 'noopener noreferrer' })}>Đọc thử</a>}
           </div>
           <dl className="bk-facts">{facts.map(([k, v]) => <div key={k}><dt>{k}</dt><dd>{v}</dd></div>)}</dl>
         </div>
@@ -63,6 +71,17 @@ export default async function Book({ params }) {
         {links.length > 0 && <div className="bk-alinks">{links.map((l) => <a key={l.u} href={l.u} target="_blank" rel="noopener noreferrer"><Icon n="bookopen" size={16} />{l.t}</a>)}</div>}
         {person && <p style={{ margin: '14px 0 0' }}><a className="btn" href={`/tac-gia/${person.slug}`}>Xem hồ sơ tác giả</a></p>}
         {byAuthor.length > 0 && <p className="muted" style={{ marginBottom: 0 }}><a href="#sach-cung-tac-gia">{byAuthor.length} cuốn sách khác của tác giả trên BookStory Hub →</a></p>}
+      </div></section>}
+
+      {embedOf(b.sample) && <section className="bk-reader" id="doc-thu"><div className="wrap">
+        <div className="bk-reader-head"><p className="eyebrow">Bản đọc thử</p><h2>Lật vài trang đầu của “{b.title}”</h2></div>
+        <div className="bk-stage">
+          <iframe src={embedOf(b.sample)} title={`Đọc thử ${b.title}`} loading="lazy" allow="fullscreen" allowFullScreen />
+        </div>
+        <div className="bk-reader-cta">
+          <a className="btn bk-read" href={b.sample} target="_blank" rel="noopener noreferrer">Đọc thử toàn màn hình</a>
+          <a className="btn" href="#dat-sach">Đặt hàng</a>
+        </div>
       </div></section>}
 
       <section className="block"><div className="wrap bk-main">

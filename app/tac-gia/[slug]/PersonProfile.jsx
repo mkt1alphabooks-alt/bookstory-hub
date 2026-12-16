@@ -6,11 +6,11 @@ import { linksOf } from '@/data/links';
 import { TOPICS } from '@/data/htxb';
 import { FollowForm, MailForm } from './Forms';
 import { loadExtras, OpenCampaigns, Posts } from './Extras';
+import { SocialBar, SocialList } from './SocialBar';
 
 const vnd = (n) => (n ? `${n.toLocaleString('vi-VN')} đ` : 'Giá: liên hệ');
 const yt = (u) => { const m = /(?:youtu\.be\/|v=|shorts\/|embed\/)([\w-]{11})/.exec(u || ''); return m ? `https://www.youtube-nocookie.com/embed/${m[1]}` : null; };
 const fmtDate = (s) => new Date(s).toLocaleDateString('vi-VN', { timeZone: 'Asia/Bangkok' });
-const KIND = { web: 'Trang chính thức', bao: 'Báo chí', facebook: 'Facebook', instagram: 'Instagram', youtube: 'YouTube', tiktok: 'TikTok', linkedin: 'LinkedIn' };
 
 // Hồ sơ công khai cho mọi tác giả trong danh bạ (tác giả HTXB, khách mời podcast).
 export default async function PersonProfile({ x }) {
@@ -47,7 +47,9 @@ export default async function PersonProfile({ x }) {
               {books.length > 0 && <a className="btn btn-ghost" href="#tac-pham"><Icon n="books" size={18} /> Sách của tác giả</a>}
               <a className="btn btn-ghost" href="#hop-thu"><Icon n="mail" size={18} /> Gửi thư</a>
             </div>
+            <SocialBar socials={p.socials} links={links} />
           </div>
+          {books.some((b) => b.cover) && <div className="ap-fan" aria-hidden="true">{books.filter((b) => b.cover).slice(0, 3).map((b, i) => <img key={b.slug} src={b.cover} alt="" className={`f${i}`} />)}</div>}
         </div>
         <div className="wrap"><ul className="ap-counters">{counters.map((c) => <li key={c.t}><b>{c.n}</b><span>{c.t}</span></li>)}</ul></div>
       </section>
@@ -62,8 +64,7 @@ export default async function PersonProfile({ x }) {
           <div className="panel ap-panel">
             <h2 className="panel-h">Kênh của tác giả</h2>
             {video && <div className="ap-video"><iframe src={video} title={`Video ${x.name}`} allow="encrypted-media; picture-in-picture" allowFullScreen loading="lazy" /></div>}
-            {socials.length > 0 && <ul className="ap-social">{socials.map(([k, l]) => <li key={k}><a href={p.socials[k]} target="_blank" rel="noopener noreferrer">{l}</a></li>)}</ul>}
-            {links.length > 0 && <ul className="pl-links">{links.map((l) => <li key={l.u}><a href={l.u} target="_blank" rel="noopener noreferrer"><small>{KIND[l.kind]}</small>{l.t}</a></li>)}</ul>}
+            <SocialList socials={Object.fromEntries(socials.map(([k]) => [k, p.socials[k]]))} links={links} />
             {!video && !socials.length && !links.length && <p className="muted">Tác giả chưa cập nhật mạng xã hội. Thông tin sẽ hiện ở đây khi tác giả bổ sung.</p>}
             {x.project && <a className="ap-pod" href={`/gay-quy/${x.project}`}><span className="ap-pod-tag">Dự án sách đang gây quỹ</span><b>Ủng hộ cuốn sách sắp viết →</b></a>}
           </div>
