@@ -43,10 +43,11 @@ export default function Directory({ list, topics, hasMembers }) {
             <div className="dir-body">
               <b>{p.name}</b>
               {(p.title || p.alias) && <span className="dir-title">{[p.title, p.alias].filter(Boolean).join(' · ')}</span>}
-              <span className="dir-tags">
+              {p.books.length > 0 && <span className="dir-books">{p.books.map((t) => <em key={t}>{t}</em>)}</span>}
+              {(p.podcast || p.member) && <span className="dir-tags">
                 {p.podcast && <i className="t-pod">Podcast tập {p.podcast}</i>}
-                {p.member ? <i className="t-mem">Tác giả cộng đồng</i> : p.n > 0 && <i>{p.n} cuốn với Alpha Books</i>}
-              </span>
+                {p.member && <i className="t-mem">Tác giả cộng đồng</i>}
+              </span>}
             </div>
           </a>
         ))}
