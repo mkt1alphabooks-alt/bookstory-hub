@@ -1,7 +1,7 @@
 import { Top, Foot } from '../_chrome';
 import Cart from './Cart';
 
-export const metadata = { title: 'Giỏ hàng · BookStory Hub' };
+export const metadata = { title: 'Giỏ hàng' };
 
 export default function Page() {
   return (
