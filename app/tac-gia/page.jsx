@@ -8,7 +8,7 @@ export const metadata = { title: 'Tác giả', description: 'Danh sách tác gi�
 
 export default function Authors() {
   const list = people.map((p) => ({
-    slug: p.slug, name: p.name, alias: p.alias || '', title: p.title || '', photo: p.photo || null, cover: p.cover || null,
+    slug: p.slug, name: p.name, alias: p.alias || '', title: String(p.title || '').split(/\n+/).filter(Boolean).join(' · '), photo: p.photo || null, cover: p.cover || null,
     n: p.books.length, topics: p.topics, podcast: p.podcast?.ep || null, bookTitles: booksOf(p).map((b) => b.title).join(' '),
   }));
   return (

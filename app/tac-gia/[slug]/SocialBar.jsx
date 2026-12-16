@@ -35,20 +35,68 @@ export function SocialBar({ socials = {}, links = [] }) {
   );
 }
 
-// Danh sách đầy đủ trong khung "Kênh của tác giả".
-export function SocialList({ socials = {}, links = [] }) {
+// Chức danh: mỗi dòng một chức danh.
+export function Titles({ title }) {
+  const t = String(title || '').split(/\n+/).map((x) => x.trim()).filter(Boolean);
+  if (!t.length) return null;
+  if (t.length === 1) return <p className="ap-title">{t[0]}</p>;
+  return <ul className="ap-titles">{t.map((x) => <li key={x}>{x}</li>)}</ul>;
+}
+
+const handle = (k, u) => {
+  try {
+    const x = new URL(u); const seg = x.pathname.split('/').filter(Boolean);
+    if (k === 'web') return x.hostname.replace(/^www\./, '');
+    const last = seg[seg.length - 1] || x.hostname.replace(/^www\./, '');
+    return last.startsWith('@') ? last : (k === 'youtube' && seg[0] !== '@' ? last : `@${last.replace(/^@/, '')}`);
+  } catch { return u; }
+};
+const VERB = { facebook: 'Theo dõi', instagram: 'Theo dõi', tiktok: 'Theo dõi', youtube: 'Đăng ký kênh', linkedin: 'Kết nối', web: 'Ghé thăm' };
+
+// Kênh của tác giả: mạng xã hội và trang chính thức, dạng thẻ lớn.
+export function Channels({ socials = {}, links = [], name }) {
   const items = [
-    ...Object.entries(socials).filter(([, u]) => u).map(([k, u]) => ({ k, u, t: NAME[k] })),
-    ...links.map((l) => ({ k: l.kind, u: l.u, t: l.t })),
+    ...Object.entries(socials).filter(([, u]) => u).map(([k, u]) => ({ k, u, t: null })),
+    ...links.filter((l) => l.kind !== 'bao').map((l) => ({ k: l.kind, u: l.u, t: l.t })),
   ].filter((x, i, a) => a.findIndex((y) => y.u === x.u) === i);
   if (!items.length) return null;
   return (
-    <ul className="sl-list">{items.map((x) => (
-      <li key={x.u}><a href={x.u} target="_blank" rel="noopener noreferrer">
-        <i className={`sl-ico sb-${x.k}`}><Glyph k={x.k} /></i>
-        <span className="sl-txt"><small>{NAME[x.k] || 'Liên kết'}</small><b>{x.t}</b><span>{host(x.u)}</span></span>
-        <span className="sl-go" aria-hidden="true">↗</span>
-      </a></li>
+    <ul className="ch-grid">{items.map((x, i) => (
+      <li key={x.u} className={i === 0 ? 'ch-first' : ''}>
+        <a href={x.u} target="_blank" rel="noopener noreferrer" className="ch-card" aria-label={`${VERB[x.k] || 'Mở'} ${name} trên ${NAME[x.k] || 'trang liên kết'}`}>
+          <span className="ch-ico"><Glyph k={x.k} size={30} /></span>
+          <span className="ch-pf">{NAME[x.k] || 'Liên kết'}</span>
+          <b className="ch-h">{x.t || handle(x.k, x.u)}</b>
+          {x.t && <span className="ch-u">{host(x.u)}</span>}
+          <span className="ch-go">{VERB[x.k] || 'Mở trang'} <span aria-hidden="true">→</span></span>
+        </a>
+      </li>
     ))}</ul>
+  );
+}
+
+// Báo chí nói về tác giả: tách riêng, trình bày như mẩu báo cắt.
+export function Press({ links = [], name }) {
+  const items = links.filter((l) => l.kind === 'bao');
+  if (!items.length) return null;
+  const split = (t) => { const k = t.indexOf(':'); return k > 0 && k < 30 ? [t.slice(0, k).trim(), t.slice(k + 1).trim()] : [host('https://' + t), t]; };
+  return (
+    <section className="block pr-wrap" id="bao-chi"><div className="wrap">
+      <p className="eyebrow">Báo chí nói về tác giả</p>
+      <h2 className="pr-h">{name} trên báo chí</h2>
+      <ul className="pr-grid">{items.map((l, i) => {
+        const [outlet, head] = split(l.t);
+        return (
+          <li key={l.u} style={{ '--r': `${[-1.2, 0.8, -0.5, 1.1, -0.9, 0.6][i % 6]}deg` }}>
+            <a href={l.u} target="_blank" rel="noopener noreferrer" className="pr-clip">
+              <span className="pr-mast">{outlet}</span>
+              <b className="pr-head">{head}</b>
+              <span className="pr-src">{host(l.u)}</span>
+              <span className="pr-read">Đọc bài <span aria-hidden="true">↗</span></span>
+            </a>
+          </li>
+        );
+      })}</ul>
+    </div></section>
   );
 }

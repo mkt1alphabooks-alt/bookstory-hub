@@ -8,7 +8,7 @@ import { getOrderedCopies } from '@/lib/orders';
 import { FollowForm, MailForm, FormatTabs, FeedbackBtn } from './Forms';
 import PersonProfile from './PersonProfile';
 import { linksOf } from '@/data/links';
-import { SocialBar, SocialList } from './SocialBar';
+import { SocialBar, Channels, Press, Titles } from './SocialBar';
 import { loadExtras, OpenCampaigns, Posts } from './Extras';
 import { getPerson } from '@/lib/people';
 
@@ -20,10 +20,10 @@ export async function generateMetadata({ params }) {
   if (!a) return {};
   const p = await getProfile(slug);
   if (!getAuthor(slug)) {
-    const d = `${a.name}${p.title ? `: ${p.title}` : ''}. Sách, bài viết, đặt trước và hộp thư độc giả trên BookStory Hub.`;
+    const d = `${a.name}${p.title ? `: ${String(p.title).replace(/\n+/g, ' · ')}` : ''}. Sách, bài viết, đặt trước và hộp thư độc giả trên BookStory Hub.`;
     return { title: `${a.name} · Hồ sơ tác giả`, description: d, openGraph: { title: `${a.name} · BookStory Hub`, description: d, images: p.avatar || p.cover ? [p.avatar || p.cover] : [] } };
   }
-  const desc = `${a.name}: ${p.title}. Sách, câu chuyện, hộp thư độc giả và sự kiện trên BookStory Hub.`;
+  const desc = `${a.name}: ${String(p.title || '').replace(/\n+/g, ' · ')}. Sách, câu chuyện, hộp thư độc giả và sự kiện trên BookStory Hub.`;
   return { title: `${a.name} · Hồ sơ tác giả`, description: desc, openGraph: { title: `${a.name} · BookStory Hub`, description: desc, images: [p.cover] } };
 }
 
@@ -65,7 +65,7 @@ export default async function AuthorProfile({ params }) {
           <div className="ap-id-main">
             <p className="eyebrow">Hồ sơ tác giả · BookStory Hub</p>
             <h1>{a.name}</h1>
-            <p className="ap-title">{p.title}</p>
+            <Titles title={p.title} />
             <ul className="ap-badges">{badges.map((b) => <li key={b}><Icon n="check" size={14} /> {b}</li>)}</ul>
             {p.quote && <blockquote className="ap-quote">“{p.quote}”</blockquote>}
             <div className="ap-cta">
@@ -89,7 +89,7 @@ export default async function AuthorProfile({ params }) {
               <h3 className="ap-h3">Hậu trường cuốn sách</h3>
               {p.backstory.split(/\n{2,}/).map((t, i) => <p key={i}>{t}</p>)}
             </>}
-            {(socials.length > 0 || linksOf(slug).length > 0) && <><h3 className="ap-h3">Kênh của tác giả</h3><SocialList socials={Object.fromEntries(socials.map(([k]) => [k, p.socials[k]]))} links={linksOf(slug)} /></>}
+            {(socials.length > 0 || linksOf(slug).some((l) => l.kind !== 'bao')) && <><h3 className="ap-h3">Kênh của tác giả</h3><Channels socials={Object.fromEntries(socials.map(([k]) => [k, p.socials[k]]))} links={linksOf(slug)} name={a.name} /></>}
           </div>
           <div className="panel ap-panel">
             <h2 className="panel-h">Xem và nghe</h2>
@@ -106,6 +106,7 @@ export default async function AuthorProfile({ params }) {
           </div>
         </div></section>
 
+        <Press links={linksOf(slug)} name={a.name} />
         <OpenCampaigns slug={slug} open={ex.open} />
         <Posts posts={ex.posts} name={a.name} slug={slug} reacts={ex.reacts} photo={p.avatar} />
 

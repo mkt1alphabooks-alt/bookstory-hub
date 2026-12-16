@@ -6,7 +6,7 @@ import { linksOf } from '@/data/links';
 import { TOPICS } from '@/data/htxb';
 import { FollowForm, MailForm } from './Forms';
 import { loadExtras, OpenCampaigns, Posts } from './Extras';
-import { SocialBar, SocialList } from './SocialBar';
+import { SocialBar, Channels, Press, Titles } from './SocialBar';
 
 const vnd = (n) => (n ? `${n.toLocaleString('vi-VN')} đ` : 'Giá: liên hệ');
 const yt = (u) => { const m = /(?:youtu\.be\/|v=|shorts\/|embed\/)([\w-]{11})/.exec(u || ''); return m ? `https://www.youtube-nocookie.com/embed/${m[1]}` : null; };
@@ -39,7 +39,7 @@ export default async function PersonProfile({ x }) {
           <div className="ap-id-main">
             <p className="eyebrow">Hồ sơ tác giả · BookStory Hub</p>
             <h1>{x.name}</h1>
-            {p.title && <p className="ap-title">{p.title}</p>}
+            <Titles title={p.title} />
             {badges.length > 0 && <ul className="ap-badges">{badges.map((b) => <li key={b}><Icon n="check" size={14} /> {b}</li>)}</ul>}
             {p.quote && <blockquote className="ap-quote">“{p.quote}”</blockquote>}
             <div className="ap-cta">
@@ -64,12 +64,13 @@ export default async function PersonProfile({ x }) {
           <div className="panel ap-panel">
             <h2 className="panel-h">Kênh của tác giả</h2>
             {video && <div className="ap-video"><iframe src={video} title={`Video ${x.name}`} allow="encrypted-media; picture-in-picture" allowFullScreen loading="lazy" /></div>}
-            <SocialList socials={Object.fromEntries(socials.map(([k]) => [k, p.socials[k]]))} links={links} />
-            {!video && !socials.length && !links.length && <p className="muted">Tác giả chưa cập nhật mạng xã hội. Thông tin sẽ hiện ở đây khi tác giả bổ sung.</p>}
+            <Channels socials={Object.fromEntries(socials.map(([k]) => [k, p.socials[k]]))} links={links} name={x.name} />
+            {!video && !socials.length && !links.some((l) => l.kind !== 'bao') && <p className="muted">Tác giả chưa cập nhật mạng xã hội. Thông tin sẽ hiện ở đây khi tác giả bổ sung.</p>}
             {x.project && <a className="ap-pod" href={`/gay-quy/${x.project}`}><span className="ap-pod-tag">Dự án sách đang gây quỹ</span><b>Ủng hộ cuốn sách sắp viết →</b></a>}
           </div>
         </div></section>
 
+        <Press links={links} name={x.name} />
         <OpenCampaigns slug={slug} open={ex.open} />
         <Posts posts={ex.posts} name={x.name} slug={slug} reacts={ex.reacts} photo={p.avatar} />
 

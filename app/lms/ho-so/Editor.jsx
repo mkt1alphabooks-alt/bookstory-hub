@@ -114,7 +114,7 @@ export function ProfileEditor({ slug, p, publicUrl }) {
         </div>
         <p className="note">Kéo ảnh bìa để chỉnh vị trí, rồi bấm Lưu.</p>
       </div>
-      <label>Danh hiệu, chức danh <Counter v={f.title} max={100} /><input value={f.title} onChange={set('title')} maxLength={100} placeholder="Ví dụ: Chuyên gia giáo dục mầm non" /></label>
+      <label>Danh hiệu, chức danh <Counter v={f.title} max={300} /><textarea rows={3} value={f.title} onChange={set('title')} maxLength={300} placeholder={'Mỗi chức danh một dòng, ví dụ:\nChủ tịch HĐQT Alpha Books và Omega+\nViện trưởng Viện Lãnh đạo ABG'} /><small className="muted">Có nhiều chức danh thì xuống dòng giữa các chức danh. Trang công khai hiện mỗi dòng thành một chức danh riêng.</small></label>
       <label>Câu trích dẫn đinh <Counter v={f.quote} max={180} /><textarea rows={2} value={f.quote} onChange={set('quote')} maxLength={180} /></label>
       <label>Tiểu sử và hành trình viết <Counter v={f.bio} max={4000} /><textarea rows={7} value={f.bio} onChange={set('bio')} maxLength={4000} /><small>Cách đoạn bằng một dòng trống.</small></label>
       <label>Hậu trường cuốn sách <Counter v={f.backstory} max={3000} /><textarea rows={5} value={f.backstory} onChange={set('backstory')} maxLength={3000} placeholder="Vì sao viết cuốn sách này, những điều chưa kể…" /></label>
