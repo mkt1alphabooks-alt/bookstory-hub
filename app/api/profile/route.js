@@ -4,7 +4,8 @@ import { saveRecord, newId } from '@/lib/store';
 import { canEdit, getProfile, LIMITS, SOCIALS } from '@/lib/profile';
 
 const clip = (v, n) => String(v ?? '').trim().slice(0, n);
-const okUrl = (v) => { const s = clip(v, LIMITS.url); return /^https:\/\/[^\s]+$/i.test(s) ? s : ''; };
+const okUrl = (v) => { let s = clip(v, LIMITS.url); if (s && !/^https?:\/\//i.test(s) && /^[\w-]+(\.[\w-]+)+(\/\S*)?$/.test(s)) s = `https://${s}`; s = s.replace(/^http:\/\//i, 'https://'); return /^https:\/\/[^\s]+$/i.test(s) ? s : ''; };
+const okMail = (v) => { const s = clip(v, 120).replace(/^mailto:/i, ''); return /^[^\s@<>"]+@[^\s@<>"]+\.[a-z]{2,}$/i.test(s) ? `mailto:${s}` : ''; };
 const okImg = (v, max) => (typeof v === 'string' && /^data:image\/(webp|jpeg|png);base64,[A-Za-z0-9+/=]+$/.test(v) && v.length <= max ? v : null);
 
 export async function POST(req) {
@@ -21,7 +22,7 @@ export async function POST(req) {
     backstory: clip(b.backstory, LIMITS.backstory),
     video: okUrl(b.video),
     audio: okUrl(b.audio),
-    socials: Object.fromEntries(SOCIALS.map(([k]) => [k, okUrl(b.socials?.[k])]).filter(([, v]) => v)),
+    socials: Object.fromEntries(SOCIALS.map(([k]) => [k, k === 'email' ? okMail(b.socials?.[k]) : okUrl(b.socials?.[k])]).filter(([, v]) => v)),
   };
   // Ảnh: giữ ảnh cũ nếu không gửi ảnh mới.
   const { listRecords } = await import('@/lib/store');

@@ -1819,3 +1819,4 @@ a.hm-pj:hover{transform:translateY(-4px);box-shadow:0 16px 36px rgba(20,20,20,.1
 .dir-hero h1,.hero h1{text-wrap:balance}
 h1,h2,h3{text-wrap:balance}
 p,.lead,li{text-wrap:pretty}
+.ch-h.ch-mail{overflow-wrap:break-word;font-size:17px}

@@ -2,7 +2,7 @@
 import { useRef, useState } from 'react';
 import { useRouter } from 'next/navigation';
 
-const SOC = [['facebook', 'Facebook'], ['instagram', 'Instagram'], ['tiktok', 'TikTok'], ['youtube', 'YouTube'], ['linkedin', 'LinkedIn'], ['web', 'Website']];
+const SOC = [['facebook', 'Facebook'], ['instagram', 'Instagram'], ['tiktok', 'TikTok'], ['youtube', 'YouTube'], ['linkedin', 'LinkedIn'], ['web', 'Website'], ['email', 'Email liên hệ']];
 
 function resize(file, w, h) {
   return new Promise((res, rej) => {
@@ -125,7 +125,9 @@ export function ProfileEditor({ slug, p, publicUrl }) {
       <fieldset className="ed-soc">
         <legend>Kênh cá nhân</legend>
         <div className="ap-two">
-          {SOC.map(([k, l]) => <label key={k}>{l}<input type="url" value={f.socials[k] || ''} onChange={(e) => setF({ ...f, socials: { ...f.socials, [k]: e.target.value } })} placeholder="https://…" /></label>)}
+          {SOC.map(([k, l]) => k === 'email'
+            ? <label key={k}>{l}<input type="email" inputMode="email" autoComplete="email" value={(f.socials[k] || '').replace(/^mailto:/i, '')} onChange={(e) => setF({ ...f, socials: { ...f.socials, [k]: e.target.value } })} placeholder="ten@vidu.vn" /><small className="muted ed-note">Hiện công khai trên hồ sơ để độc giả, đối tác liên hệ.</small></label>
+            : <label key={k}>{l}<input type="text" inputMode="url" value={f.socials[k] || ''} onChange={(e) => setF({ ...f, socials: { ...f.socials, [k]: e.target.value } })} placeholder="https://…" /></label>)}
         </div>
       </fieldset>
       <div className="ed-act">

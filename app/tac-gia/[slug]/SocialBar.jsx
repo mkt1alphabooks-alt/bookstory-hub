@@ -6,9 +6,10 @@ const G = {
   tiktok: <path d="M16.6 2h-3.3v13.3a2.9 2.9 0 1 1-2.9-2.9c.3 0 .6 0 .8.1V9.1a6.2 6.2 0 1 0 5.4 6.2V8.6a7.6 7.6 0 0 0 4.4 1.4V6.7a4.4 4.4 0 0 1-4.4-4.7Z" />,
   linkedin: <path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.5h4v11H3v-11Zm6.5 0h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6v5.4h-4v-4.8c0-1.2 0-2.6-1.6-2.6s-1.9 1.2-1.9 2.5v4.9h-4v-11Z" />,
   web: <><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" strokeWidth="2" /><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9S14.5 18.3 12 21c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3Z" fill="none" stroke="currentColor" strokeWidth="2" /></>,
+  email: <><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" strokeWidth="2" /><path d="m3.5 6.5 8.5 7 8.5-7" fill="none" stroke="currentColor" strokeWidth="2" strokeLinejoin="round" /></>,
   bao: <><rect x="3" y="4" width="15" height="16" rx="2" fill="none" stroke="currentColor" strokeWidth="2" /><path d="M18 8h3v10a2 2 0 0 1-2 2H5M7 8h7M7 12h7M7 16h4" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" /></>,
 };
-const NAME = { facebook: 'Facebook', instagram: 'Instagram', youtube: 'YouTube', tiktok: 'TikTok', linkedin: 'LinkedIn', web: 'Trang chính thức', bao: 'Báo chí' };
+const NAME = { facebook: 'Facebook', instagram: 'Instagram', youtube: 'YouTube', tiktok: 'TikTok', linkedin: 'LinkedIn', web: 'Trang chính thức', email: 'Email', bao: 'Báo chí' };
 
 export function Glyph({ k, size = 22 }) {
   return <svg width={size} height={size} viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">{G[k] || G.web}</svg>;
@@ -27,7 +28,7 @@ export function SocialBar({ socials = {}, links = [] }) {
     <div className="sb-wrap">
       <span className="sb-label">Kết nối với tác giả</span>
       <ul className="sb-bar">{items.map((x) => (
-        <li key={x.u}><a href={x.u} target="_blank" rel="noopener noreferrer" className={`sb-chip sb-${x.k}`} title={`${NAME[x.k] || 'Liên kết'}: ${x.u}`}>
+        <li key={x.u}><a href={x.u} {...(x.k === 'email' ? {} : { target: '_blank', rel: 'noopener noreferrer' })} className={`sb-chip sb-${x.k}`} title={`${NAME[x.k] || 'Liên kết'}: ${x.u.replace(/^mailto:/i, '')}`}>
           <Glyph k={x.k} size={18} /><span>{NAME[x.k] || 'Liên kết'}</span>
         </a></li>
       ))}</ul>
@@ -44,6 +45,7 @@ export function Titles({ title }) {
 }
 
 const handle = (k, u) => {
+  if (k === 'email') return u.replace(/^mailto:/i, '');
   try {
     const x = new URL(u); const seg = x.pathname.split('/').filter(Boolean);
     if (k === 'web') return x.hostname.replace(/^www\./, '');
@@ -51,7 +53,7 @@ const handle = (k, u) => {
     return last.startsWith('@') ? last : (k === 'youtube' && seg[0] !== '@' ? last : `@${last.replace(/^@/, '')}`);
   } catch { return u; }
 };
-const VERB = { facebook: 'Theo dõi', instagram: 'Theo dõi', tiktok: 'Theo dõi', youtube: 'Đăng ký kênh', linkedin: 'Kết nối', web: 'Ghé thăm' };
+const VERB = { facebook: 'Theo dõi', instagram: 'Theo dõi', tiktok: 'Theo dõi', youtube: 'Đăng ký kênh', linkedin: 'Kết nối', web: 'Ghé thăm', email: 'Gửi email' };
 
 // Kênh của tác giả: mạng xã hội và trang chính thức, dạng thẻ lớn.
 export function Channels({ socials = {}, links = [], name }) {
@@ -63,10 +65,10 @@ export function Channels({ socials = {}, links = [], name }) {
   return (
     <ul className="ch-grid">{items.map((x, i) => (
       <li key={x.u} className={i === 0 ? 'ch-first' : ''}>
-        <a href={x.u} target="_blank" rel="noopener noreferrer" className="ch-card" aria-label={`${VERB[x.k] || 'Mở'} ${name} trên ${NAME[x.k] || 'trang liên kết'}`}>
+        <a href={x.u} {...(x.k === 'email' ? {} : { target: '_blank', rel: 'noopener noreferrer' })} className="ch-card" aria-label={`${VERB[x.k] || 'Mở'} ${name} trên ${NAME[x.k] || 'trang liên kết'}`}>
           <span className="ch-ico"><Glyph k={x.k} size={30} /></span>
           <span className="ch-pf">{NAME[x.k] || 'Liên kết'}</span>
-          <b className="ch-h">{x.t || handle(x.k, x.u)}</b>
+          <b className={`ch-h${x.k === 'email' ? ' ch-mail' : ''}`}>{x.t || (x.k === 'email' ? (() => { const [a, d] = handle('email', x.u).split('@'); return <>{a}@<wbr />{d}</>; })() : handle(x.k, x.u))}</b>
           {x.t && <span className="ch-u">{host(x.u)}</span>}
           <span className="ch-go">{VERB[x.k] || 'Mở trang'} <span aria-hidden="true">→</span></span>
         </a>
