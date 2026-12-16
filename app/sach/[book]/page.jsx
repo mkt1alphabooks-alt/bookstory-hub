@@ -7,6 +7,8 @@ import { authorLinks } from '@/data/site';
 import { personSlugOf, getPerson } from '@/lib/people';
 import { linksOf } from '@/data/links';
 import BookCampaign from './BookCampaign';
+import FlipBook from './FlipBook';
+import ReaderCta from './ReaderCta';
 
 export const dynamicParams = false;
 export function generateStaticParams() { return htxb.map((b) => ({ book: b.slug })); }
@@ -75,13 +77,10 @@ export default async function Book({ params }) {
 
       {embedOf(b.sample) && <section className="bk-reader" id="doc-thu"><div className="wrap">
         <div className="bk-reader-head"><p className="eyebrow">Bản đọc thử</p><h2>Lật vài trang đầu của “{b.title}”</h2></div>
-        <div className="bk-stage">
-          <iframe src={embedOf(b.sample)} title={`Đọc thử ${b.title}`} loading="lazy" allow="fullscreen" allowFullScreen />
-        </div>
-        <div className="bk-reader-cta">
-          <a className="btn bk-read" href={b.sample} target="_blank" rel="noopener noreferrer">Đọc thử toàn màn hình</a>
-          <a className="btn" href="#dat-sach">Đặt hàng</a>
-        </div>
+        {/drive\.google\.com/.test(b.sample)
+          ? <FlipBook pdf={`/api/doc-thu?b=${b.slug}`} fallback={embedOf(b.sample)} title={b.title} />
+          : <div className="bk-stage"><iframe src={embedOf(b.sample)} title={`Đọc thử ${b.title}`} loading="lazy" allow="fullscreen" allowFullScreen /></div>}
+        <ReaderCta target="doc-thu" sample={b.sample} />
       </div></section>}
 
       <section className="block"><div className="wrap bk-main">

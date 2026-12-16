@@ -1828,3 +1828,22 @@ p,.lead,li{text-wrap:pretty}
 @media (max-width:760px){.bn-wall{margin:0;width:100%;flex:0 0 auto}.bn-wall .cover-wall{height:240px;transform:none;grid-template-columns:repeat(4,1fr);gap:10px}}
 .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 .bn-wall{-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+/* Sách lật đọc thử */
+.fb{position:relative;max-width:1100px;margin:0 auto;padding:10px 0 0}
+.fb:fullscreen{max-width:none;background:#150d0c;display:flex;flex-direction:column;justify-content:center;padding:20px}
+.fb-stage{width:100%;margin:0 auto}
+.fb .stf__parent{margin:0 auto}
+.fb-load{display:flex;align-items:center;justify-content:center;gap:12px;min-height:360px;color:#E3D6D6;font-weight:600}
+.fb-spin{width:22px;height:22px;border-radius:50%;border:3px solid rgba(255,255,255,.25);border-top-color:#FF3B44;animation:fbspin 1s linear infinite}
+@keyframes fbspin{to{transform:rotate(360deg)}}
+.fb-bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px;margin:18px auto 0;color:#E3D6D6;font-size:14px;font-weight:600}
+.fb-bar button{font:inherit;font-size:14px;font-weight:700;min-width:40px;height:38px;padding:0 14px;border-radius:99px;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.06);color:#fff;cursor:pointer}
+.fb-bar button:hover{background:var(--red);border-color:var(--red)}
+.fb-bar span{min-width:96px;text-align:center}
+.fb-cta{position:fixed;left:auto;right:24px;bottom:22px;z-index:40;display:flex;gap:12px;padding:8px;border-radius:99px;background:rgba(21,13,12,.86);backdrop-filter:blur(8px);box-shadow:0 16px 40px rgba(0,0,0,.45);transform:translateY(140%);opacity:0;transition:transform .35s,opacity .35s;pointer-events:none}
+.fb-cta.on{transform:translateY(0);opacity:1;pointer-events:auto}
+.fb-cta .btn{white-space:nowrap}
+.fb-cta .fb-cta-ghost{background:#fff;color:var(--ink)}
+.bk-reader{padding-bottom:110px}
+@media (max-width:640px){.fb-cta{bottom:74px;right:12px;width:calc(100% - 24px);justify-content:center}.fb-cta .btn{flex:1;padding-left:10px;padding-right:10px}}
+@media (min-width:641px){.fb-cta{bottom:92px;flex-direction:column;border-radius:22px;gap:8px}.fb-cta .btn{justify-content:center;text-align:center}}
