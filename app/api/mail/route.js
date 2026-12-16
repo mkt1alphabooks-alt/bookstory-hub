@@ -1,5 +1,5 @@
 import { NextResponse } from 'next/server';
-import { getAuthor } from '@/data/authors';
+import { isAuthorSlug } from '@/lib/profile';
 import { saveRecord, newId } from '@/lib/store';
 import { canEdit } from '@/lib/profile';
 
@@ -9,7 +9,7 @@ const clip = (v, n) => String(v ?? '').trim().slice(0, n);
 export async function POST(req) {
   const b = await req.json().catch(() => null);
   const slug = String(b?.slug || '');
-  if (!getAuthor(slug)) return NextResponse.json({ error: 'Không tìm thấy tác giả.' }, { status: 404 });
+  if (!isAuthorSlug(slug)) return NextResponse.json({ error: 'Không tìm thấy tác giả.' }, { status: 404 });
   const now = new Date().toISOString();
   if (b.action) {
     const u = await canEdit(slug);

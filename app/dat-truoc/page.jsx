@@ -2,6 +2,9 @@ import { Top, Foot } from '../_chrome';
 import Icon from '../Icon';
 import Campaigns from '../_campaigns';
 import { authors } from '@/data/authors';
+import { allOpenCampaigns, CAMPAIGN_KINDS } from '@/lib/authorContent';
+
+const vnd = (n) => (n || 0).toLocaleString('vi-VN') + ' đ';
 
 export const dynamic = 'force-dynamic';
 export const metadata = { title: 'Sách đặt trước', description: 'Đặt trước sách sắp in của tác giả Book Story. Sách vào in khi đủ số bản đặt trước.' };
@@ -13,8 +16,9 @@ const steps = [
   { icon: 'box', t: 'Nhận sách', d: 'Giao tận nhà hoặc nhận tại cửa hàng Alpha Books.' },
 ];
 
-export default function Preorder() {
+export default async function Preorder() {
   const tiers = authors[0]?.tiers || [];
+  const opened = await allOpenCampaigns();
   return (
     <>
       <Top />
@@ -35,6 +39,31 @@ export default function Preorder() {
         <p className="eyebrow">Đang mở đặt trước</p>
         <h2>Chọn cuốn sách bạn muốn góp phần đưa ra đời</h2>
         <div style={{ marginTop: 22 }}><Campaigns showUpcoming={false} /></div>
+      </div></section>
+
+      <section className="block tint" id="tac-gia-mo"><div className="wrap">
+        <p className="eyebrow">Tác giả tự mở</p>
+        <h2>Đặt trước tái bản và sách mới của tác giả</h2>
+        <p className="muted" style={{ marginTop: 0 }}>Tác giả tự mở đợt in giới hạn: đủ 50–100 cuốn là Alpha Books in và giao, kèm chữ ký hoặc lời tựa mới.</p>
+        {opened.length === 0 ? (
+          <div className="ap-empty" style={{ marginTop: 16 }}><Icon n="printer" size={28} /><p>Chưa có đợt nào đang mở. Bạn là tác giả? <a href="/dang-nhap?next=/lms/dat-truoc">Đăng nhập để mở đặt trước tái bản</a>.</p></div>
+        ) : (
+          <div className="bookgrid" style={{ marginTop: 20 }}>{opened.map((c) => {
+            const pc = Math.min(100, Math.round((c.copies / c.threshold) * 100));
+            return (
+              <a key={c.id} href={`/tac-gia/${c.slug}#c-${c.id}`} className="card bookcard">
+                <div className="coverbox">{c.cover ? <img className="cover" src={c.cover} alt={`Bìa sách ${c.bookTitle}`} /> : <div className="cat-ph big"><b>{c.bookTitle}</b></div>}</div>
+                <div className="bookbody">
+                  <p className="bc-status" style={{ color: 'var(--red)' }}>{CAMPAIGN_KINDS[c.kind]}</p>
+                  <h3 className="bc-title">{c.bookTitle}</h3>
+                  <p className="bc-author">{c.authorName}</p>
+                  <p className="bc-meta">{vnd(c.price)} / cuốn · Hạn {c.deadline.split('-').reverse().join('/')}</p>
+                  <div className="bc-bottom"><div className="bar" style={{ height: 8 }}><div style={{ width: `${pc}%` }} /></div><span className="bc-cta" style={{ color: 'var(--ink)', fontWeight: 500 }}>{c.copies}/{c.threshold} cuốn để vào in</span></div>
+                </div>
+              </a>
+            );
+          })}</div>
+        )}
       </div></section>
 
       <section className="block tint"><div className="wrap">

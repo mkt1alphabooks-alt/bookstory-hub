@@ -1,6 +1,6 @@
 import { Top, Foot } from '../_chrome';
 import Icon from '../Icon';
-import { alpha, services, journey, highlights } from '@/data/site';
+import { alpha, services, journey, highlights, register } from '@/data/site';
 import { authors } from '@/data/authors';
 
 export const metadata = { title: 'Dịch vụ xuất bản', description: 'Chắp bút, biên tập, thiết kế, xin giấy phép, in ấn, phân phối, truyền thông và số hoá tri thức cùng Alpha Books.' };
@@ -49,10 +49,26 @@ export default function Services() {
 
       <section className="block"><div className="wrap">
         <p className="eyebrow">Dự án tiêu biểu</p>
-        <h2>Sách của chuyên gia, doanh nhân do Alpha Books thực hiện</h2>
+        <h2>Sách của cá nhân, chuyên gia, doanh nhân và tổ chức</h2>
         <div className="hm-hl" style={{ marginTop: 22 }}>
-          {highlights.map((h) => <div key={h.who} className="card hm-hlc"><b className="hm-copies">{h.copies}</b><span className="hm-who">{h.who}</span><span className="muted">{h.role}</span></div>)}
+          {highlights.map((h) => <div key={h.who} className="card hm-hlc"><b className="hm-btitle">{h.title}</b><span className="hm-who">{h.who}</span><span className="muted">{h.role}</span>{h.copies && <span className="hm-note"><b>{h.copies}</b></span>}</div>)}
         </div>
+      </div></section>
+
+      <section className="block" id="dang-ky"><div className="wrap sv-special">
+        <div>
+          <p className="eyebrow">Đăng ký Book Story</p>
+          <h2>Có ý tưởng sách? Bắt đầu bằng một buổi tư vấn</h2>
+          <p className="muted">Dành cho mọi cá nhân, gia đình, tổ chức, không cần là người viết chuyên nghiệp.</p>
+          <ul className="gq-list">{register.items.map((x) => <li key={x}><Icon n="check" size={16} />{x}</li>)}</ul>
+          <p style={{ margin: '14px 0 4px' }}><b>Phí: {register.fee}</b></p>
+          <p className="muted" style={{ marginTop: 0, fontSize: 14 }}>{register.note}</p>
+          <div style={{ display: 'flex', flexWrap: 'wrap', gap: 12 }}>
+            <a className="btn" href={register.url} target="_blank" rel="noopener noreferrer">Đăng ký trên bookstory.alphabooks.vn</a>
+            <a className="btn btn-ghost" style={{ color: 'var(--red)', borderColor: 'var(--red)' }} href="/gui-ban-thao">Gửi bản thảo</a>
+          </div>
+        </div>
+        <div><img src="/img/dn/talk.jpg" alt="Buổi trò chuyện Book Story" loading="lazy" /></div>
       </div></section>
 
       <section className="block tint" id="goi-dac-biet"><div className="wrap sv-special">

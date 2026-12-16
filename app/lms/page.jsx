@@ -5,6 +5,7 @@ import { currentUser, endSession } from '@/lib/session';
 import { ROLES, accounts } from '@/lib/accounts';
 import { MODULES, modulesFor } from '@/lib/modules';
 import { authors, getAuthor } from '@/data/authors';
+import { getPerson } from '@/lib/people';
 
 export const dynamic = 'force-dynamic';
 export const metadata = { title: 'Khu làm việc', robots: { index: false, follow: false } };
@@ -20,15 +21,17 @@ export default async function LMS() {
   if (!u) redirect('/dang-nhap?next=/lms');
   const role = ROLES[u.role];
   const mine = u.slug ? getAuthor(u.slug) : null;
-  const mods = modulesFor(u.role);
-  const href = (m) => (m.href?.startsWith('own:') ? `/${u.slug}${m.href.slice(4)}` : m.href);
+  const person = u.slug ? getPerson(u.slug) : null;
+  const mods = modulesFor(u.role).filter((m) => !(m.href?.startsWith('own:') && !mine) && !(m.id === 'mat-khau' && !u.email));
+  const href = (m) => (m.href?.startsWith('own:') ? `/${u.slug}${m.href.slice(4)}` : m.href === 'pub:' ? `/tac-gia/${u.slug}` : m.href);
+  const cover = mine?.book.cover || person?.cover;
 
   return (
     <>
       <Top right={<form action={logout}><button className="btn btn-ghost" style={{ padding: '8px 14px' }}>Đăng xuất</button></form>} />
       <section className="dash-hero lms-hero"><div className="wrap">
         <div className="dh-main">
-          {mine && <img className="dh-cover" src={mine.book.cover} alt="" width="92" height="130" />}
+          {cover && <img className="dh-cover" src={cover} alt="" width="92" height="130" />}
           <div style={{ minWidth: 0 }}>
             <p className="eyebrow">Khu làm việc · {role.label}</p>
             <h1 className="dh-title">Xin chào, {u.name}</h1>
@@ -80,7 +83,7 @@ export default async function LMS() {
               <tr key={a.u}><td><code>{a.u}</code></td><td>{a.name}</td><td>{ROLES[a.role].label}</td><td>{a.slug ? getAuthor(a.slug)?.book.title : 'Toàn bộ theo vai trò'}</td></tr>
             ))}</tbody>
           </table></div>
-          <p className="note">Bản demo: tài khoản cố định trong hệ thống, mật khẩu chỉ lưu dạng mã băm. Thêm tài khoản mới hoặc đặt lại mật khẩu: nhắn kỹ thuật.</p>
+          <p className="note">Bản demo: tài khoản cố định trong hệ thống, mật khẩu chỉ lưu dạng mã băm. Tài khoản tác giả đăng nhập bằng email: cấp tại <a href="/lms/tac-gia">Cấp tài khoản tác giả</a>.</p>
         </div></section>
       )}
       <Foot />

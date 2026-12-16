@@ -3,7 +3,8 @@ import { Top, Foot } from '../../_chrome';
 import Icon from '../../Icon';
 import { currentUser } from '@/lib/session';
 import { authors, getAuthor } from '@/data/authors';
-import { getProfile, getMail, getFollowers, canEdit } from '@/lib/profile';
+import { getProfile, getMail, getFollowers, canEdit, isAuthorSlug } from '@/lib/profile';
+import { people, getPerson } from '@/lib/people';
 import { getOrderedCopies } from '@/lib/orders';
 import { ProfileEditor, MailMod } from './Editor';
 
@@ -14,39 +15,41 @@ export default async function ProfileAdmin({ searchParams }) {
   const u = await currentUser();
   if (!u) redirect('/dang-nhap?next=/lms/ho-so');
   const sp = await searchParams;
-  const slug = u.role === 'tac-gia' ? u.slug : (getAuthor(sp?.tg) ? sp.tg : authors[0].slug);
+  const slug = u.role === 'tac-gia' ? u.slug : (isAuthorSlug(sp?.tg) ? sp.tg : authors[0].slug);
   if (!(await canEdit(slug))) redirect('/lms');
   const a = getAuthor(slug);
-  const [p, mails, fol, copies] = await Promise.all([getProfile(slug), getMail(slug), getFollowers(slug), getOrderedCopies(slug)]);
+  const name = a?.name || getPerson(slug)?.name;
+  const [p, mails, fol, copies] = await Promise.all([getProfile(slug), getMail(slug), getFollowers(slug), a ? getOrderedCopies(slug) : null]);
   const nCho = mails.filter((m) => m.mode === 'cong-khai' && !m.approved && !m.hidden).length;
   const pub = `/tac-gia/${slug}`;
   const stats = [
     { n: mails.length, t: 'thư độc giả', i: 'mail' },
     { n: nCho, t: 'thư chờ duyệt công khai', i: 'chat' },
     { n: fol.length, t: 'người theo dõi', i: 'users' },
-    { n: `${copies ?? '–'}/${a.book.threshold}`, t: 'bản đặt trước', i: 'chart' },
+    ...(a ? [{ n: `${copies ?? '–'}/${a.book.threshold}`, t: 'bản đặt trước', i: 'chart' }] : []),
   ];
   return (
     <>
       <Top right={<a className="btn btn-ghost" href="/lms" style={{ padding: '8px 14px' }}>Về khu làm việc</a>} />
       <section className="dash-hero lms-hero"><div className="wrap">
         <div className="dh-main">
-          <img className="dh-cover ed-hero-av" src={p.avatar} alt="" width="92" height="92" />
+          <img className="dh-cover ed-hero-av" src={p.avatar || '/img/avatar.svg'} alt="" width="92" height="92" />
           <div style={{ minWidth: 0 }}>
             <p className="eyebrow">Khu làm việc · Hồ sơ tác giả</p>
-            <h1 className="dh-title">{a.name}</h1>
+            <h1 className="dh-title">{name}</h1>
             <p className="dh-sub">Sửa hồ sơ là trang công khai cập nhật ngay. {p.updatedAt ? `Lần sửa gần nhất: ${new Date(p.updatedAt).toLocaleString('vi-VN', { timeZone: 'Asia/Bangkok' })}.` : 'Hồ sơ đang dùng thông tin Alpha Books nhập sẵn.'}</p>
           </div>
         </div>
         {u.role !== 'tac-gia' && (
-          <form className="ed-pick" method="get"><label>Tác giả<select name="tg" defaultValue={slug}>{authors.map((x) => <option key={x.slug} value={x.slug}>{x.name}</option>)}</select></label><button className="btn btn-ghost">Mở</button></form>
+          <form className="ed-pick" method="get"><label>Tác giả<select name="tg" defaultValue={slug}>{people.map((x) => <option key={x.slug} value={x.slug}>{x.name}</option>)}</select></label><button className="btn btn-ghost">Mở</button></form>
         )}
         <ul className="ap-counters">{stats.map((s) => <li key={s.t}><b>{s.n}</b><span>{s.t}</span></li>)}</ul>
         <nav className="ed-tabs">
           <a href="#ho-so"><Icon n="pen" size={16} /> Hồ sơ & tác phẩm</a>
           <a href="#hop-thu"><Icon n="mail" size={16} /> Hộp thư độc giả{nCho ? ` (${nCho})` : ''}</a>
           <a href="#theo-doi"><Icon n="users" size={16} /> Người theo dõi</a>
-          <a href={`/${slug}/bao-cao`}><Icon n="chart" size={16} /> Đặt trước & báo cáo</a>
+          <a href={`/lms/bai-viet?tg=${slug}`}><Icon n="list" size={16} /> Bài viết</a>
+          <a href={`/lms/dat-truoc?tg=${slug}`}><Icon n="chart" size={16} /> Đặt trước & tái bản</a>
           <a href={pub} target="_blank" rel="noopener noreferrer"><Icon n="bookopen" size={16} /> Trang công khai</a>
         </nav>
       </div></section>

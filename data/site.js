@@ -10,7 +10,7 @@ export const alpha = {
     { n: '8.000+', t: 'tác giả trong nước và quốc tế' },
     { n: '500+', t: 'doanh nghiệp đã đồng hành' },
   ],
-  awards: ['Giải B Giải thưởng Sách Quốc gia lần thứ VII (2024)', 'Giải Sách Hay 2020 – Quản trị', 'Giải Sách Hay 2019 – Quản trị', 'Giải Sách Hay 2018 – Quản trị', 'Giải Sách Hay 2017 – Quản trị', 'Giải Sách Hay 2014 – Quản trị', 'Giải Sách Hay 2013 – Quản trị'],
+  awards: ['Giải B Giải thưởng Sách Quốc gia lần thứ VII (2024): Sinh năm 1972 – Khát vọng sống của kẻ đi ngược chiều (Nguyễn Cảnh Bình)', 'Giải B Giải thưởng Sách Quốc gia lần thứ V: FDI – Nhiệm vụ kép (Phan Hữu Thắng)', 'Giải C Giải thưởng Sách Quốc gia 2023: Chơi Jazz ở Việt Nam (Omega+)', 'Giải Sách Hay 2020 – Quản trị', 'Giải Sách Hay 2019 – Quản trị', 'Giải Sách Hay 2018 – Quản trị', 'Giải Sách Hay 2017 – Quản trị', 'Giải Sách Hay 2014 – Quản trị', 'Giải Sách Hay 2013 – Quản trị'],
   why: [
     { t: 'Tư vấn & xây dựng bản thảo', d: 'Chuyên gia và biên tập viên dày dạn kinh nghiệm trong từng lĩnh vực.' },
     { t: 'Đa dạng trải nghiệm tri thức', d: 'Đóng gói tri thức thành ebook, sách nói, podcast, khóa học.' },
@@ -51,17 +51,30 @@ export const journey = [
   { t: 'Marketing, truyền thông', d: '14–30 ngày' },
 ];
 
+// Dự án nổi bật: lấy từ bookstory.alphabooks.vn (mục Dự án nổi bật) và profile Dịch vụ xuất bản. group: ca-nhan | chuyen-gia | to-chuc
+export const highlightGroups = { 'ca-nhan': 'Cá nhân, gia đình', 'chuyen-gia': 'Chuyên gia, doanh nhân', 'to-chuc': 'Doanh nghiệp, tổ chức' };
 export const highlights = [
-  { who: 'Master Anh Đức', role: 'Chủ tịch HĐQT CTCP Địa ốc Palhomes', copies: '100.000 bản' },
-  { who: 'ThS Đặng Thúy Hà', role: 'Giám đốc Nielsen IQ Việt Nam', copies: '8.000 bản' },
-  { who: 'Võ Quang Huệ', role: 'Nguyên Phó Tổng Giám đốc Tập đoàn VinFast', copies: '7.000 bản' },
-  { who: 'Mai Xuân Đạt', role: 'Chủ tịch HĐQT CTCP Đầu tư MRD, Chủ tịch SEONGON', copies: '8.000+ bản' },
-  { who: 'TS Trần Quốc Việt', role: 'Viện trưởng Viện nghiên cứu & Ứng dụng quản trị doanh nghiệp (IBS)', copies: '4.000 bản', book: 'quan-tri-chien-luoc-thuc-chien' },
-  { who: 'TS.LS Đoàn Văn Bình', role: 'Chủ tịch CEO Group', copies: '3.000 bản', book: 'tu-viet-nam-den-90-nam' },
+  { group: 'ca-nhan', who: 'Nguyễn Thị Bình', role: 'Nguyên Phó Chủ tịch nước, nữ Bộ trưởng Ngoại giao đầu tiên', title: 'Gia đình, bạn bè và đất nước', note: 'Hồi ký, Omega+. Bản mới phát hành tháng 4/2025.' },
+  { group: 'ca-nhan', who: 'Thiếu tướng Hoàng Đan', role: 'Nhật ký chiến trường', title: 'Từ sông Bến Hải đến Dinh Độc Lập', note: 'Song ngữ Việt – Anh. Khe Sanh, Quảng Trị, Chiến dịch Hồ Chí Minh.' },
+  { group: 'ca-nhan', who: 'Đặng Thái Mạnh', role: 'Nhật ký từ một ca ghép phổi', title: 'Sự sống trở lại', note: 'Sống. Ca ghép phổi ngày 27/11/2024.' },
+  { group: 'ca-nhan', who: 'Van Guillemin', role: 'Họa sĩ Pháp gốc Việt, sinh năm 1994', title: 'Vẫn Y Nguyên – ORIGINE', note: 'Hồi ký nghệ thuật, Sống.' },
+  { group: 'ca-nhan', who: 'Lương Anh Mỹ Linh', role: 'Tác giả 13 tuổi', title: 'Bông sen trong tuyết trắng', note: 'Tập thơ song ngữ Việt – Anh.', book: 'bong-sen-trong-tuyet-trang' },
+  { group: 'ca-nhan', who: 'Hana Phạm', role: 'CEO công ty công nghệ', title: 'Hàn Quốc – Một hành trình rực rỡ', note: 'Cẩm nang thị thực, việc làm, thuế, học bổng.', book: 'han-quoc-mot-hanh-trinh-ruc-ro' },
+  { group: 'chuyen-gia', who: 'Võ Quang Huệ', role: 'Nguyên Phó Tổng Giám đốc VinFast', title: 'Dặm đường tôi đi', copies: '7.000 bản' },
+  { group: 'chuyen-gia', who: 'ThS Đặng Thúy Hà', role: 'Giám đốc Nielsen IQ Việt Nam', title: 'Thấu hiểu khách hàng cho chiến lược kinh doanh', copies: '8.000 bản' },
+  { group: 'chuyen-gia', who: 'Mai Xuân Đạt', role: 'Chủ tịch HĐQT MRD, Chủ tịch SEONGON', title: 'Tổ chức và đám đông', copies: '8.000+ bản' },
+  { group: 'chuyen-gia', who: 'TS Trần Quốc Việt', role: 'Viện trưởng IBS, 27 năm điều hành doanh nghiệp', title: 'Quản trị chiến lược thực chiến', copies: '4.000 bản', book: 'quan-tri-chien-luoc-thuc-chien' },
+  { group: 'chuyen-gia', who: 'TS.LS Đoàn Văn Bình', role: 'Chủ tịch CEO Group', title: 'Thế giới trong mắt tôi', note: 'Hơn 500 trang, đúc kết chuyến đi qua hơn 110 quốc gia.' },
+  { group: 'chuyen-gia', who: 'Hoàng Nam Tiến', role: 'Phó Chủ tịch HĐQT Trường Đại học FPT', title: '13 bài giảng của Giáo Tiến', note: 'Gần 400 buổi giảng cho hơn 13.000 học viên.' },
+  { group: 'to-chuc', who: 'CTCP Du lịch Văn hóa Ngọa Vân Yên Tử', role: 'Doanh nghiệp', title: 'Ngọa Vân – Miền đất Phật hoàng', note: 'Omega+.' },
+  { group: 'to-chuc', who: 'Zest Art', role: 'Tổ chức đào tạo mỹ thuật, TP.HCM', title: 'Trang trí màu: from A to Z', note: '206 trang, hơn 350 minh họa. Omega+.' },
 ];
 
 // Lời tác giả trên Book Story Podcast (trích từ bản bóc băng, đã lược bớt từ đệm).
 export const voices = [
+  { q: 'Nhờ sự phối hợp chặt chẽ của Alpha Books, buổi ra mắt sách của tôi đã thành công rực rỡ.', who: 'Tôn Nữ Xuân Quyên', role: 'Tác giả “Chinh Phục Cá Mập”', src: 'bookstory.alphabooks.vn' },
+  { q: 'Khi làm việc với Alpha Books, tôi không chỉ thấy họ là một đối tác, mà còn là người bạn đồng hành.', who: 'Hoàng Trung Dũng', role: 'Tác giả “31 ngày bán hàng thực chiến”', src: 'bookstory.alphabooks.vn' },
+  { q: 'Ở Alpha Books có một điều mà tôi rất ấn tượng, đó là tốc độ & sự chuyên nghiệp.', who: 'Đặng Thúy Hà', role: 'Tác giả “Thấu hiểu khách hàng cho chiến lược kinh doanh và thực thi hiệu quả”', src: 'bookstory.alphabooks.vn' },
   { q: 'Mình có ý tưởng nhưng không có thời gian, không tự tay viết được, thì tôi làm việc bằng cách trò chuyện với một biên tập viên. Cô ấy nghe, ghi chép lại từng lời của tôi, rồi hệ thống hóa lại bằng ngôn ngữ của văn viết. Sau đó tôi biên tập lại.', who: 'Lê Quốc Vinh', role: 'Tác giả “Hỏi – đáp về Công nghiệp văn hóa và Kinh tế sáng tạo”', src: 'Book Story Podcast tập 4, phút 38', photo: '/img/le-quoc-vinh.jpg' },
   { q: 'Em có theo dõi các hoạt động của Alpha Books khá lâu rồi, từ mười mấy năm trước chứ không phải gần đây.', who: 'Nguyễn Xuân Bách', role: 'Nhà sáng lập Gitiho', src: 'Book Story Podcast tập 3, phút 48', photo: '/img/g-tap3-nguyen-xuan-bach.jpg' },
 ];
@@ -85,4 +98,12 @@ export const bookstory = {
     { icon: 'users', t: 'Cộng đồng tác giả và độc giả', d: 'Độc giả đặt trước, góp quỹ và đồng hành cùng cuốn sách từ ngày đầu.' },
   ],
   founder: { name: 'Nguyễn Cảnh Bình', role: 'Chủ tịch Alpha Books, người dẫn chương trình Book Story', photo: '/img/tram/studio.jpg' },
+};
+
+// Đăng ký Book Story (theo bookstory.alphabooks.vn).
+export const register = {
+  url: 'https://bookstory.alphabooks.vn/',
+  fee: '500.000 đ / dự án',
+  items: ['Tư vấn 1:1 với chuyên viên Alpha Books', 'Bản đánh giá dự án bằng văn bản: ý tưởng, độc giả, thị trường, tính khả thi', 'Gửi trong 7 ngày làm việc (không tính cuối tuần, ngày lễ)', 'Dự án phù hợp có thể được mời lên talkshow Book Story'],
+  note: 'Phí dùng cho việc đọc và đánh giá dự án, không mua quyền lên sóng, không bảo đảm xuất bản.',
 };

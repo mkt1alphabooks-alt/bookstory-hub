@@ -4,6 +4,9 @@ import Icon from '../../Icon';
 import BookOrder from './BookOrder';
 import { htxb, getHtxb, TOPICS } from '@/data/htxb';
 import { authorLinks } from '@/data/site';
+import { personSlugOf, getPerson } from '@/lib/people';
+import { linksOf } from '@/data/links';
+import BookCampaign from './BookCampaign';
 
 export const dynamicParams = false;
 export function generateStaticParams() { return htxb.map((b) => ({ book: b.slug })); }
@@ -28,7 +31,9 @@ export default async function Book({ params }) {
   ].filter(([, v]) => v);
   const byAuthor = htxb.filter((x) => x.slug !== b.slug && x.author && x.author === b.author);
   const more = (byAuthor.length ? byAuthor : htxb.filter((x) => x.slug !== b.slug && x.topic === b.topic && x.cover)).slice(0, 5);
-  const links = authorLinks[b.author] || [];
+  const ps = personSlugOf(b.author);
+  const person = ps ? getPerson(ps) : null;
+  const links = person ? linksOf(person.slug) : (authorLinks[b.author] || []);
   const moreTitle = byAuthor.length ? `Sách khác của ${b.author}` : `Cùng chủ đề ${TOPICS[b.topic]}`;
   return (
     <>
@@ -41,7 +46,7 @@ export default async function Book({ params }) {
           <p className="eyebrow"><a href="/sach">Đặt sách</a> · <a href={`/sach?chu-de=${b.topic}#danh-muc`}>{TOPICS[b.topic]}</a></p>
           <h1>{b.title}</h1>
           {b.sub && <p className="bk-sub">{b.sub}</p>}
-          {b.author && <p className="bk-by"><a href="#tac-gia" style={{ color: 'inherit' }}>{b.author}</a></p>}
+          {b.author && <p className="bk-by"><a href={person ? `/tac-gia/${person.slug}` : '#tac-gia'} style={{ color: 'inherit' }}>{b.author}</a></p>}
           <p className="bk-price">{b.price ? vnd(b.price) : 'Giá: liên hệ'}</p>
           <div className="bk-cta">
             <a className="btn" href="#dat-sach">Đặt sách</a>
@@ -56,6 +61,7 @@ export default async function Book({ params }) {
         <h2>{b.author}</h2>
         {b.bio.length > 0 ? b.bio.map((p, i) => <p key={i}>{p}</p>) : <p className="muted">Thông tin về tác giả đang được cập nhật.</p>}
         {links.length > 0 && <div className="bk-alinks">{links.map((l) => <a key={l.u} href={l.u} target="_blank" rel="noopener noreferrer"><Icon n="bookopen" size={16} />{l.t}</a>)}</div>}
+        {person && <p style={{ margin: '14px 0 0' }}><a className="btn" href={`/tac-gia/${person.slug}`}>Xem hồ sơ tác giả</a></p>}
         {byAuthor.length > 0 && <p className="muted" style={{ marginBottom: 0 }}><a href="#sach-cung-tac-gia">{byAuthor.length} cuốn sách khác của tác giả trên BookStory Hub →</a></p>}
       </div></section>}
 
@@ -71,6 +77,7 @@ export default async function Book({ params }) {
           <div className="card">
             <p className="eyebrow">Đặt sách</p>
             <h3 style={{ marginBottom: 14 }}>{b.title}</h3>
+            <BookCampaign book={b.slug} />
             <BookOrder slug={b.slug} price={b.price} />
           </div>
         </aside>

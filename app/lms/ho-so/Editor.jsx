@@ -2,7 +2,7 @@
 import { useState } from 'react';
 import { useRouter } from 'next/navigation';
 
-const SOC = [['facebook', 'Facebook'], ['linkedin', 'LinkedIn'], ['youtube', 'YouTube'], ['web', 'Website']];
+const SOC = [['facebook', 'Facebook'], ['instagram', 'Instagram'], ['tiktok', 'TikTok'], ['youtube', 'YouTube'], ['linkedin', 'LinkedIn'], ['web', 'Website']];
 
 function resize(file, w, h) {
   return new Promise((res, rej) => {
@@ -25,7 +25,7 @@ function Counter({ v, max }) { return <small className={v.length > max ? 'over' 
 export function ProfileEditor({ slug, p, publicUrl }) {
   const router = useRouter();
   const [f, setF] = useState({ title: p.title, quote: p.quote, bio: p.bio, backstory: p.backstory, video: p.video, audio: p.audio, socials: { ...p.socials } });
-  const [img, setImg] = useState({ avatar: p.avatar, cover: p.cover });
+  const [img, setImg] = useState({ avatar: p.avatar || '/img/avatar.svg', cover: p.cover || '' });
   const [data, setData] = useState({});
   const [st, setSt] = useState({ s: 'idle' });
   const set = (k) => (e) => setF({ ...f, [k]: e.target.value });
@@ -57,7 +57,7 @@ export function ProfileEditor({ slug, p, publicUrl }) {
         </div>
         <p className="note">Ảnh tự cắt về 400×400 (đại diện) và 1440×360 (bìa) khi tải lên.</p>
       </div>
-      <label>Danh hiệu, chức danh <Counter v={f.title} max={100} /><input value={f.title} onChange={set('title')} maxLength={100} required /></label>
+      <label>Danh hiệu, chức danh <Counter v={f.title} max={100} /><input value={f.title} onChange={set('title')} maxLength={100} placeholder="Ví dụ: Chuyên gia giáo dục mầm non" /></label>
       <label>Câu trích dẫn đinh <Counter v={f.quote} max={180} /><textarea rows={2} value={f.quote} onChange={set('quote')} maxLength={180} /></label>
       <label>Tiểu sử và hành trình viết <Counter v={f.bio} max={4000} /><textarea rows={7} value={f.bio} onChange={set('bio')} maxLength={4000} /><small>Cách đoạn bằng một dòng trống.</small></label>
       <label>Hậu trường cuốn sách <Counter v={f.backstory} max={3000} /><textarea rows={5} value={f.backstory} onChange={set('backstory')} maxLength={3000} placeholder="Vì sao viết cuốn sách này, những điều chưa kể…" /></label>

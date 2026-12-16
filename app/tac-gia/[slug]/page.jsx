@@ -6,14 +6,21 @@ import { getAuthor } from '@/data/authors';
 import { getProfile, getMail, getFollowers, worksOf, SOCIALS } from '@/lib/profile';
 import { getOrderedCopies } from '@/lib/orders';
 import { FollowForm, MailForm, FormatTabs, FeedbackBtn } from './Forms';
+import PersonProfile from './PersonProfile';
+import { loadExtras, OpenCampaigns, Posts } from './Extras';
+import { getPerson } from '@/lib/people';
 
 export const dynamic = 'force-dynamic';
 
 export async function generateMetadata({ params }) {
   const { slug } = await params;
-  const a = getAuthor(slug);
+  const a = getAuthor(slug) || getPerson(slug);
   if (!a) return {};
   const p = await getProfile(slug);
+  if (!getAuthor(slug)) {
+    const d = `${a.name}${p.title ? `: ${p.title}` : ''}. Sách, bài viết, đặt trước và hộp thư độc giả trên BookStory Hub.`;
+    return { title: `${a.name} · Hồ sơ tác giả`, description: d, openGraph: { title: `${a.name} · BookStory Hub`, description: d, images: p.avatar || p.cover ? [p.avatar || p.cover] : [] } };
+  }
   const desc = `${a.name}: ${p.title}. Sách, câu chuyện, hộp thư độc giả và sự kiện trên BookStory Hub.`;
   return { title: `${a.name} · Hồ sơ tác giả`, description: desc, openGraph: { title: `${a.name} · BookStory Hub`, description: desc, images: [p.cover] } };
 }
@@ -25,9 +32,13 @@ const fmtDate = (s) => new Date(s).toLocaleDateString('vi-VN', { timeZone: 'Asia
 export default async function AuthorProfile({ params }) {
   const { slug } = await params;
   const a = getAuthor(slug);
-  if (!a) notFound();
+  if (!a) {
+    const x = getPerson(slug);
+    if (!x) notFound();
+    return <PersonProfile x={x} />;
+  }
   const special = a.tiers.find((t) => t.special);
-  const [p, mail, fol, copies] = await Promise.all([getProfile(slug), getMail(slug), getFollowers(slug), getOrderedCopies(slug)]);
+  const [p, mail, fol, copies, ex] = await Promise.all([getProfile(slug), getMail(slug), getFollowers(slug), getOrderedCopies(slug), loadExtras(slug)]);
   const { campaign, others } = worksOf(a);
   const wall = mail.filter((m) => m.mode === 'cong-khai' && m.approved && !m.hidden);
   const books = [campaign.title, ...others.map((b) => b.title)];
@@ -90,6 +101,9 @@ export default async function AuthorProfile({ params }) {
             <p className="note" style={{ marginBottom: 0 }}>Cuộc trò chuyện cùng ông Nguyễn Cảnh Bình, Chủ tịch Alpha Books, về câu chuyện đằng sau cuốn sách.</p>
           </div>
         </div></section>
+
+        <OpenCampaigns slug={slug} open={ex.open} />
+        <Posts posts={ex.posts} name={a.name} />
 
         <section className="block" id="tac-pham"><div className="wrap">
           <h2 className="panel-h">Tác phẩm</h2>

@@ -4,7 +4,7 @@ import { htxb, getHtxb, TOPICS } from '@/data/htxb';
 import { top10 } from '@/data/top10';
 import { podcasts } from '@/data/podcasts';
 import { authors } from '@/data/authors';
-import { alpha, services, highlights, voices, authorLinks, bookstory } from '@/data/site';
+import { alpha, services, highlights, highlightGroups, voices, authorLinks, bookstory } from '@/data/site';
 
 export const dynamic = 'force-dynamic';
 
@@ -20,6 +20,7 @@ const eco = [
 
 const products = [
   { icon: 'mic', href: '/podcast', t: 'Book Story Podcast', d: 'Trò chuyện cùng tác giả về câu chuyện đằng sau cuốn sách. Mỗi khách mời một buổi ghi hình, ba tập phát sóng.', cta: 'Nghe podcast' },
+  { icon: 'users', href: '/tac-gia', t: 'Tác giả', d: 'Hồ sơ hơn 100 tác giả: tiểu sử, sách, bài viết, đặt sách có chữ ký và gửi thư cho tác giả.', cta: 'Xem danh sách tác giả' },
   { icon: 'books', href: '/sach', t: 'Tủ sách', d: `${htxb.length} đầu sách Alpha Books đã phát hành, chia theo ${Object.keys(TOPICS).length} chủ đề, đặt mua ngay.`, cta: 'Vào tủ sách' },
   { icon: 'bookmark', href: '/dat-truoc', t: 'Sách đặt trước', d: 'Sách đã hoàn thiện bản thảo, chỉ vào in khi đủ số bản đặt trước. Người đặt sớm nhận quyền lợi riêng.', cta: 'Xem sách đặt trước' },
   { icon: 'rocket', href: '/gay-quy', t: 'Gây quỹ sách', d: 'Góp sức cho dự án sách từ khi còn là ý tưởng: tác giả kể, độc giả ủng hộ, sách thành hình.', cta: 'Xem dự án gây quỹ' },
@@ -126,21 +127,30 @@ export default function Home() {
 
       <section className="block tint" id="da-xuat-ban"><div className="wrap">
         <div className="hm-head">
-          <div><p className="eyebrow">Những cuốn sách đã xuất bản</p><h2 style={{ margin: 0 }}>Tác giả đã cùng Alpha Books ra sách</h2></div>
+          <div><p className="eyebrow">Những cuốn sách đã xuất bản</p><h2 style={{ margin: 0 }}>Dự án sách nổi bật</h2></div>
           <a href="/sach" style={{ fontWeight: 600 }}>Xem {htxb.length} đầu sách →</a>
         </div>
-        <div className="hm-hl">
-          {highlights.map((h) => {
-            const b = h.book && getHtxb(h.book);
-            const Tag = b ? 'a' : 'div';
-            return (
-              <Tag key={h.who} className="card hm-hlc" {...(b ? { href: `/sach/${b.slug}` } : {})}>
-                <b className="hm-copies">{h.copies}</b><span className="hm-who">{h.who}</span><span className="muted">{h.role}</span>
-                {b && <span className="hm-more">{b.title} →</span>}
-              </Tag>
-            );
-          })}
-        </div>
+        <p className="hm-intro">Không chỉ chuyên gia, doanh nhân: Alpha Books làm sách cho mỗi cá nhân, gia đình, dòng họ và tổ chức có câu chuyện, tri thức đáng lưu giữ.</p>
+        {Object.entries(highlightGroups).map(([g, label]) => (
+          <div key={g} className="hm-hlg">
+            <h3 className="hm-sub">{label}</h3>
+            <div className="hm-hl">
+              {highlights.filter((h) => h.group === g).map((h) => {
+                const b = h.book && getHtxb(h.book);
+                const Tag = b ? 'a' : 'div';
+                return (
+                  <Tag key={h.who} className="card hm-hlc" {...(b ? { href: `/sach/${b.slug}` } : {})}>
+                    <b className="hm-btitle">{h.title}</b>
+                    <span className="hm-who">{h.who}</span>
+                    <span className="muted">{h.role}</span>
+                    {(h.copies || h.note) && <span className="hm-note">{h.copies ? <b>{h.copies}</b> : null}{h.copies && h.note ? ' · ' : ''}{h.note}</span>}
+                    {b && <span className="hm-more">Xem sách →</span>}
+                  </Tag>
+                );
+              })}
+            </div>
+          </div>
+        ))}
         <div className="hm-shelf">
           {shelf.map((b) => <a key={b.slug} href={`/sach/${b.slug}`} title={b.title}><img src={b.cover} alt={`Bìa sách ${b.title}`} loading="lazy" /></a>)}
         </div>
@@ -166,12 +176,12 @@ export default function Home() {
 
       <section className="block tint" id="khach-hang"><div className="wrap">
         <p className="eyebrow">Khách hàng nói gì</p>
-        <h2>Tác giả kể về hành trình làm sách</h2>
+        <h2>Tác giả nói về Alpha Books và Book Story</h2>
         <div className="hm-voices">
           {voices.map((v) => (
             <figure key={v.who} className="card hm-voice">
               <blockquote>“{v.q}”</blockquote>
-              <figcaption><img src={v.photo} alt={v.who} loading="lazy" /><span><b>{v.who}</b><small>{v.role}</small><small className="muted">{v.src}</small></span></figcaption>
+              <figcaption>{v.photo ? <img src={v.photo} alt={v.who} loading="lazy" /> : <span className="hm-ini" aria-hidden="true">{v.who.split(' ').pop()[0]}</span>}<span><b>{v.who}</b><small>{v.role}</small><small className="muted">{v.src}</small></span></figcaption>
             </figure>
           ))}
         </div>
