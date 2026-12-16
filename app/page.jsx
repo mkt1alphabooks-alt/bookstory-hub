@@ -14,8 +14,8 @@ const eco = [
   { name: 'Sống', logo: '/img/logo/song.png' },
   { name: 'MedInsights', logo: '/img/logo/medinsights.png' },
   { name: 'Gamma', logo: '/img/logo/gamma.png' },
-  { name: 'Di sản', sub: 'Legacy' },
-  { name: 'W100', sub: 'CLB 100 người viết trẻ' },
+  { name: 'Viet Legacy Center', logo: '/img/logo-viet-legacy.png', big: true },
+  { name: 'W100 · Câu lạc bộ 100 Người Viết Có Ảnh Hưởng ở Việt Nam', logo: '/img/logo-w100.webp', big: true },
 ];
 
 const products = [
@@ -31,6 +31,14 @@ const faq = [
   ['Đặt trước và gây quỹ khác nhau thế nào?', 'Đặt trước dành cho sách đã có bản thảo, sách vào in khi đủ số bản. Gây quỹ dành cho dự án sách từ lúc chưa triển khai: số tiền ủng hộ giúp tác giả viết, biên tập và in sách.'],
   ['Tôi không tự viết được, có làm sách được không?', 'Được. Dịch vụ chắp bút của Alpha Books: bạn kể, biên tập viên ghi lại và viết thành sách, bạn duyệt từng chương.'],
   ['Doanh nghiệp đặt số lượng lớn thì sao?', 'Doanh nghiệp hay cá nhân đều chọn Gói Đặc biệt: từ 50 bản, in logo hoặc lời đề tặng, talk riêng với tác giả.'],
+];
+
+// Bài báo viết về Book Story: chỉ hiện logo, bấm vào mở bài.
+const bsPress = [
+  { outlet: 'TheLEADER', logo: '/img/press-theleader.png', url: 'https://theleader.vn/alpha-books-ra-mat-book-story-san-choi-moi-giup-y-tuong-thanh-sach-d48909.html' },
+  { outlet: 'Znews', logo: '/img/press-znews.png', url: 'https://znews.vn/tai-sao-nguoi-viet-khong-viet-nhieu-hon-ve-thoi-dai-cua-minh-post1702462.html' },
+  { outlet: 'Doanh Nhân Trẻ', logo: '/img/press-doanhnhantre.png', url: 'https://doanhnhantre.com.vn/chu-tich-alpha-books-nguyen-canh-binh-muon-co-them-sach-hay-hay-bat-dau-tu-nhung-cuoc-doi-thoai-d30563.html' },
+  { outlet: 'Đời Sống Doanh Nhân', wm: ['Đời Sống', 'Doanh Nhân'], url: 'https://doisongdoanhnhan.vn/ong-nguyen-canh-binh-mot-dan-toc-khong-chi-can-nhieu-nguoi-doc-sach-ma-con-can-nhieu-nguoi-viet-sach.html' },
 ];
 
 export default function Home() {
@@ -81,7 +89,7 @@ export default function Home() {
       <div className="wrap eco">
         <p className="eyebrow" style={{ color: 'var(--muted)', margin: 0 }}>Hệ sinh thái Alpha Books</p>
         <div className="logos">{eco.map((e) => (
-          <div key={e.name} className="logo-tile" title={e.name}>
+          <div key={e.name} className={`logo-tile${e.big ? ' big' : ''}`} title={e.name}>
             {e.logo ? <img src={e.logo} alt={e.name} loading="lazy" /> : <span className="wm"><b>{e.name}</b><small>{e.sub}</small></span>}
           </div>
         ))}</div>
@@ -162,7 +170,13 @@ export default function Home() {
 
       <section className="block" id="bao-chi"><div className="wrap">
         <p className="eyebrow">Báo chí nói gì</p>
-        <h2>Tác giả Book Story trên báo chí</h2>
+        <h2>Book Story trên báo chí</h2>
+        <div className="logos press-logos">{bsPress.map((p) => (
+          <a key={p.url} href={p.url} target="_blank" rel="noopener noreferrer" className="logo-tile" title={`Đọc bài trên ${p.outlet}`} aria-label={`Đọc bài về Book Story trên ${p.outlet}`}>
+            {p.logo ? <img src={p.logo} alt={p.outlet} loading="lazy" /> : <span className="wm press-wm"><b>{p.wm[0]}</b><b>{p.wm[1]}</b></span>}
+          </a>
+        ))}</div>
+        <h3 className="hm-sub">Tác giả Book Story trên báo chí</h3>
         <div className="hm-press">
           {pressAll.map((p) => (
             <a key={p.url} href={p.url} target="_blank" rel="noopener noreferrer" className="card hm-pr">

@@ -27,7 +27,10 @@ export async function POST(req) {
   const { listRecords } = await import('@/lib/store');
   const last = (await listRecords(`profile/${slug}`).catch(() => []))[0]?.data || {};
   const av = b.avatarData === null ? null : okImg(b.avatarData, 200000) ?? last.avatarData ?? null;
-  const cv = b.coverData === null ? null : okImg(b.coverData, 500000) ?? last.coverData ?? null;
+  const cv = b.coverData === null ? null : okImg(b.coverData, 900000) ?? last.coverData ?? null;
+  const cp = b.coverPos || {};
+  const num = (v, a, z, d) => (Number.isFinite(+v) ? Math.min(z, Math.max(a, +v)) : d);
+  data.coverPos = { x: num(cp.x, 0, 100, 50), y: num(cp.y, 0, 100, 50), z: num(cp.z, 1, 2.5, 1) };
   if (av) data.avatarData = av;
   if (cv) data.coverData = cv;
   if (!data.title) data.title = prev.title;

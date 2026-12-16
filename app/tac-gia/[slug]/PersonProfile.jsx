@@ -1,6 +1,6 @@
 import { Top, Foot } from '../../_chrome';
 import Icon from '../../Icon';
-import { getProfile, getMail, getFollowers, SOCIALS } from '@/lib/profile';
+import { getProfile, getMail, getFollowers, SOCIALS, coverStyle } from '@/lib/profile';
 import { booksOf } from '@/lib/people';
 import { linksOf } from '@/data/links';
 import { TOPICS } from '@/data/htxb';
@@ -33,7 +33,7 @@ export default async function PersonProfile({ x }) {
     <>
       <Top />
       <section className="ap-hero">
-        <div className={`ap-cover${p.cover && p.cover === x.cover ? ' soft' : ''}`}>{p.cover ? <img src={p.cover} alt="" /> : null}</div>
+        <div className={`ap-cover${p.cover && p.cover === x.cover ? ' soft' : ''}`}>{p.cover ? <img src={p.cover} alt="" style={p.cover === x.cover ? undefined : coverStyle(p)} /> : null}</div>
         <div className="wrap ap-id">
           {p.avatar ? <img className="ap-avatar" src={p.avatar} alt={`Chân dung ${x.name}`} width="160" height="160" /> : <span className="ap-avatar ap-initial" aria-hidden="true">{x.name.split(' ').pop()[0]}</span>}
           <div className="ap-id-main">

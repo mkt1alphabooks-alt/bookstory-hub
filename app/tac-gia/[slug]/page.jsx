@@ -3,7 +3,7 @@ import { Top, Foot } from '../../_chrome';
 import Icon from '../../Icon';
 import NotifyForm from '../../NotifyForm';
 import { getAuthor } from '@/data/authors';
-import { getProfile, getMail, getFollowers, worksOf, SOCIALS } from '@/lib/profile';
+import { getProfile, getMail, getFollowers, worksOf, SOCIALS, coverStyle } from '@/lib/profile';
 import { getOrderedCopies } from '@/lib/orders';
 import { FollowForm, MailForm, FormatTabs, FeedbackBtn } from './Forms';
 import PersonProfile from './PersonProfile';
@@ -57,7 +57,7 @@ export default async function AuthorProfile({ params }) {
     <>
       <Top />
       <section className="ap-hero">
-        <div className="ap-cover"><img src={p.cover} alt="" /></div>
+        <div className="ap-cover"><img src={p.cover} alt="" style={coverStyle(p)} /></div>
         <div className="wrap ap-id">
           <img className="ap-avatar" src={p.avatar} alt={`Chân dung ${a.name}`} width="160" height="160" />
           <div className="ap-id-main">
