@@ -3,6 +3,7 @@ import LmsHead from '../_Head';
 import { lmsAuthor } from '@/lib/lmsCtx';
 import { getPosts, POST_KINDS } from '@/lib/authorContent';
 import { NewPost, HideBtn } from './PostForms';
+import { DIRECT_UPLOAD, MAX_VIDEO } from '@/lib/media';
 
 export const dynamic = 'force-dynamic';
 export const metadata = { title: 'Bài viết · Khu làm việc', robots: { index: false, follow: false } };
@@ -17,7 +18,7 @@ export default async function Posts({ searchParams }) {
       <LmsHead eyebrow="Khu làm việc · Bài viết" title={c.name} sub="Bài đăng hiện ngay trên hồ sơ công khai. Ẩn bài bất cứ lúc nào." {...c} path="/lms/bai-viet" />
       <div className="dash">
         <section className="block"><div className="wrap ap-grid2 ap-top">
-          <div className="panel ap-panel"><h2 className="panel-h">Viết bài mới</h2><NewPost slug={c.slug} local={!!process.env.LOCAL_STORE_DIR} /></div>
+          <div className="panel ap-panel"><h2 className="panel-h">Viết bài mới</h2><NewPost slug={c.slug} local={DIRECT_UPLOAD} maxVideoMb={Math.round(MAX_VIDEO / 1048576)} /></div>
           <div className="panel ap-panel">
             <h2 className="panel-h">Bài đã đăng ({posts.length})</h2>
             {posts.length === 0 ? <p className="muted">Chưa có bài nào. Gợi ý: kể vì sao bạn viết cuốn sách, một trích đoạn bạn thích nhất, hoặc video chia sẻ.</p> : (

@@ -6,7 +6,6 @@ import Icon from '../../Icon';
 
 const KINDS = { 'bai-viet': 'Bài viết', 'hau-truong': 'Hậu trường viết sách', 'trich-doan': 'Trích đoạn', 'video': 'Video chia sẻ' };
 const MAX_IMAGES = 10;
-const MAX_VIDEO_MB = 200;
 
 // Thu nhỏ ảnh về cạnh dài 1600px, nén webp (hoặc jpeg nếu trình duyệt không hỗ trợ). GIF giữ nguyên.
 async function shrink(file) {
@@ -40,7 +39,8 @@ async function send({ slug, blob, ext, local, onPct }) {
   return res.pathname;
 }
 
-export function NewPost({ slug, local = false }) {
+export function NewPost({ slug, local = false, maxVideoMb = 200 }) {
+  const MAX_VIDEO_MB = maxVideoMb;
   const router = useRouter();
   const [st, setSt] = useState({ s: 'idle' });
   const [items, setItems] = useState([]); // {key,type,file,preview,pct}

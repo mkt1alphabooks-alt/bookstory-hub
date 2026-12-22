@@ -1,4 +1,4 @@
-import { get } from '@vercel/blob';
+import { get } from '@/lib/blob';
 import { LOCAL } from '@/lib/media';
 
 const TYPES = { webp: 'image/webp', jpg: 'image/jpeg', png: 'image/png', gif: 'image/gif', mp4: 'video/mp4', webm: 'video/webm', mov: 'video/quicktime' };
