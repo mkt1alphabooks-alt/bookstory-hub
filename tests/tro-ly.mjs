@@ -50,7 +50,7 @@ try {
   assert.equal(claude().length, 1); assert.equal(gui().length, 1);
   const hoi = claude()[0].body.messages[0].content;
   assert.ok(hoi.includes('tiểu thuyết hư cấu') && hoi.includes('phi hư cấu'));
-  assert.ok(gui()[0].body.message.text.includes('trợ lý tự động')); ok('gộp tin liền nhau, không trả lời trùng, có tự giới thiệu');
+  assert.ok(gui()[0].body.message.text.includes('trả lời tự động')); ok('gộp tin liền nhau, không trả lời trùng, có tự giới thiệu');
 
   await bl('c1', 'Có nhận thơ không?'); await bl('c2', 'ad tự trả lời', { id: 'PAGE' }); await ngu(2000);
   assert.ok(goi.some((g) => g.url.includes('/c1/comments') && g.body?.message.includes('nhắn chi tiết')));
@@ -61,6 +61,8 @@ try {
 
   goi.length = 0; traLoi = { ...traLoi, hanh_dong: 'chuyen_nguoi' }; await tin('m4', 'Tôi muốn hoàn phí', 'D'); await ngu(2000);
   assert.equal(gui().length, 0); assert.ok((await trang()).includes('hoàn phí')); ok('câu khó chờ người');
+  goi.length = 0; traLoi = { ...traLoi, hanh_dong: 'tra_loi', tin_nhan: 'STK 0123456789012' }; await tin('m9', 'Cho xin số tài khoản', 'I'); await ngu(2000);
+  assert.equal(gui().length, 0); traLoi.tin_nhan = 'STK 03101010147035'; await tin('m10', 'STK?', 'K'); await ngu(2000); assert.equal(gui().length, 1); ok('chặn số tài khoản lạ, cho qua số đúng');
   goi.length = 0; await day({ messaging: [{ sender: { id: 'E' }, timestamp: Date.now(), message: { mid: 'm5', attachments: [{ type: 'image' }] } }] }); await ngu(2000);
   assert.equal(claude().length + gui().length, 0); ok('khách gửi ảnh chờ người');
   goi.length = 0; nhanLoi = true; traLoi = { ...traLoi, hanh_dong: 'tra_loi' }; await tin('m6', 'Lỗi gửi', 'F'); await ngu(2000); nhanLoi = false;

@@ -53,7 +53,7 @@
    "n": 7,
    "nhom": 0,
    "hoi": "Tôi chỉ có một ý tưởng, chưa có đề cương, có tham gia được không?",
-   "dap": "Có. Nếu mới có ý tưởng, bạn làm đề cương và bản viết mẫu khoảng 5.000 chữ để chuyên gia có căn cứ tư vấn. Sau khi bạn đăng ký, chuyên viên gửi mẫu Book Proposal qua Zalo để bạn hoàn thiện.",
+   "dap": "Có. Nếu mới có ý tưởng, bạn làm đề cương và bản viết mẫu khoảng 5.000 chữ để chuyên gia có căn cứ tư vấn. Mẫu Book Proposal được gửi qua Zalo để bạn hoàn thiện.",
    "daSua": true
   },
   {
@@ -239,14 +239,14 @@
    "n": 37,
    "nhom": 3,
    "hoi": "Nếu sau này ký dịch vụ hoặc hợp đồng xuất bản thì 500.000 đồng có được trừ không?",
-   "dap": "Phí 500.000đ được khấu trừ nếu hai bên ký hợp đồng xuất bản. Cách khấu trừ cụ thể do chuyên viên trao đổi khi làm hợp đồng.",
+   "dap": "Phí 500.000đ được khấu trừ nếu hai bên ký hợp đồng xuất bản. Cách khấu trừ cụ thể ghi trong hợp đồng.",
    "daSua": true
   },
   {
    "n": 38,
    "nhom": 3,
    "hoi": "Người khó khăn tài chính có được miễn phí không?",
-   "dap": "Hiện chưa có suất miễn phí được công bố. Trường hợp khó khăn, chuyên viên sẽ ghi nhận và phản hồi riêng.",
+   "dap": "Hiện chưa có suất miễn phí được công bố. Trường hợp khó khăn, bạn nhắn cụ thể để Book Story xem xét riêng.",
    "daSua": true
   },
   {
@@ -377,7 +377,7 @@
    "n": 59,
    "nhom": 5,
    "hoi": "Nếu tôi gửi lại sau khi sửa thì có mất phí lần nữa không?",
-   "dap": "Tùy trường hợp. Bổ sung theo yêu cầu trong cùng vòng thẩm định thường không phát sinh phí. Nếu bạn nộp lại một dự án đã thay đổi lớn sau khi vòng cũ kết thúc, có thể phát sinh phí mới vì Book Story cần đọc và đánh giá lại từ đầu. Chuyên viên sẽ cho bạn biết cụ thể khi bạn gửi lại."
+   "dap": "Tùy trường hợp. Bổ sung theo yêu cầu trong cùng vòng thẩm định thường không phát sinh phí. Nếu bạn nộp lại một dự án đã thay đổi lớn sau khi vòng cũ kết thúc, có thể phát sinh phí mới vì Book Story cần đọc và đánh giá lại từ đầu. Book Story sẽ báo cụ thể khi bạn gửi lại."
   },
   {
    "n": 60,
@@ -615,7 +615,7 @@
    "n": 98,
    "nhom": 9,
    "hoi": "Tôi có thể yêu cầu xóa hồ sơ không?",
-   "dap": "Bạn có thể đề nghị Book Story ngừng sử dụng hồ sơ của bạn cho các mục đích tiếp theo, trừ dữ liệu cần lưu để tuân thủ pháp luật hoặc chứng minh giao dịch/thỏa thuận đã phát sinh. Hãy liên hệ chuyên viên để được hướng dẫn cách gửi yêu cầu."
+   "dap": "Bạn có thể đề nghị Book Story ngừng sử dụng hồ sơ của bạn cho các mục đích tiếp theo, trừ dữ liệu cần lưu để tuân thủ pháp luật hoặc chứng minh giao dịch/thỏa thuận đã phát sinh. Bạn nhắn yêu cầu tại đây hoặc gửi email htxb@alphabooks.vn."
   },
   {
    "n": 99,
