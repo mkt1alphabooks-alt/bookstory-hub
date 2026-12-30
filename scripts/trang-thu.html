@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8"><title>Trợ lý tư vấn Book Story</title>
+<meta name="claude:search" content="Công cụ soạn câu trả lời tư vấn khách cho Book Story. Người dùng dán bình luận hoặc tin nhắn của khách, chọn kênh, nhận câu trả lời để sửa và sao chép. Có ô tra cứu 99 câu hỏi thường gặp. Giao diện đen, trắng, đỏ.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#121212);--ink:light-dark(#0b0b0b,#f4f4f4);--mut:light-dark(#5a5a5a,#b5b5b5);--line:light-dark(#cfcfcf,#444);--soft:light-dark(#f4f4f4,#1e1e1e);--red:#d40a0a;--redt:light-dark(#b80808,#ff7a7a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 'Be Vietnam Pro',system-ui,sans-serif;overflow-x:clip;overflow-wrap:break-word}
+.w{max-width:1160px;margin:auto;padding:0 20px}
+header{background:#0b0b0b;color:#fff;padding:22px 0 26px}
+header .w{display:flex;flex-wrap:wrap;gap:14px 28px;align-items:center}
+header img{height:46px;width:auto}
+h1{font-size:clamp(26px,4vw,36px);line-height:1.15;margin:0;font-weight:800;text-wrap:balance}
+h2{font-size:22px;line-height:1.25;margin:0 0 12px;font-weight:800;text-wrap:balance}
+.tool{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.tool>section{padding:28px 0}.tool>section:first-child{padding-right:32px}.tool>section:last-child{padding-left:32px;border-left:1px solid var(--line)}
+label,legend{font-weight:600;display:block;margin-bottom:6px;padding:0}
+textarea,input[type=search],input[type=text]{width:100%;font:inherit;color:inherit;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:12px;min-height:44px}
+textarea{resize:vertical;field-sizing:content;display:block}
+fieldset{border:0;padding:0;margin:0 0 18px}.ch{display:flex;gap:10px;flex-wrap:wrap}
+.ch label{margin:0;display:flex;gap:8px;align-items:center;border:1px solid var(--line);border-radius:8px;padding:9px 16px;min-height:44px;cursor:pointer}
+.ch label:has(:checked){border-color:var(--red);box-shadow:inset 0 0 0 1px var(--red)}.ch input{accent-color:var(--red);width:18px;height:18px;margin:0}
+button{font:inherit;font-weight:600;min-height:44px;padding:10px 20px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:inherit;cursor:pointer}
+button.p{background:var(--red);border-color:var(--red);color:#fff}button:disabled{opacity:.55;cursor:default}
+:focus-visible{outline:3px solid var(--redt);outline-offset:2px}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}.g{margin-bottom:18px}
+details summary{cursor:pointer;min-height:44px;padding:9px 0;font-weight:600}
+.st{margin:0 0 16px;padding:12px 14px;background:var(--soft);border-radius:8px}.st b{color:var(--redt)}
+.mut{color:var(--mut);font-size:14px;margin:8px 0 0}
+.faq{background:var(--soft);padding:36px 0 48px}.faq details{border-top:1px solid var(--line)}.faq summary{padding:12px 0}.faq p{margin:0 0 12px;max-width:75ch;white-space:pre-wrap}.faq details button{margin-bottom:16px}
+#ds{margin-top:18px}[hidden]{display:none!important}
+@media(max-width:760px){.tool{grid-template-columns:minmax(0,1fr)}.tool>section:first-child{padding-right:0;padding-bottom:20px}.tool>section:last-child{padding-left:0;border-left:0;border-top:1px solid var(--line)}}
+</style></head><body>
+<header><div class="w"><img src="__LOGO__" alt="Book Story"><h1>Trợ lý tư&nbsp;vấn khách&nbsp;hàng</h1></div></header>
+<main><div class="w tool">
+<section aria-label="Khách hỏi">
+<fieldset><legend>Khách hỏi ở đâu?</legend><div class="ch"><label><input type="radio" name="kenh" id="k-tn" value="tin_nhan" checked>Tin nhắn</label><label><input type="radio" name="kenh" id="k-bl" value="binh_luan">Bình luận</label></div></fieldset>
+<div class="g"><label for="hoi">Lời của khách</label><textarea id="hoi" rows="5">Mình viết tiểu thuyết hư cấu thì bên mình có nhận tư vấn bản thảo ko ạ
+Hay chỉ nhận sách phi hư cấu.</textarea></div>
+<details class="g"><summary>Thêm phần đã trao đổi trước đó</summary><label for="truoc">Dán hội thoại cũ, nếu có</label><textarea id="truoc" rows="4"></textarea></details>
+<div class="row"><button class="p" id="soan">Soạn câu trả lời</button><button id="moi">Khách mới</button></div>
+</section>
+<section aria-label="Câu trả lời">
+<p class="st" id="tt" role="status">Câu mẫu, soạn theo quy tắc ngày 30/12/2026. Dán lời khách khác rồi bấm Soạn câu trả lời.</p>
+<div class="g" id="o-bl" hidden><label for="bl">Trả lời công khai dưới bình luận</label><textarea id="bl" rows="2"></textarea><div class="row"><button data-c="bl">Sao chép</button></div></div>
+<div class="g"><label for="tn">Tin nhắn gửi khách</label><textarea id="tn" rows="8">Dạ có ạ, Book Story nhận tư vấn bản thảo ở mọi thể loại, gồm cả tiểu thuyết hư cấu.
+
+Anh/chị gửi bản thảo hoặc phần đã viết, chuyên gia sẽ đọc và gửi lại bản tư vấn bằng văn bản về nội dung, độc giả, thị trường và định hướng xuất bản. Phí tư vấn là 500.000đ/dự án, thời gian 7 ngày làm việc. Còn việc hợp tác xuất bản sẽ được xem xét riêng theo từng bản thảo ạ.
+
+Truyện của anh/chị đã viết xong hay đang viết dở ạ?</textarea><div class="row"><button class="p" data-c="tn">Sao chép</button></div></div>
+<label for="sua">Muốn sửa gì?</label><input type="text" id="sua" placeholder="Ví dụ: ngắn hơn, thêm link đăng ký"><div class="row"><button id="lai">Soạn lại theo ý này</button></div>
+</section></div>
+<section class="faq"><div class="w"><h2>Tra nhanh 99&nbsp;câu&nbsp;hỏi</h2><label for="tim">Tìm theo từ khóa, gõ không dấu cũng được</label><input type="search" id="tim" placeholder="Ví dụ: phí, bản quyền, lên sóng"><p class="mut" id="dem"></p><div id="ds"></div></div></section>
+</main>
+<script type="application/json" id="faq">__FAQ__</script>
+<script>
+{
+__NHACVIEC__
+const $=(i)=>document.getElementById(i), faq=JSON.parse($('faq').textContent);
+const HD=dungHuongDan(faq);
+const kenh=()=>$('k-bl').checked?'binh_luan':'tin_nhan';
+const doiKenh=()=>{$('o-bl').hidden=kenh()!=='binh_luan'};
+$('k-bl').addEventListener('change',doiKenh);$('k-tn').addEventListener('change',doiKenh);
+const bao=(dam,t)=>{$('tt').replaceChildren();if(dam){const b=document.createElement('b');b.textContent=dam+' ';$('tt').append(b)}$('tt').append(t)};
+const chep=async(o,nut)=>{const cu=nut.textContent;try{await navigator.clipboard.writeText(o);nut.textContent='Đã sao chép'}catch{nut.textContent='Chưa chép được, hãy bôi đen để chép'}setTimeout(()=>nut.textContent=cu,1800)};
+document.querySelectorAll('[data-c]').forEach(b=>b.addEventListener('click',()=>chep($(b.dataset.c).value,b)));
+let ban=false,luot=0;
+const LOI={rate_limited:'Đang quá nhiều lượt, thử lại sau ít phút.',not_granted:'Bạn chưa cho phép trang này dùng Claude.'};
+async function soan(sua){
+  const hoi=$('hoi').value.trim();
+  if(!hoi){bao('','Dán lời của khách trước đã.');$('hoi').focus();return}
+  if(ban)return;ban=true;const toi=++luot;$('soan').disabled=$('lai').disabled=true;bao('','Đang soạn...');
+  const k=kenh();
+  try{
+    const sample=await claude.use('sample');
+    if(!sample)throw{code:'khong_co'};
+    const truoc=$('truoc').value.trim();
+    let p=HD+'\n\n'+dungCauHoi({kenh:k,hoiThoai:[{vai:'khach',text:hoi}]});
+    if(truoc)p+='\n\nPhần đã trao đổi trước đó, do người phụ trách dán vào:\n'+truoc;
+    if(sua)p+='\n\nBản đang có:\n'+JSON.stringify({tin_nhan:$('tn').value,binh_luan:k==='binh_luan'?$('bl').value:''})+'\nNgười phụ trách muốn sửa: '+sua;
+    const kq=kiemTra(await sample.json(p+'\n\nChỉ trả về đối tượng JSON.'),k);
+    if(toi!==luot)return;
+    $('tn').value=kq.tin_nhan;$('bl').value=kq.binh_luan;
+    const nguon=kq.cau_so.length?` Dựa trên câu ${kq.cau_so.join(', ')}.`:'';
+    bao({tra_loi:'Gửi được.',chuyen_nguoi:'Cần bạn xem trước khi gửi.',bo_qua:'Không cần trả lời.'}[kq.hanh_dong],kq.ghi_chu+nguon);
+  }catch(e){if(toi===luot)bao('Chưa soạn được.',LOI[e?.code]||(e?.code==='khong_co'?'Trang này cần mở trên claude.ai khi đã đăng nhập. Bạn vẫn tra được 99 câu hỏi bên dưới.':'Hãy bấm lại, hoặc tra 99 câu hỏi bên dưới.'))}
+  finally{ban=false;$('soan').disabled=$('lai').disabled=false}
+}
+$('soan').addEventListener('click',()=>soan(''));
+$('lai').addEventListener('click',()=>{const s=$('sua').value.trim();if(s)soan(s);else $('sua').focus()});
+$('moi').addEventListener('click',()=>{luot++;for(const i of['hoi','truoc','tn','bl','sua'])$(i).value='';bao('','Dán lời của khách rồi bấm Soạn câu trả lời.');$('hoi').focus()});
+const bo=(s)=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/g,'d');
+const muc=faq.cau.map(c=>{const d=document.createElement('details'),s=document.createElement('summary'),p=document.createElement('p'),b=document.createElement('button');s.textContent=`${c.n}. ${c.hoi}`;p.textContent=c.dap;b.textContent='Sao chép';b.addEventListener('click',()=>chep(c.dap,b));d.append(s,p,b);$('ds').append(d);return[d,bo(c.hoi+' '+c.dap)]});
+const loc=()=>{const cum=bo($('tim').value).trim(),q=cum.split(/\s+/).filter(Boolean),coCum=muc.some(([,t])=>t.includes(cum));let n=0;for(const[d,t]of muc){const ok=coCum?t.includes(cum):q.every(x=>t.includes(x));d.hidden=!ok;n+=ok}$('dem').textContent=n?`${n} câu`:'Không có câu nào khớp. Thử từ khóa khác.'};
+$('tim').addEventListener('input',loc);loc();doiKenh();
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value;const I=['k-tn','k-bl','hoi','truoc','bl','tn','sua','tim'];h?.snapshot(()=>({f:I.map(i=>[i,v($(i))])}));h?.ready(d=>{d?.f?.forEach(([i,x])=>{const e=$(i);if(!e||v(e)===x)return;if(typeof x==='boolean'){if(x)e.click()}else{e.value=x;e.dispatchEvent(new Event('input',{bubbles:true}))}})})</script>
+</body></html>

@@ -27,3 +27,16 @@ Cần biến `BLOB_READ_WRITE_TOKEN` (Vercel tự thêm khi nối Blob store và
 npm install
 npm run dev
 ```
+
+## Trợ lý tư vấn khách (Fanpage)
+Khách nhắn tin hoặc bình luận trên Fanpage, Claude soạn câu trả lời từ `data/tro-ly/faq.json` (99 câu) và `SU_THAT` trong `lib/tro-ly/nhacViec.js`. Trang duyệt: `/quan-tri/tro-ly`.
+
+Biến `TRO_LY_CHE_DO`: để trống là tắt; `nhap` là soạn sẵn, chờ người bấm Gửi; `tu_dong` là tự gửi câu chắc chắn, câu khó vẫn chờ người.
+
+Cách bật:
+1. Tạo ứng dụng tại developers.facebook.com, nối Fanpage. Cần quyền `pages_messaging`, `pages_manage_metadata`, `pages_read_engagement`, `pages_read_user_content`, `pages_manage_engagement` ở mức Advanced Access (Meta duyệt ứng dụng) thì mới nhận được tin của khách ngoài nhóm quản trị ứng dụng.
+2. Đặt biến môi trường: `ANTHROPIC_API_KEY`, `META_APP_ID`, `META_APP_SECRET`, `META_PAGE_ID`, `META_PAGE_TOKEN`, `META_VERIFY_TOKEN` (tự đặt), `TRO_LY_CHE_DO=nhap`. Tùy chọn: `TRO_LY_MODEL`, `META_GRAPH_VERSION`.
+3. Webhook: `https://<tên miền>/api/meta/webhook`, chọn các trường `messages`, `message_echoes`, `feed`, rồi đăng ký Fanpage vào ứng dụng.
+4. Nhắn thử bằng tài khoản có vai trò trong ứng dụng, xem câu soạn ở `/quan-tri/tro-ly`. Chỉ chuyển sang `tu_dong` khi đã được duyệt.
+
+Kiểm thử: `npm run build && node tests/tro-ly.mjs`. Dựng lại trang dùng thử: `node scripts/tao-trang-thu.mjs <file.html>`.

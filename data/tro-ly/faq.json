@@ -1,0 +1,627 @@
+{
+ "nhom": [
+  "BOOK STORY LÀ GÌ? AI NÊN THAM GIA?",
+  "BOOK STORY NHẬN NHỮNG LOẠI SÁCH NÀO?",
+  "HỒ SƠ VÀ BOOK PROPOSAL",
+  "PHÍ THẨM ĐỊNH 500.000 ĐỒNG",
+  "AI SẼ TƯ VẤN CHO TÔI?",
+  "QUY TRÌNH, THỜI GIAN VÀ PHẢN HỒI",
+  "LÊN SÓNG, TALKSHOW VÀ BOOK CLINIC",
+  "XUẤT BẢN, HỢP ĐỒNG VÀ DỊCH VỤ SAU THẨM ĐỊNH",
+  "TÀI TRỢ, ĐỘC GIẢ VÀ HUY ĐỘNG NGUỒN LỰC",
+  "BẢO MẬT, BẢN QUYỀN VÀ PHÁP LÝ"
+ ],
+ "cau": [
+  {
+   "n": 1,
+   "nhom": 0,
+   "hoi": "BOOK STORY là gì?",
+   "dap": "BOOK STORY là chương trình của Alpha Books/Alpha Knowledge Group nhằm tìm kiếm, thẩm định và phát triển những câu chuyện, kinh nghiệm, tri thức và tư liệu có khả năng trở thành một dự án sách nghiêm túc. Book Story không chỉ chờ các bản thảo đã hoàn thành mà đi sớm hơn: từ lúc người viết mới có câu chuyện, đề cương, một phần bản thảo hoặc kho tư liệu. Mục tiêu là giúp người tham gia nhìn rõ hơn cuốn sách của mình: viết cho ai, giá trị cốt lõi là gì, cấu trúc thế nào, cần bổ sung gì và có khả năng đi tiếp đến xuất bản hay không."
+  },
+  {
+   "n": 2,
+   "nhom": 0,
+   "hoi": "BOOK STORY có phải là một cuộc thi viết sách không?",
+   "dap": "Không. BOOK STORY không tổ chức theo mô hình thi - chấm giải - trao thưởng. Đây là một hệ thống tuyển chọn và phát triển dự án. Một hồ sơ có thể được đánh giá là chưa phù hợp để lên sóng nhưng vẫn có tiềm năng để tiếp tục hoàn thiện; ngược lại, một câu chuyện hấp dẫn trên truyền hình chưa chắc đã đủ điều kiện trở thành một cuốn sách tốt."
+  },
+  {
+   "n": 3,
+   "nhom": 0,
+   "hoi": "BOOK STORY có phải là dịch vụ tư vấn viết sách không?",
+   "dap": "Book Story đọc, đánh giá dự án sách và gửi bản tư vấn bằng văn bản. Biên tập chuyên sâu, chấp bút, nghiên cứu bổ sung hay dịch vụ xuất bản không nằm trong phí 500.000đ và là thỏa thuận riêng.",
+   "daSua": true
+  },
+  {
+   "n": 4,
+   "nhom": 0,
+   "hoi": "Ai có thể tham gia?",
+   "dap": "Book Story mở cho nhiều nhóm: doanh nhân, bác sĩ, giáo viên, nhà khoa học, luật sư, kỹ sư, cán bộ nghỉ hưu, người làm nghề đặc thù, người cao tuổi có ký ức và tư liệu, người trẻ có trải nghiệm đáng chú ý, hay bất kỳ ai có một câu chuyện hoặc hệ tri thức có khả năng tạo giá trị cho người đọc. Điều quan trọng không phải là danh tiếng mà là chất liệu, mức độ nghiêm túc và khả năng phát triển thành tác phẩm."
+  },
+  {
+   "n": 5,
+   "nhom": 0,
+   "hoi": "Tôi chưa từng viết sách, có nên tham gia không?",
+   "dap": "Tùy. BOOK STORY được thiết kế chính để tìm những người có chất liệu nhưng chưa chắc đã là người viết chuyên nghiệp. Tuy nhiên, bạn vẫn cần chứng minh rằng mình sẵn sàng chuyển từ “tôi có một câu chuyện” sang “tôi có một dự án sách”: có độc giả mục tiêu, đề cương, phần viết mẫu, nguồn tư liệu và kế hoạch hoàn thành."
+  },
+  {
+   "n": 6,
+   "nhom": 0,
+   "hoi": "Tôi không nổi tiếng thì có cơ hội không?",
+   "dap": "Có. BOOK STORY không dùng độ nổi tiếng hay số lượng người theo dõi làm tiêu chí chính. Một người bình thường nhưng có trải nghiệm hiếm, tri thức nghề nghiệp sâu, tư liệu độc đáo hoặc góc nhìn có ích cho xã hội hoàn toàn có thể được đánh giá cao hơn một người nổi tiếng nhưng dự án sách mờ nhạt."
+  },
+  {
+   "n": 7,
+   "nhom": 0,
+   "hoi": "Tôi chỉ có một ý tưởng, chưa có đề cương, có tham gia được không?",
+   "dap": "Có. Nếu mới có ý tưởng, bạn làm đề cương và bản viết mẫu khoảng 5.000 chữ để chuyên gia có căn cứ tư vấn. Sau khi bạn đăng ký, chuyên viên gửi mẫu Book Proposal qua Zalo để bạn hoàn thiện.",
+   "daSua": true
+  },
+  {
+   "n": 8,
+   "nhom": 0,
+   "hoi": "Tôi chỉ muốn hỏi nhanh “ý tưởng này có hay không” thì sao?",
+   "dap": "Book Story không tư vấn qua những câu hỏi rời rạc kiểu “tôi có câu chuyện này, viết thành sách được không?”, vì chỉ vài dòng thì chưa đủ thông tin để nhận xét nghiêm túc cho bạn. Cách nhanh nhất là hoàn thiện mẫu Book Proposal. Quá trình này cũng giúp bạn tự kiểm tra ý tưởng của mình đã chín đến đâu."
+  },
+  {
+   "n": 9,
+   "nhom": 0,
+   "hoi": "BOOK STORY có chỉ dành cho tác giả của Alpha Books không?",
+   "dap": "Không. Người tham gia không bắt buộc phải là tác giả hiện hữu của Alpha Books. Book Story có thể phát hiện và tư vấn dự án mới, kể cả khi sau đó tác giả lựa chọn một đơn vị xuất bản khác, trừ trường hợp hai bên ký một thỏa thuận riêng về hợp tác hoặc độc quyền."
+  },
+  {
+   "n": 10,
+   "nhom": 0,
+   "hoi": "Mục tiêu cuối cùng của BOOK STORY là gì?",
+   "dap": "Book Story muốn tạo ra những cuốn sách tốt hơn, không chỉ nhiều video hay nhiều hồ sơ. Hành trình mong muốn là: người có chất liệu tìm đến → dự án được thẩm định → bản thảo tốt lên → độc giả xuất hiện sớm → đối tác, nhà tài trợ phù hợp xuất hiện → một số dự án tiến tới xuất bản."
+  },
+  {
+   "n": 11,
+   "nhom": 1,
+   "hoi": "BOOK STORY nhận những thể loại nào?",
+   "dap": "Book Story nhận tư vấn bản thảo và ý tưởng sách ở mọi thể loại, cả hư cấu và phi hư cấu. Việc hợp tác xuất bản được xem xét riêng theo từng dự án.",
+   "daSua": true
+  },
+  {
+   "n": 12,
+   "nhom": 1,
+   "hoi": "Có nhận tiểu thuyết không?",
+   "dap": "Có. Book Story nhận tư vấn tiểu thuyết và các dòng hư cấu khác. Với tiểu thuyết, nên gửi nhiều hơn phần viết mẫu để chuyên gia đánh giá giọng văn, cốt truyện, nhân vật và cấu trúc. Việc hợp tác xuất bản được xem xét riêng theo từng bản thảo.",
+   "daSua": true
+  },
+  {
+   "n": 13,
+   "nhom": 1,
+   "hoi": "Có nhận thơ không?",
+   "dap": "Có. Book Story nhận tư vấn bản thảo thơ. Nên nêu rõ ý tưởng tập thơ và độc giả hướng tới. Việc hợp tác xuất bản được xem xét riêng.",
+   "daSua": true
+  },
+  {
+   "n": 14,
+   "nhom": 1,
+   "hoi": "Có nhận sách thiếu nhi không?",
+   "dap": "Có. Với sách thiếu nhi, bạn hãy làm rõ độ tuổi, mục tiêu giáo dục/giải trí, hình thức kể chuyện, yếu tố hình ảnh và người mua thực tế là phụ huynh, nhà trường hay trẻ em. Nếu sách cần minh họa, bạn nên gửi kèm sketch hoặc mô tả phong cách hình ảnh để việc thẩm định đầy đủ hơn."
+  },
+  {
+   "n": 15,
+   "nhom": 1,
+   "hoi": "Có nhận sách kinh doanh và quản trị không?",
+   "dap": "Có, đặc biệt nếu tác giả có kinh nghiệm thật, case study, dữ liệu hoặc phương pháp riêng. BOOK STORY sẽ quan tâm câu hỏi: cuốn sách này giải quyết vấn đề gì mà độc giả doanh nghiệp đang gặp, khác gì so với các sách đã có, và tác giả có đủ bằng chứng/case thực tế để tạo độ tin cậy hay không."
+  },
+  {
+   "n": 16,
+   "nhom": 1,
+   "hoi": "Có nhận hồi ký, tự truyện, hồi ức gia đình không?",
+   "dap": "Có. Nhưng không phải mọi câu chuyện đời đều tự động thành sách. đội ngũ thẩm định sẽ xem câu chuyện có ý nghĩa nào vượt ra ngoài cá nhân: một thời kỳ lịch sử, một ngành nghề, một bài học, một thân phận, một trải nghiệm có thể giúp người đọc hiểu sâu hơn về xã hội hay con người."
+  },
+  {
+   "n": 17,
+   "nhom": 1,
+   "hoi": "Có nhận sách chuyên môn sâu như y khoa, luật, kỹ thuật không?",
+   "dap": "Tùy. Với dự án chuyên môn, BOOK STORY sẽ mời hoặc tham khảo biên tập viên/chuyên gia phù hợp khi cần. Mục tiêu là vừa kiểm tra độ chính xác vừa đánh giá khả năng chuyển hóa tri thức chuyên ngành thành một cuốn sách mà độc giả mục tiêu thực sự có thể đọc và sử dụng."
+  },
+  {
+   "n": 18,
+   "nhom": 1,
+   "hoi": "Có nhận sách học thuật không?",
+   "dap": "Có thể, nếu dự án có định hướng xuất bản rõ. Một công trình thuần học thuật cần quy trình phản biện khác với sách đại chúng; vì vậy Book Story sẽ xác định ngay từ đầu đó là monograph học thuật, sách phổ biến tri thức hay sách dành cho công chúng rộng hơn để chọn người tư vấn phù hợp."
+  },
+  {
+   "n": 19,
+   "nhom": 1,
+   "hoi": "Tôi đã có bản thảo gần hoàn chỉnh thì có tham gia được không?",
+   "dap": "Có. Trường hợp này thẩm định sẽ đi sâu hơn vào cấu trúc tổng thể, chỗ thừa - thiếu, độ lặp, giọng văn, sức mạnh của luận đề, thị trường và kế hoạch xuất bản. Bạn nên nộp bản thảo cùng một Book Proposal tóm tắt để người đọc không phải tự suy đoán mục tiêu của tác phẩm."
+  },
+  {
+   "n": 20,
+   "nhom": 1,
+   "hoi": "Tôi đã xuất bản sách rồi, có thể đưa dự án mới vào không?",
+   "dap": "Có. BOOK STORY không chỉ dành cho người viết lần đầu. Tác giả đã có sách có thể dùng chương trình để kiểm tra một dự án mới, đặc biệt khi muốn thử một chủ đề mới, một nhóm độc giả mới hoặc muốn xây dựng độc giả từ trước khi xuất bản."
+  },
+  {
+   "n": 21,
+   "nhom": 2,
+   "hoi": "Book Proposal là gì?",
+   "dap": "Book Proposal là hồ sơ trình bày một dự án sách theo cấu trúc thống nhất. Nó cho phép đội ngũ thẩm định hiểu nhanh: bạn muốn viết cuốn gì, vì sao nó cần tồn tại, ai sẽ đọc, điểm khác biệt ở đâu, cấu trúc dự kiến thế nào, bạn có bao nhiêu tư liệu và khả năng hoàn thành ra sao."
+  },
+  {
+   "n": 22,
+   "nhom": 2,
+   "hoi": "Book Proposal cần những phần nào?",
+   "dap": "Một Book Proposal tối thiểu gồm: tên sách/tên dự án tạm thời; one-line pitch; giới thiệu tác giả; tóm tắt dự án khoảng 500–800 chữ; độc giả mục tiêu khoảng 200–300 chữ; 3–5 điểm khác biệt; đề cương 8–12 chương; bản viết mẫu 3.000–5.000 chữ; danh mục tư liệu; tiến độ và kế hoạch hoàn thành 3–6 tháng; cam kết về bản quyền, tính xác thực và quyền riêng tư."
+  },
+  {
+   "n": 23,
+   "nhom": 2,
+   "hoi": "Proposal phải dài bao nhiêu?",
+   "dap": "Nên gọn, thông thường không quá 10–12 trang nếu không tính phần viết mẫu. Mục tiêu của Proposal là giúp người thẩm định nhìn thấy bộ khung của dự án, không phải thay thế toàn bộ bản thảo."
+  },
+  {
+   "n": 24,
+   "nhom": 2,
+   "hoi": "Đề cương chương cần chi tiết đến đâu?",
+   "dap": "Mỗi chương gồm tên dự kiến và 3–5 dòng mô tả nội dung, câu hỏi hoặc luận điểm chính. Một đề cương chỉ liệt kê tiêu đề chương mà không nói rõ mỗi chương giải quyết điều gì thì chưa đủ để đánh giá."
+  },
+  {
+   "n": 25,
+   "nhom": 2,
+   "hoi": "Phần viết mẫu nên là chương nào?",
+   "dap": "Nên chọn phần đại diện tốt nhất cho giọng viết và bản chất của cuốn sách. Không nhất thiết phải là chương 1. Nếu dự án có nhiều phong cách khác nhau, bạn có thể chọn hai đoạn/chương mẫu nhưng tổng dung lượng nên nằm trong phạm vi hợp lý để đội ngũ có thể đọc kỹ."
+  },
+  {
+   "n": 26,
+   "nhom": 2,
+   "hoi": "Tôi có bản thảo rồi thì có cần làm Proposal nữa không?",
+   "dap": "Có. Proposal giúp đội ngũ hiểu mục tiêu, độc giả và luận đề trước khi đọc bản thảo. Đây cũng là cách kiểm tra xem tác giả có nhìn thấy cuốn sách như một sản phẩm hoàn chỉnh hay mới chỉ đang tích lũy nội dung."
+  },
+  {
+   "n": 27,
+   "nhom": 2,
+   "hoi": "Tôi có thể dùng AI để hỗ trợ làm Proposal không?",
+   "dap": "Có thể dùng AI để hỗ trợ cấu trúc, diễn đạt hoặc rà soát, nhưng không được dùng AI để tạo ra dữ liệu, trải nghiệm hay trích dẫn không có thật. Tác giả chịu trách nhiệm về tính xác thực, quyền sở hữu và nội dung cuối cùng của hồ sơ."
+  },
+  {
+   "n": 28,
+   "nhom": 2,
+   "hoi": "BOOK STORY có viết Proposal hộ tôi không?",
+   "dap": "Không trong vòng thẩm định cơ bản. Nếu bạn chưa thể tự mô tả cuốn sách, đó là tín hiệu dự án còn quá sớm. Một số trường hợp có thể phát sinh dịch vụ tư vấn phát triển Proposal riêng, nhưng phải có thỏa thuận và chi phí riêng."
+  },
+  {
+   "n": 29,
+   "nhom": 2,
+   "hoi": "Nếu hồ sơ thiếu một vài mục thì sao?",
+   "dap": "Book Story có thể yêu cầu bạn bổ sung trước khi đưa hồ sơ vào thẩm định. Thời hạn phản hồi chỉ tính từ lúc hồ sơ của bạn đã đủ điều kiện và thủ tục đã hoàn tất."
+  },
+  {
+   "n": 30,
+   "nhom": 2,
+   "hoi": "Có thể gửi nhiều dự án cùng lúc không?",
+   "dap": "Có, nhưng mỗi dự án cần hồ sơ riêng và được thẩm định riêng. Chúng tôi khuyến khích bạn ưu tiên dự án chín nhất thay vì gửi hàng loạt ý tưởng chưa phát triển."
+  },
+  {
+   "n": 31,
+   "nhom": 3,
+   "hoi": "500.000 đồng là phí gì?",
+   "dap": "500.000đ/dự án là phí tư vấn ban đầu, dùng cho việc trao đổi, đọc, đánh giá và lập bản đánh giá chi tiết. Phí không mua quyền lên sóng và không bảo đảm xuất bản.",
+   "daSua": true
+  },
+  {
+   "n": 32,
+   "nhom": 3,
+   "hoi": "Vì sao phải thu 500.000 đồng?",
+   "dap": "Có hai lý do. Thứ nhất, thẩm định nghiêm túc đòi hỏi thời gian của biên tập viên và chuyên gia. Thứ hai, mức phí tạo ra một hàng rào cam kết để giảm những câu hỏi ngẫu hứng, hồ sơ sơ sài hoặc những người chỉ muốn “hỏi thử cho biết” nhưng chưa sẵn sàng đầu tư công sức vào cuốn sách."
+  },
+  {
+   "n": 33,
+   "nhom": 3,
+   "hoi": "Có phải 500.000 đồng là để mua một buổi tư vấn với ông Nguyễn Cảnh Bình không?",
+   "dap": "Không. Khoản phí chỉ bảo đảm quy trình thẩm định hồ sơ đủ chuẩn. Việc được tư vấn trực tiếp bởi ông Nguyễn Cảnh Bình hoặc một chuyên gia cụ thể phụ thuộc vào kết quả tuyển chọn, mức độ phù hợp của dự án và lịch chương trình."
+  },
+  {
+   "n": 34,
+   "nhom": 3,
+   "hoi": "Tôi đóng phí thì có chắc chắn nhận phản hồi không?",
+   "dap": "Có. Mọi dự án đã gửi đủ hồ sơ và thanh toán phí đều nhận được bản đánh giá chi tiết bằng văn bản.",
+   "daSua": true
+  },
+  {
+   "n": 35,
+   "nhom": 3,
+   "hoi": "Tôi đóng phí có chắc chắn được lên sóng không?",
+   "dap": "Không. Phí 500.000 đồng không mua quyền xuất hiện trên BOOK STORY. Lên sóng là một quyết định biên tập riêng, cân nhắc cả chất lượng dự án, khả năng tạo đối thoại, tính phù hợp với khán giả, rủi ro pháp lý và lịch nội dung."
+  },
+  {
+   "n": 36,
+   "nhom": 3,
+   "hoi": "Tôi đóng phí có chắc chắn được Alpha Books xuất bản không?",
+   "dap": "Không. Xuất bản cần một vòng quyết định khác, bao gồm chất lượng bản thảo, thị trường, kế hoạch phát hành, quyền tác giả, năng lực hoàn thiện và chiến lược danh mục của công ty sách. BOOK STORY chỉ là cửa vào để đánh giá và phát triển cơ hội."
+  },
+  {
+   "n": 37,
+   "nhom": 3,
+   "hoi": "Nếu sau này ký dịch vụ hoặc hợp đồng xuất bản thì 500.000 đồng có được trừ không?",
+   "dap": "Phí 500.000đ được khấu trừ nếu hai bên ký hợp đồng xuất bản. Cách khấu trừ cụ thể do chuyên viên trao đổi khi làm hợp đồng.",
+   "daSua": true
+  },
+  {
+   "n": 38,
+   "nhom": 3,
+   "hoi": "Người khó khăn tài chính có được miễn phí không?",
+   "dap": "Hiện chưa có suất miễn phí được công bố. Trường hợp khó khăn, chuyên viên sẽ ghi nhận và phản hồi riêng.",
+   "daSua": true
+  },
+  {
+   "n": 39,
+   "nhom": 3,
+   "hoi": "Tại sao không miễn phí để khuyến khích nhiều người tham gia?",
+   "dap": "Nếu hoàn toàn miễn phí, Book Story dễ nhận lượng lớn hồ sơ thiếu chuẩn, khiến biên tập viên mất thời gian và những người nghiêm túc phải chờ lâu hơn. 500.000 đồng không nhằm tối đa hóa doanh thu; đây là một bộ lọc cam kết và chỉ bù một phần chi phí chuyên môn."
+  },
+  {
+   "n": 40,
+   "nhom": 4,
+   "hoi": "Ai là người trực tiếp tư vấn trong BOOK STORY?",
+   "dap": "Ông Nguyễn Cảnh Bình là host/người tư vấn chính ở nhiều phiên BOOK STORY, đặc biệt ở các vấn đề định vị cuốn sách, độc giả, cấu trúc, chiến lược xuất bản và khả năng phát triển dự án. Tuy nhiên, Book Story không phụ thuộc vào một cá nhân duy nhất. Tùy nội dung, người tham gia còn có thể được làm việc với biên tập viên cấp cao, giám đốc điều hành, giám đốc công ty sách, lãnh đạo các đơn vị trong Alpha Knowledge Group hoặc khách mời chuyên môn bên ngoài."
+  },
+  {
+   "n": 41,
+   "nhom": 4,
+   "hoi": "Tôi có chắc chắn được ông Nguyễn Cảnh Bình tư vấn không?",
+   "dap": "Không. Số lượng hồ sơ có thể lớn trong khi thời gian của người tư vấn có hạn. Những dự án được lựa chọn vào vòng sâu, lên sóng hoặc cần tư duy chiến lược có thể được ông Nguyễn Cảnh Bình trực tiếp trao đổi; các hồ sơ khác có thể được chuyên gia phù hợp hơn phụ trách."
+  },
+  {
+   "n": 42,
+   "nhom": 4,
+   "hoi": "Biên tập viên nào sẽ đọc hồ sơ của tôi?",
+   "dap": "Book Story phân công dựa trên thể loại và chủ đề. Một dự án kinh doanh có thể cần người hiểu sách kinh doanh; một hồi ký cần người mạnh về narrative; một dự án khoa học hoặc y khoa có thể cần thêm người kiểm tra chuyên môn. Không phải mọi hồ sơ đều do cùng một biên tập viên xử lý."
+  },
+  {
+   "n": 43,
+   "nhom": 4,
+   "hoi": "Giám đốc điều hành hoặc giám đốc công ty sách tham gia để làm gì?",
+   "dap": "Những người này thường nhìn dự án ở góc độ rộng hơn biên tập: khả năng xây dựng danh mục, sản xuất, giá bán, phân phối, thương hiệu tác giả, thị trường và mô hình kinh doanh. Với dự án tiềm năng, góc nhìn điều hành giúp trả lời câu hỏi không chỉ “sách có hay không” mà còn “có thể biến thành một dự án xuất bản khả thi hay không”."
+  },
+  {
+   "n": 44,
+   "nhom": 4,
+   "hoi": "Khách mời bên ngoài có thể là những ai?",
+   "dap": "Tùy chủ đề, Book Story có thể mời tác giả giàu kinh nghiệm, học giả, doanh nhân, bác sĩ, luật sư, nhà nghiên cứu, nhà báo, chuyên gia thị trường, nhà giáo hoặc những người có kinh nghiệm đặc biệt. Họ chỉ được tiếp cận phần hồ sơ cần thiết và trong phạm vi phục vụ thẩm định/tư vấn."
+  },
+  {
+   "n": 45,
+   "nhom": 4,
+   "hoi": "Tôi có được lựa chọn người tư vấn không?",
+   "dap": "Bạn có thể nêu mong muốn. Book Story sẽ chọn người phù hợp nhất dựa trên nội dung dự án, chuyên môn và lịch làm việc, nên không thể cam kết một cá nhân cụ thể."
+  },
+  {
+   "n": 46,
+   "nhom": 4,
+   "hoi": "Tôi có thể thuê riêng một chuyên gia trong chương trình để tư vấn sâu hơn không?",
+   "dap": "Có thể, nếu chuyên gia đồng ý và hai bên thống nhất một dịch vụ riêng. BOOK STORY sẽ tách rõ phần tư vấn thuộc chương trình và phần dịch vụ chuyên sâu có chi phí khác để tránh hiểu nhầm."
+  },
+  {
+   "n": 47,
+   "nhom": 4,
+   "hoi": "Tư vấn có thiên về nội dung hay thương mại?",
+   "dap": "Cả hai, nhưng thứ tự là nội dung trước, thương mại sau. Một cuốn sách phải có giá trị, cấu trúc và bằng chứng đủ tốt; sau đó mới đến định vị, thị trường, giá bán, kênh phân phối hay tài trợ. Book Story không khuyến khích biến một ý tưởng yếu thành sản phẩm chỉ bằng marketing."
+  },
+  {
+   "n": 48,
+   "nhom": 4,
+   "hoi": "Tôi có được tư vấn về tên sách và bìa không?",
+   "dap": "Có thể, đặc biệt ở các dự án đã khá rõ. BOOK STORY có thể sử dụng “Title Test” để so sánh các tên gọi và phản ứng của độc giả. Thiết kế bìa hoàn chỉnh thường thuộc giai đoạn phát triển/xuất bản sau đó."
+  },
+  {
+   "n": 49,
+   "nhom": 4,
+   "hoi": "Tôi có được tư vấn về việc nên viết hay không viết phần nào?",
+   "dap": "Có. Một nhiệm vụ quan trọng của Book Clinic là giúp tác giả xác định “xương sống” của sách, loại bỏ phần lan man và nhận ra chương còn thiếu. Trong một số phiên, người tư vấn có thể đề nghị cắt mạnh nội dung để cuốn sách rõ hơn."
+  },
+  {
+   "n": 50,
+   "nhom": 5,
+   "hoi": "Sau khi gửi hồ sơ thì quy trình thế nào?",
+   "dap": "Thông thường gồm: kiểm tra hồ sơ -> xác nhận đủ chuẩn -> thẩm định -> phản hồi sơ bộ -> shortlist nếu phù hợp -> phỏng vấn/tư vấn sâu -> lựa chọn lên sóng hoặc Book Lab -> phát triển dự án. Không phải hồ sơ nào cũng đi qua tất cả các bước."
+  },
+  {
+   "n": 51,
+   "nhom": 5,
+   "hoi": "Bao lâu tôi nhận được phản hồi?",
+   "dap": "Trong 7 ngày làm việc, không tính thứ Bảy, Chủ nhật và ngày lễ, kể từ khi hồ sơ đã đủ và phí tư vấn đã thanh toán.",
+   "daSua": true
+  },
+  {
+   "n": 52,
+   "nhom": 5,
+   "hoi": "7 ngày tính từ lúc tôi bấm gửi form hay lúc nào?",
+   "dap": "Tính từ khi hồ sơ đã đủ và phí tư vấn đã thanh toán, không phải từ lúc bấm gửi form. Thời gian chờ bạn bổ sung hồ sơ không tính vào 7 ngày làm việc.",
+   "daSua": true
+  },
+  {
+   "n": 53,
+   "nhom": 5,
+   "hoi": "Phản hồi của tôi sẽ chi tiết đến mức nào?",
+   "dap": "Bản đánh giá bằng văn bản gồm: tóm tắt nhận định và điểm tổng quan; giá trị cốt lõi và điểm khác biệt; độc giả mục tiêu và nhu cầu thị trường; so sánh với sách tương đồng; cấu trúc và định hướng viết; rủi ro và điều cần bổ sung; lộ trình phát triển bản thảo và xuất bản; khuyến nghị có phù hợp lên sóng hay không. Đây không phải bản biên tập toàn bộ bản thảo.",
+   "daSua": true
+  },
+  {
+   "n": 54,
+   "nhom": 5,
+   "hoi": "Tôi có được trao đổi lại sau khi nhận phản hồi không?",
+   "dap": "Có. Nếu cần làm rõ bản tư vấn, bạn phản hồi qua chính email gửi bản tư vấn trong vòng 3 ngày kể từ khi nhận. Phạm vi là làm rõ nội dung trong bản tư vấn đó, không bao gồm tư vấn một bản thảo mới.",
+   "daSua": true
+  },
+  {
+   "n": 55,
+   "nhom": 5,
+   "hoi": "Tôi có thể gọi điện trực tiếp để hỏi tiến độ không?",
+   "dap": "Bạn vui lòng dùng kênh liên hệ chính thức và nêu mã hồ sơ khi hỏi tiến độ, để hồ sơ của bạn được tra cứu nhanh hơn. Book Story không khuyến khích liên hệ qua số cá nhân của lãnh đạo hoặc biên tập viên để thúc hồ sơ."
+  },
+  {
+   "n": 56,
+   "nhom": 5,
+   "hoi": "Tôi nhắn Facebook/Zalo riêng cho ông Nguyễn Cảnh Bình có được không?",
+   "dap": "Bạn có thể giao tiếp cá nhân như bình thường, nhưng các yêu cầu thẩm định BOOK STORY cần đi qua hệ thống chung. Điều này bảo đảm công bằng, tránh thất lạc tài liệu và giúp người phụ trách có đầy đủ hồ sơ trước khi đánh giá."
+  },
+  {
+   "n": 57,
+   "nhom": 5,
+   "hoi": "Người quen trong Alpha Books có được ưu tiên không?",
+   "dap": "Không. Quan hệ cá nhân có thể giúp bạn biết đến Book Story, nhưng không thay đổi tiêu chuẩn thẩm định. Mọi dự án đều được đánh giá trên nội dung và mức độ chuẩn bị."
+  },
+  {
+   "n": 58,
+   "nhom": 5,
+   "hoi": "Có dịch vụ xử lý nhanh không?",
+   "dap": "Hiện chưa có. Book Story không bán “fast track” để không tạo cảm giác người trả thêm tiền được ưu tiên về chuyên môn. Nếu sau này có dịch vụ riêng với thời hạn khác, dịch vụ đó sẽ tách rõ khỏi quy trình tuyển chọn lên sóng và xuất bản."
+  },
+  {
+   "n": 59,
+   "nhom": 5,
+   "hoi": "Nếu tôi gửi lại sau khi sửa thì có mất phí lần nữa không?",
+   "dap": "Tùy trường hợp. Bổ sung theo yêu cầu trong cùng vòng thẩm định thường không phát sinh phí. Nếu bạn nộp lại một dự án đã thay đổi lớn sau khi vòng cũ kết thúc, có thể phát sinh phí mới vì Book Story cần đọc và đánh giá lại từ đầu. Chuyên viên sẽ cho bạn biết cụ thể khi bạn gửi lại."
+  },
+  {
+   "n": 60,
+   "nhom": 6,
+   "hoi": "Ai được chọn lên sóng?",
+   "dap": "Những dự án vừa có chất lượng xuất bản, vừa có khả năng tạo một cuộc đối thoại hữu ích cho công chúng. Book Story không chọn chỉ vì câu chuyện gây sốc. Dự án nhạy cảm pháp lý, thiếu bằng chứng hoặc có nguy cơ xâm phạm quyền riêng tư có thể không lên sóng dù nội dung hấp dẫn."
+  },
+  {
+   "n": 61,
+   "nhom": 6,
+   "hoi": "Mỗi tuần có bao nhiêu dự án lên sóng?",
+   "dap": "Book Story dự kiến tiếp nhận khoảng 8–10 hồ sơ đủ chuẩn mỗi tuần và chọn khoảng 2 dự án cho mỗi số/tập, tùy giai đoạn triển khai. Con số này có thể thay đổi."
+  },
+  {
+   "n": 62,
+   "nhom": 6,
+   "hoi": "Một buổi BOOK STORY kéo dài bao lâu?",
+   "dap": "Phiên ghi hình/tư vấn có thể khoảng 45–60 phút, sau đó biên tập thành phiên bản ngắn hơn. Một số dự án có thể chỉ tham gia phỏng vấn sơ bộ 20 phút trước khi quyết định có lên sóng hay không."
+  },
+  {
+   "n": 63,
+   "nhom": 6,
+   "hoi": "Nội dung buổi tư vấn gồm những gì?",
+   "dap": "Thông thường gồm: câu chuyện cốt lõi; vì sao đáng thành sách; độc giả; cấu trúc; phần nên bỏ/giữ; chương còn thiếu; thử tên sách; kiểm tra nhu cầu độc giả; và kế hoạch 30–90 ngày. Mục tiêu là tạo ra Book Blueprint rõ hơn sau cuộc trao đổi."
+  },
+  {
+   "n": 64,
+   "nhom": 6,
+   "hoi": "Lên sóng có phải trả thêm tiền không?",
+   "dap": "Không. Book Story không bán suất lên sóng; đây là quyết định biên tập. Các chi phí khác (nếu có), ví dụ dịch vụ sản xuất riêng theo yêu cầu, biên tập chuyên sâu hoặc truyền thông thương mại, sẽ được tách riêng và ghi rõ trong thỏa thuận khác."
+  },
+  {
+   "n": 65,
+   "nhom": 6,
+   "hoi": "Tôi không muốn lên hình thì có thể tham gia không?",
+   "dap": "Có. Một số dự án có thể được tư vấn và phát triển mà không cần xuất hiện công khai. Việc ghi hình, sử dụng hình ảnh, giọng nói và phát biểu cần có sự đồng ý của người tham gia."
+  },
+  {
+   "n": 66,
+   "nhom": 6,
+   "hoi": "Tôi lên sóng có phải công khai toàn bộ bản thảo không?",
+   "dap": "Không. Book Story chỉ sử dụng những phần cần thiết và đã được thống nhất. Bản thảo đầy đủ, đề cương chi tiết hoặc thông tin nhạy cảm không được tự động công bố."
+  },
+  {
+   "n": 67,
+   "nhom": 6,
+   "hoi": "Tôi có được xem lại nội dung trước khi phát không?",
+   "dap": "Tùy hình thức chương trình. Với nội dung nhạy cảm, có yếu tố pháp lý hoặc trích dài từ bản thảo, Book Story sẽ xác nhận với bạn phạm vi công bố trước khi phát. Quyền biên tập chương trình vẫn thuộc Book Story theo thỏa thuận ghi hình."
+  },
+  {
+   "n": 68,
+   "nhom": 6,
+   "hoi": "Nếu tôi nói sai hoặc muốn rút một chi tiết sau khi ghi hình thì sao?",
+   "dap": "Bạn cần báo ngay. Book Story sẽ cân nhắc chỉnh sửa dựa trên mức độ sai, rủi ro và tình trạng sản xuất. Với thông tin có nguy cơ gây hại hoặc sai lệch nghiêm trọng, ưu tiên là kiểm chứng và sửa trước khi công bố."
+  },
+  {
+   "n": 69,
+   "nhom": 6,
+   "hoi": "Book Blueprint là gì?",
+   "dap": "Đó là bản thiết kế sơ bộ sau tư vấn: luận đề trung tâm, độc giả, cấu trúc, một số quyết định biên tập quan trọng và các bước 30–90 ngày tiếp theo. Book Blueprint không phải hợp đồng xuất bản và cũng không thay thế công việc viết bản thảo."
+  },
+  {
+   "n": 70,
+   "nhom": 7,
+   "hoi": "Được chọn vào BOOK STORY có đồng nghĩa được Alpha Books xuất bản không?",
+   "dap": "Không. Đây là hai quyết định khác nhau. BOOK STORY giúp xác định tiềm năng và phát triển dự án; xuất bản cần đáp ứng thêm yêu cầu về chất lượng hoàn chỉnh, thị trường, bản quyền, kế hoạch sản xuất và chiến lược danh mục."
+  },
+  {
+   "n": 71,
+   "nhom": 7,
+   "hoi": "Nếu Alpha Books thấy dự án tốt thì bước tiếp theo là gì?",
+   "dap": "Gửi bản tư vấn là hết phạm vi Book Story. Nếu bạn muốn hợp tác xuất bản, hai bên trao đổi và ký hợp đồng riêng; theo hình thức này Alpha Books không mua bản quyền và tác giả chi trả toàn bộ chi phí. Đầu mối là anh Huy, 093 613 6060.",
+   "daSua": true
+  },
+  {
+   "n": 72,
+   "nhom": 7,
+   "hoi": "Tôi có bắt buộc xuất bản với Alpha Books không?",
+   "dap": "Không, trừ khi bạn đã ký thỏa thuận riêng có điều khoản độc quyền. Ở vòng thẩm định ban đầu, tác giả vẫn giữ quyền chủ động với dự án."
+  },
+  {
+   "n": 73,
+   "nhom": 7,
+   "hoi": "BOOK STORY có chấp bút sách cho tôi không?",
+   "dap": "Không. Một số dự án có chất liệu tốt nhưng người sở hữu câu chuyện không có khả năng viết có thể cần co-author hoặc ghostwriter. Nếu triển khai, đây là một dự án riêng với phạm vi công việc, quyền tác giả, chi phí và quy trình kiểm chứng cụ thể."
+  },
+  {
+   "n": 74,
+   "nhom": 7,
+   "hoi": "BOOK STORY có biên tập toàn bộ bản thảo không?",
+   "dap": "Phí 500.000 đồng không bao gồm biên tập toàn bộ. Nếu dự án đi vào phát triển chuyên sâu, đội ngũ có thể đề xuất gói developmental editing, line editing, fact-check, nghiên cứu bổ sung hoặc Book Lab phù hợp."
+  },
+  {
+   "n": 75,
+   "nhom": 7,
+   "hoi": "BOOK STORY có lo giấy phép, in và phát hành không?",
+   "dap": "Không nằm trong Book Story. Giấy phép, in và phát hành thuộc hợp đồng hợp tác xuất bản riêng, đầu mối là anh Huy, 093 613 6060.",
+   "daSua": true
+  },
+  {
+   "n": 76,
+   "nhom": 7,
+   "hoi": "Tác giả được hưởng nhuận bút thế nào?",
+   "dap": "Với hợp tác xuất bản, Alpha Books không mua bản quyền và tác giả chi trả toàn bộ chi phí; doanh thu và quyền lợi ghi trong hợp đồng riêng. Anh Huy, 093 613 6060, sẽ trao đổi cụ thể.",
+   "daSua": true
+  },
+  {
+   "n": 77,
+   "nhom": 7,
+   "hoi": "Tôi có thể tự bỏ tiền in sách qua BOOK STORY không?",
+   "dap": "Có hình thức hợp tác xuất bản, tác giả chi trả toàn bộ chi phí, theo hợp đồng riêng với anh Huy, 093 613 6060. Sách vẫn phải đạt chuẩn về nội dung, pháp lý và chất lượng.",
+   "daSua": true
+  },
+  {
+   "n": 78,
+   "nhom": 7,
+   "hoi": "Nếu Alpha không xuất bản, tôi có thể mang phản hồi đi làm việc với nơi khác không?",
+   "dap": "Có, trừ phần nội dung hoặc tài liệu thuộc quyền sở hữu riêng của Book Story hoặc đối tác. Các nhận xét thẩm định nhằm giúp dự án của bạn tốt hơn; chúng không phải là ràng buộc độc quyền khi bạn chưa ký hợp đồng."
+  },
+  {
+   "n": 79,
+   "nhom": 7,
+   "hoi": "Một dự án tốt có thể được xuất bản bởi đơn vị khác trong Alpha Knowledge Group không?",
+   "dap": "Có. Tùy chủ đề, dự án có thể phù hợp hơn với Alpha Books, Omega Plus hoặc một nhánh chuyên môn khác. Việc phân luồng giúp bản thảo đến đúng đội ngũ có kinh nghiệm và thị trường phù hợp."
+  },
+  {
+   "n": 80,
+   "nhom": 8,
+   "hoi": "BOOK STORY có giúp tìm nhà tài trợ cho sách không?",
+   "dap": "Có thể hỗ trợ kết nối hoặc xây phương án tài trợ nếu dự án có giá trị xã hội, cộng đồng hoặc chủ đề phù hợp. Tuy nhiên, Book Story không cam kết mọi dự án đều tìm được tài trợ và không bảo lãnh cho bất kỳ lời hứa tài chính nào của bên thứ ba."
+  },
+  {
+   "n": 81,
+   "nhom": 8,
+   "hoi": "Nếu tôi tự có nhà tài trợ thì sao?",
+   "dap": "Bạn có thể đề xuất ngay trong hồ sơ. Book Story sẽ xem cấu trúc tài trợ có ảnh hưởng đến quyền tác giả, nội dung, thương hiệu, phát hành và tính độc lập biên tập hay không. Nguồn tiền rõ ràng là lợi thế về khả năng triển khai nhưng không thay thế tiêu chuẩn chất lượng."
+  },
+  {
+   "n": 82,
+   "nhom": 8,
+   "hoi": "Nhà tài trợ có được quyết định nội dung sách không?",
+   "dap": "Chỉ trong phạm vi các bên đã thỏa thuận và không làm mất tính chính trực của tác phẩm. Với tài trợ mang tính CSR hoặc hỗ trợ cộng đồng, nguyên tắc của Book Story là nhà tài trợ hỗ trợ nguồn lực, không mua kết luận biên tập hay quyền lên sóng."
+  },
+  {
+   "n": 83,
+   "nhom": 8,
+   "hoi": "Nhà tài trợ có thể trả phí thẩm định thay tác giả không?",
+   "dap": "Có. Đây là nền tảng của mô hình Community Sponsor/Book Story Fellows: doanh nghiệp, quỹ hoặc cá nhân tài trợ suất thẩm định cho người có dự án giá trị nhưng hạn chế tài chính. Việc tài trợ không tạo ưu tiên trong kết quả thẩm định."
+  },
+  {
+   "n": 84,
+   "nhom": 8,
+   "hoi": "BOOK STORY có gọi vốn cộng đồng cho sách không?",
+   "dap": "Giai đoạn đầu, Book Story chưa mở huy động vốn cộng đồng (crowdfunding) quy mô lớn. Thay vào đó, Book Story thử ở mức “Proof of Reader” hoặc đặt mua trước mềm: đo xem có bao nhiêu người để lại email, bình chọn, đăng ký đọc thử hoặc thể hiện ý định mua. Khi mô hình đủ chín, Book Story sẽ xem xét cơ chế huy động tiền thực tế."
+  },
+  {
+   "n": 85,
+   "nhom": 8,
+   "hoi": "Proof of Reader là gì?",
+   "dap": "Là bằng chứng cho thấy dự án có độc giả quan tâm trước khi nhà xuất bản đầu tư lớn. Có thể đo bằng số người đăng ký nhận thông tin, phản hồi chương mẫu, vote tên sách, tham gia Reader Circle hoặc đăng ký mua trước. Nó giúp giảm việc quyết định chỉ dựa vào cảm tính."
+  },
+  {
+   "n": 86,
+   "nhom": 8,
+   "hoi": "Reader Circle là gì?",
+   "dap": "Là nhóm độc giả thử nghiệm khoảng 20–50 người cho một dự án tiềm năng. Họ có thể đọc synopsis, chương mẫu hoặc trả lời bảng hỏi. Phản hồi của Reader Circle không thay thế quyết định biên tập nhưng cung cấp dữ liệu rất hữu ích về nhu cầu và cách người đọc hiểu cuốn sách."
+  },
+  {
+   "n": 87,
+   "nhom": 8,
+   "hoi": "Nếu nhiều người đăng ký mua trước thì có chắc chắn in không?",
+   "dap": "Tùy. Nhu cầu thị trường là một yếu tố, nhưng dự án vẫn phải đáp ứng tiêu chuẩn nội dung, bản quyền và khả năng hoàn thành. Tuy nhiên, pre-order/Proof of Reader mạnh sẽ làm tăng tính khả thi đáng kể."
+  },
+  {
+   "n": 88,
+   "nhom": 8,
+   "hoi": "Doanh nghiệp tài trợ sách có thể nhận quyền lợi gì?",
+   "dap": "Có thể gồm logo ở mức phù hợp, số lượng sách, quyền tổ chức tọa đàm, phát hành nội bộ, truyền thông đồng hành hoặc quyền tiếp cận phiên bản đặc biệt. Các quyền này được ghi trong hợp đồng, và nhà tài trợ không được mua đánh giá tích cực hay can thiệp trái nguyên tắc vào nội dung."
+  },
+  {
+   "n": 89,
+   "nhom": 8,
+   "hoi": "Nếu tôi muốn huy động cộng đồng sau khi lên BOOK STORY thì sao?",
+   "dap": "Bạn có thể làm, nhưng không được dùng tên BOOK STORY/Alpha Books theo cách khiến công chúng hiểu rằng Book Story bảo lãnh cho việc huy động nếu chưa có thỏa thuận. Mọi lời kêu gọi tài chính phải minh bạch về chủ thể nhận tiền, mục đích và trách nhiệm."
+  },
+  {
+   "n": 90,
+   "nhom": 9,
+   "hoi": "Bản thảo của tôi có được bảo mật không?",
+   "dap": "Có. Hồ sơ, thông tin cá nhân và tài liệu đính kèm được tiếp cận trong phạm vi những người có nhiệm vụ thẩm định, tư vấn hoặc tổ chức chương trình. Book Story không được tự ý công bố bản thảo, đề cương chi tiết hoặc thông tin được đánh dấu là bảo mật nếu chưa được tác giả đồng ý."
+  },
+  {
+   "n": 91,
+   "nhom": 9,
+   "hoi": "Nếu cần gửi hồ sơ cho chuyên gia bên ngoài thì sao?",
+   "dap": "Book Story chỉ chia sẻ phần cần thiết cho mục đích thẩm định, tư vấn và yêu cầu người nhận tôn trọng nguyên tắc bảo mật. Với nội dung đặc biệt nhạy cảm, có thể cần thêm thỏa thuận cụ thể."
+  },
+  {
+   "n": 92,
+   "nhom": 9,
+   "hoi": "Gửi bản thảo cho BOOK STORY có làm mất bản quyền không?",
+   "dap": "Không. Việc gửi hồ sơ để thẩm định không tự động chuyển quyền tác giả hay quyền sở hữu trí tuệ cho Alpha Books. Mọi chuyển giao quyền chỉ có hiệu lực khi có thỏa thuận/hợp đồng rõ ràng."
+  },
+  {
+   "n": 93,
+   "nhom": 9,
+   "hoi": "Nếu người khác cũng có ý tưởng giống tôi thì sao?",
+   "dap": "Ý tưởng chung thường không được bảo hộ như một tác phẩm hoàn chỉnh. Điều quan trọng là cách triển khai, câu chữ, dữ liệu, tư liệu, cấu trúc và những quyền cụ thể bạn sở hữu. BOOK STORY không thể bảo đảm trên thị trường không có dự án tương tự."
+  },
+  {
+   "n": 94,
+   "nhom": 9,
+   "hoi": "Tôi kể chuyện có liên quan người khác thì cần làm gì?",
+   "dap": "Bạn cần cân nhắc quyền riêng tư, danh dự, bí mật đời tư, dữ liệu cá nhân và khả năng kiểm chứng. Những câu chuyện về tranh chấp, tù tội, bệnh tật, gia đình, tổ chức hoặc người thứ ba có thể cần fact-check và rà soát pháp lý trước khi công bố."
+  },
+  {
+   "n": 95,
+   "nhom": 9,
+   "hoi": "Tôi dùng ảnh, thư từ, hồ sơ cũ của gia đình có được không?",
+   "dap": "Có thể, nhưng cần xác định quyền sở hữu và quyền sử dụng. Với tài liệu có người khác, cần xem liệu việc công bố có xâm phạm quyền riêng tư hay bản quyền hay không. BOOK STORY có thể yêu cầu bằng chứng nguồn hoặc văn bản đồng ý."
+  },
+  {
+   "n": 96,
+   "nhom": 9,
+   "hoi": "Nội dung nhạy cảm nhưng rất hay có được lên sóng không?",
+   "dap": "Không. Dự án có thể đạt điểm cao về nội dung nhưng vẫn bị hoãn hoặc từ chối nếu rủi ro pháp lý, quyền riêng tư hoặc bằng chứng chưa đủ. Book Story kiểm tra pháp lý như một bước riêng."
+  },
+  {
+   "n": 97,
+   "nhom": 9,
+   "hoi": "BOOK STORY có kiểm chứng mọi chi tiết trong bản thảo không?",
+   "dap": "Không thể ở vòng thẩm định 500.000 đồng. Book Story sẽ rà soát những điểm cốt lõi và có thể yêu cầu nguồn chứng minh. Nếu đi đến xuất bản, mức fact-check cần sâu hơn và có thể trở thành một phần của quy trình biên tập riêng."
+  },
+  {
+   "n": 98,
+   "nhom": 9,
+   "hoi": "Tôi có thể yêu cầu xóa hồ sơ không?",
+   "dap": "Bạn có thể đề nghị Book Story ngừng sử dụng hồ sơ của bạn cho các mục đích tiếp theo, trừ dữ liệu cần lưu để tuân thủ pháp luật hoặc chứng minh giao dịch/thỏa thuận đã phát sinh. Hãy liên hệ chuyên viên để được hướng dẫn cách gửi yêu cầu."
+  },
+  {
+   "n": 99,
+   "nhom": 9,
+   "hoi": "BOOK STORY có dùng nội dung của tôi để quảng bá chương trình không?",
+   "dap": "Chỉ những nội dung/hình ảnh/đoạn trích nằm trong phạm vi bạn đã đồng ý, đặc biệt khi tham gia ghi hình hoặc chiến dịch truyền thông. Việc đồng ý xuất hiện trên chương trình không đồng nghĩa với việc cho phép công bố toàn bộ bản thảo."
+  }
+ ]
+}
